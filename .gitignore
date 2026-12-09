@@ -1,3 +1,5 @@
 __pycache__/
 .pytest_cache/
 *.pyc
+# Chapter 4 cache of CWRU-derived segments: regenerated from the CWRU files on first run, not stored here
+book2/ch04/workbench/out/segments.npz
