@@ -1,0 +1,15 @@
+Falke Hydraulik GmbH                                                          Invoice no: FH-26S1
+Ringstrasse 3, Altburg                                                        Invoice date: 19.01.2026
+                                                                              Purchase order: PO-666
+Bil1 to: A1der and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                          Qty              Unit price                  Amount
+Cable ties (pack)                                                       24                       71,06                   1.705,44
+Pallet wrap                                                             35                       47,14                   1.649,90
+
+
+                                                                                      Net                                3.355,34
+                                                                                      VAT 20%                              671,07
+                                                                                      Total EUR                          4.026,41

@@ -1,0 +1,5 @@
+WB2.16-c  Reliability (simulation): dependency down 10.0 to 14.0 s, 200 requests from 9.0 to 13.0 s
+   P1 no retry                             answered by the model 45/200; answered 45/200; calls 200; p95 wait 0.8 s
+   P2 3 retries at once                    answered by the model 45/200; answered 45/200; calls 665; p95 wait 0.8 s
+   P3 3 retries, backoff with full jitter  answered by the model 155/200; answered 155/200; calls 640; p95 wait 6.6 s
+   P4 P3 + fallback to a person            answered by the model 155/200; answered 200/200; calls 640; p95 wait 6.6 s

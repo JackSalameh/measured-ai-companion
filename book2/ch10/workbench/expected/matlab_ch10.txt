@@ -1,0 +1,11 @@
+wb2_10_check run by the session's MATLAB connection on the author's PC, 9 Dec 2026 (D:\Documents\Amazon KDP\Book2\matlab\ch10).
+wb2_10_check  MATLAB 25.2.0.3123386 (R2025b) Update 3
+cosine: 0.9487 0.2236; problem 2: 0.8165 0.7071
+BM25 example: idf refund 0.4700, days 0.1335; scores 0.3002 0.2804 0.0548
+RRF example: doc1 0.03252 doc2 0.03200 doc3 0.03227
+MRR example: 0.4583
+McNemar reranking 10 vs 1: p = 0.0117
+problem 3: A 0.03062 B 0.03125
+chunks: 56
+BM25: R@1 24 R@3 30 R@5 30 R@10 30 of 36; MRR 0.736
+LSA rank 40: R@1 23 R@3 29 R@5 30 R@10 30 of 36; MRR 0.711

@@ -1,0 +1,11 @@
+ex9_cache_cost  Caching a repeated prefix; prices as of 2026-11-22 (Volume I table); 1,000 requests, 800 other input tokens each
+prefix of 616 tokens
+   OpenAI      minimum        1024  cached: no   input cost   2.83 ->   2.83 USD ( 0.0% less)  r = 0.050
+   Anthropic   minimum         512  cached: yes  input cost   2.83 ->   1.66 USD (41.3% less)  r = 0.050, w = 1.25: pays if k > 1.26, so from 2 requests
+   Google      minimum        4096  cached: no   input cost   2.12 ->   2.12 USD ( 0.0% less)  r = 0.100
+   Mistral AI  minimum none stated  cached: yes  input cost   0.21 ->   0.13 USD (39.1% less)  r = 0.100
+prefix of 2,000 tokens
+   OpenAI      minimum        1024  cached: yes  input cost   5.60 ->   1.80 USD (67.8% less)  r = 0.050
+   Anthropic   minimum         512  cached: yes  input cost   5.60 ->   1.80 USD (67.8% less)  r = 0.050, w = 1.25: pays if k > 1.26, so from 2 requests
+   Google      minimum        4096  cached: no   input cost   4.20 ->   4.20 USD ( 0.0% less)  r = 0.100
+   Mistral AI  minimum none stated  cached: yes  input cost   0.42 ->   0.15 USD (64.2% less)  r = 0.100

@@ -1,0 +1,18 @@
+Kestrel Metals GmbH                                                          Invoice no               Date
+Hafenstrasse 12, Nordhaven                                                   KM-2647                  2026-02-28
+
+
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                          Qty             Unit price                  Amount
+Pallet wrap                                                              8                     87.98                      703.84
+Shipping cartons                                                       29                     289.05                    8,382.45
+Steel brackets                                                           2                    220.95                      441.90
+Bolts M8 (box)                                                         36                     250.18                    9,006.48
+
+
+                                                                                     Net                              18,534.67
+                                                                                     VAT 20%                            3,706.93
+                                                                                     Total EUR                        22,241.60

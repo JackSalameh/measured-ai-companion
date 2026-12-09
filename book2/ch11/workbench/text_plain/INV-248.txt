@@ -1,0 +1,28 @@
+Moselle Verre SARL
+Rue du Port 8, Vieilleville
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: MV-2759
+Invoice date: 01.03.2026
+Description
+Qty
+Unit price
+Amount
+Cable ties (pack)
+12
+154,40
+1.852,8O
+Shipping cartons
+45
+93,84
+4.222,8O
+Steel brackets
+38
+233,01
+8.854,38
+Net
+14.929,98
+VAT 20%
+2.986,00
+Total EUR
+17.915,9B
+

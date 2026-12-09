@@ -1,0 +1,36 @@
+Moselle Verre SARL
+Rue du Port 8, Vieilleville
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: MV-2720
+Invoice date: 24.05.2026
+Description
+Qty
+Unit price
+Amount
+Hydraulic hose 1 m
+38
+370,55
+14.080,90
+Valve block
+46
+277,00
+12.742,00
+Steel brackets
+9
+37,93
+341,37
+Label rolls
+18
+219,88
+3.957,84
+Hydraulic hose 1 m
+44
+388,04
+17.073,76
+Net
+48.195,87
+VAT 20%
+9.639,17
+Total EUR
+57.835,04
+

@@ -1,0 +1,36 @@
+Orchard Textiles Ltd
+Weavers Yard 9, Eastbury
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: OT-2697
+Invoice date: 2026-04-18
+Description
+Qty
+Unit price
+Amount
+Bolts M8 (box)
+10
+177.68
+1,776.80
+Seal kit
+50
+43.80
+2,190.00
+Work gloves (pair)
+21
+141.58
+2,973.18
+Valve block
+11
+46.17
+507.87
+Hydraulic hose 1 m
+32
+337.96
+10,814.72
+Net
+18,262.57
+VAT 20%
+3,652.51
+Total EUR
+21,915.08
+

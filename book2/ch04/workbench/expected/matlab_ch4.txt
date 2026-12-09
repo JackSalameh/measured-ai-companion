@@ -1,0 +1,9 @@
+% MATLAB 25.2.0.3123386 (R2025b) Update 3, 2026-12-02, wb2_4_check.m
+loss matlab 1.61020459354 python 1.61020459354
+logits 2.79e-16
+gW1 7.80e-16
+gb1 2.56e-16
+gW2 1.39e-15
+gb2 1.19e-16
+gW3 3.73e-16
+gb3 0.00e+00

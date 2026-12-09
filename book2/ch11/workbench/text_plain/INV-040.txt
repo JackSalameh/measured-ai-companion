@@ -1,0 +1,29 @@
+Falke Hydraulik GmbH
+Ringstrasse 3, Altburg
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: FH-2655
+Invoice date: 06.02.2026
+Purchase order: PO-160
+Description
+Qty
+Unit price
+Amount
+Glass jars (case)
+10
+63,11
+631,10
+Cotton fabric (m)
+25
+353,33
+8.833,25
+Label rolls
+7
+150,80
+1.055,60
+Net
+10.519,95
+VAT 20%
+2.103,99
+Total EUR
+12.623,94
+

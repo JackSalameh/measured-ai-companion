@@ -1,0 +1,5 @@
+Lab (b): logistic regression, random folds, 20 seeds each
+  K =  5: average fold-to-fold SD 0.032; SD of the 20 cross-validated means 0.005
+  K = 10: average fold-to-fold SD 0.043; SD of the 20 cross-validated means 0.005
+Stretch: threshold with training precision at least 0.4, stratified folds
+  test recall 0.483, test precision 0.388

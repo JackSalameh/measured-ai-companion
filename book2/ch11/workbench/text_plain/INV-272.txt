@@ -1,0 +1,38 @@
+Larch Packaging Ltd
+Dock Road 21, 5outhport
+Bil1 to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no
+LP-2719
+Date
+2026-03-25
+Description
+Qty
+Unit price
+Amount
+Steel brackets
+34
+5.52
+187.68
+Shipping cartons
+22
+59.31
+1,304.82
+Label rolls
+39
+228.35
+8,905.65
+Work gloves (pair)
+43
+101.71
+4,37353
+Valve block
+31
+19.02
+589.62
+Net
+15,36l.30
+VAT 20%
+3,072.26
+Total EUR
+18,433.56
+

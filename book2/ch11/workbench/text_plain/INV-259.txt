@@ -1,0 +1,25 @@
+Brightwell Supplies Ltd
+Mill Lane 4, Westford
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: BW-2690
+Invoice date: 2026-02-04
+Purchase order: PO-888
+Description
+Qty
+Unit price
+Amount
+Hydraulic hose 1 m
+6
+217.38
+1,304.28
+Glass jars (case)
+24
+114.33
+2,743.92
+Net
+4,048.20
+VAT 20%
+809.64
+Total EUR
+4,857.84
+

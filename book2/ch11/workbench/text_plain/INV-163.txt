@@ -1,0 +1,30 @@
+Larch Packaging Ltd
+Dock Road 21, Southport
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no
+LP-2678
+Date
+2026-05-13
+Description
+Qty
+Unit price
+Amount
+Seal kit
+9
+2.39
+21.51
+Valve block
+45
+63.68
+2,865.60
+Hydraulic hose 1 m
+37
+44.41
+1,643.17
+Net
+4,530.28
+VAT 20%
+906.06
+Total EUR
+5,436.34
+

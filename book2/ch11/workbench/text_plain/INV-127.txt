@@ -1,0 +1,34 @@
+Larch Packaging Ltd
+Dock Road 21, Southport
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no
+LP-2667
+Date
+2026-03-21
+Description
+Qty
+Unit price
+Amount
+Steel brackets
+12
+385.78
+4,629.36
+Seal kit
+42
+123.68
+5,194.56
+Shipping cartons
+41
+219.41
+8,995.81
+Seal kit
+32
+246.05
+7,873.60
+Net
+26,693.33
+VAT 20%
+5,338.67
+Total EUR
+32,032.00
+

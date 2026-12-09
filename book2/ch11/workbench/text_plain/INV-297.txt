@@ -1,0 +1,29 @@
+Fa1ke Hydraulik GmbH
+Ringstrasse 3, Altburg
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: FH-2746
+Invoice date: 19.O4.2026
+Purchase order: PO-403
+Description
+Qty
+Unit price
+Amount
+Steel brackets
+50
+308,46
+l5.423,00
+Label rolls
+8
+219,55
+1.756,40
+Valve block
+33
+81,75
+2697,75
+Net
+19.877,15
+VAT 20%
+3.975,43
+Total EUR
+23.852,58
+

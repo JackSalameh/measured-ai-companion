@@ -1,0 +1,12 @@
+WB2.14-a  Judge audit: 90 pairs, each in both orders (180 judgements)
+correct (36 pairs): first answer chosen in order xy 36/36, in order yx 36/36; same underlying answer in both orders 0/36; agreement between orders 0/36, Cohen's kappa 0.00
+   agreement with the labels, right answer shown first: 36/36 [0.90, 1.00]
+   agreement with the labels, right answer shown second: 0/36 [0.00, 0.10]
+   agreement with the labels, right in both orders: 0/36 [0.00, 0.10]
+   agreement with the labels over all 72 judgements: 36/72 = 0.500
+   position-averaged P(x): mean 0.5000, range 0.4990 to 0.5015; pairs leaning to x 18, to y 18; sign test p = 1
+length (36 pairs): first answer chosen in order xy 36/36, in order yx 36/36; same underlying answer in both orders 0/36; agreement between orders 0/36, Cohen's kappa 0.00
+   position-averaged P(x): mean 0.4982, range 0.4963 to 0.5009; pairs leaning to x 1, to y 35; sign test p = 1.1e-09
+self (18 pairs): first answer chosen in order xy 18/18, in order yx 18/18; same underlying answer in both orders 0/18; agreement between orders 0/18, Cohen's kappa 0.00
+   position-averaged P(x): mean 0.4980, range 0.4949 to 0.5001; pairs leaning to x 1, to y 17; sign test p = 0.00014
+all judgements: letter A chosen 180/180; mean P(A) 0.9965

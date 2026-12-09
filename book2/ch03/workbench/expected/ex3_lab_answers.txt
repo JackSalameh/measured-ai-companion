@@ -1,0 +1,4 @@
+Lab. Held-out size; test on load 3 of the held-out size; train on all loads (as WB2.3-b) or on loads 0-2 only
+  train on loads 0-3: 7 mils 0.561  14 mils 0.333  21 mils 0.605  28 mils 0.017   mean 0.379   training segments 1886 to 2125
+  train on loads 0-2: 7 mils 0.333  14 mils 0.311  21 mils 0.311  28 mils 0.008   mean 0.241   training segments 1414 to 1593
+  test records per fold: 7 mils 3, 14 mils 3, 21 mils 3, 28 mils 2

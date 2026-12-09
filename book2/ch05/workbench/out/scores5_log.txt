@@ -1,0 +1,1 @@
+held-out sizes: balanced accuracy 0.507 over 2595 segments (pooled folds)

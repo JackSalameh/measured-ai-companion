@@ -1,0 +1,16 @@
+Brightwell Supplies Ltd                                                       Invoice no: BW-2684
+Mill Lane 4, Westford                                                         Invoice date: 2026-02-21
+                                                                              Purchase order: PO-252
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                          Qty              Unit price                  Amount
+Hydraulic hose 1 m                                                      10                     134.87                    1,34B.70
+Valve block                                                             22                     362.12                    7,966.64
+Pal1et wrap                                                             10                     167.85                    1,678.50
+
+
+                                                                                      Net                               10,993.84
+                                                                                      VAT 20%                            2,198.77
+                                                                                      Tota1 EUR                         13,192.61

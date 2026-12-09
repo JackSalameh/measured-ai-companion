@@ -1,0 +1,18 @@
+Moselle Verre SARL                                                             Invoice no: MV-2652
+Rue du Port 8, Vieilleville                                                    Invoice date: 19.02.2026
+
+
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                            Qty              Unit price                  Amount
+Work gloves (pair)                                                        13                       77,56                    1.008,28
+Cotton fabric (m)                                                         41                     167,91                     6.884,31
+Label rolls                                                               19                       18,52                      351,88
+Shipping cartons                                                          31                     182,75                     5.665,25
+
+
+                                                                                        Net                               13.909,72
+                                                                                        VAT 20%                             2.781,94
+                                                                                        Total EUR                         16.691,66

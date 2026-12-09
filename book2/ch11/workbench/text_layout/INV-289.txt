@@ -1,0 +1,17 @@
+Moselle Verre SARL                                                             Invoice no: MV-2773
+Rue du Port 8, Vieilleville                                                    Invoice date: 24.02.2026
+
+
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                            Qty              Unit price                  Amount
+Glass jars (case)                                                         26                       90,69                    2.357,94
+Work gloves (pair)                                                        18                     384,33                     6.917,94
+Glass jars (case)                                                         40                       48,85                    1.954,00
+
+
+                                                                                        Net                               11.229,88
+                                                                                        VAT 20%                             2.245,98
+                                                                                        Total EUR                         13.475,86

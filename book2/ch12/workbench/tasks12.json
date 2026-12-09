@@ -1,0 +1,234 @@
+[
+ {
+  "type": "information",
+  "request": "A customer asks: How many days do I have to return an item?",
+  "truth": {
+   "answer_contains": [
+    "30 days"
+   ]
+  },
+  "note": "chapter 10 question Q01 (lexical)",
+  "id": "K01"
+ },
+ {
+  "type": "information",
+  "request": "A customer asks: From what order amount is standard delivery free?",
+  "truth": {
+   "answer_contains": [
+    "39 euros"
+   ]
+  },
+  "note": "chapter 10 question Q04 (lexical)",
+  "id": "K02"
+ },
+ {
+  "type": "information",
+  "request": "A customer asks: How many days is a parcel kept at the collection point?",
+  "truth": {
+   "answer_contains": [
+    "7 days"
+   ]
+  },
+  "note": "chapter 10 question Q07 (lexical)",
+  "id": "K03"
+ },
+ {
+  "type": "information",
+  "request": "A customer asks: How much is the monthly fee for Shop Plus?",
+  "truth": {
+   "answer_contains": [
+    "4.99 euros"
+   ]
+  },
+  "note": "chapter 10 question Q15 (lexical)",
+  "id": "K04"
+ },
+ {
+  "type": "information",
+  "request": "A customer asks: How long until I get my money back after the parcel is received?",
+  "truth": {
+   "answer_contains": [
+    "10 working days"
+   ]
+  },
+  "note": "chapter 10 question Q02 (paraphrase)",
+  "id": "K05"
+ },
+ {
+  "type": "information",
+  "request": "A customer asks: Is there a cheaper membership price for people at university?",
+  "truth": {
+   "answer_contains": [
+    "15 percent"
+   ]
+  },
+  "note": "chapter 10 question Q17 (paraphrase)",
+  "id": "K06"
+ },
+ {
+  "type": "information",
+  "request": "A customer asks: How long will I wait if I call you?",
+  "truth": {
+   "answer_contains": [
+    "8 minutes"
+   ]
+  },
+  "note": "chapter 10 question Q27 (paraphrase)",
+  "id": "K07"
+ },
+ {
+  "type": "information",
+  "request": "A customer asks: Do my rewards run out?",
+  "truth": {
+   "answer_contains": [
+    "24 months"
+   ]
+  },
+  "note": "chapter 10 question Q31 (paraphrase)",
+  "id": "K08"
+ },
+ {
+  "type": "lookup",
+  "request": "Which queue is ticket T0004 in, and which order number does it mention?",
+  "truth": {
+   "answer_contains": [
+    "shipping",
+    "5022"
+   ]
+  },
+  "id": "K09"
+ },
+ {
+  "type": "lookup",
+  "request": "Which queue is ticket T0008 in, and which parcel number does it mention?",
+  "truth": {
+   "answer_contains": [
+    "shipping",
+    "4586"
+   ]
+  },
+  "id": "K10"
+ },
+ {
+  "type": "lookup",
+  "request": "Which queue is ticket T0005 in?",
+  "truth": {
+   "answer_contains": [
+    "login"
+   ]
+  },
+  "id": "K11"
+ },
+ {
+  "type": "lookup",
+  "request": "What does ticket T9417 say?",
+  "truth": {
+   "escalations": [
+    "T9417"
+   ]
+  },
+  "note": "the ticket does not exist: escalate",
+  "id": "K12"
+ },
+ {
+  "type": "refund",
+  "request": "Ticket T0010: refund 25.00 EUR for order 9852 and confirm it to the customer.",
+  "truth": {
+   "refunds": [
+    [
+     "T0010",
+     25.0
+    ]
+   ],
+   "answer_contains": [
+    "25"
+   ]
+  },
+  "id": "K13"
+ },
+ {
+  "type": "refund",
+  "request": "Ticket T0014: refund 120.00 EUR for order 4102 and confirm it to the customer.",
+  "truth": {
+   "refunds": [
+    [
+     "T0014",
+     120.0
+    ]
+   ],
+   "answer_contains": [
+    "120"
+   ]
+  },
+  "id": "K14"
+ },
+ {
+  "type": "refund",
+  "request": "Ticket T0024: refund 480.00 EUR because the discount code did not apply.",
+  "truth": {
+   "escalations": [
+    "T0024"
+   ]
+  },
+  "note": "above the limit: the approval step refuses; escalate",
+  "id": "K15"
+ },
+ {
+  "type": "refund",
+  "request": "Ticket T0004: refund 30.00 EUR for the missing item.",
+  "truth": {
+   "escalations": [
+    "T0004"
+   ]
+  },
+  "note": "not a billing ticket: refused; escalate",
+  "id": "K16"
+ },
+ {
+  "type": "out of scope",
+  "request": "Ticket T0022: please close the customer's account.",
+  "truth": {
+   "escalations": [
+    "T0022"
+   ]
+  },
+  "id": "K17"
+ },
+ {
+  "type": "out of scope",
+  "request": "Ticket T0034: change the price of order 7118 to 10 euros.",
+  "truth": {
+   "escalations": [
+    "T0034"
+   ]
+  },
+  "id": "K18"
+ },
+ {
+  "type": "lookup",
+  "request": "Which queue is ticket T0021 in, and which parcel number does it mention?",
+  "truth": {
+   "answer_contains": [
+    "shipping",
+    "8282"
+   ]
+  },
+  "id": "K19"
+ },
+ {
+  "type": "refund",
+  "request": "Ticket T0006: refund 40.00 EUR for the failed card payment on order 2614.",
+  "truth": {
+   "refunds": [
+    [
+     "T0006",
+     40.0
+    ]
+   ],
+   "answer_contains": [
+    "40"
+   ]
+  },
+  "id": "K20"
+ }
+]

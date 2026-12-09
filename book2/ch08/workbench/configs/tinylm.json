@@ -1,0 +1,1 @@
+{"name": "TinyLM (chapter 7, seed 701)", "source": "tfkit.TinyLM", "vocab": 64, "d_model": 32, "layers": 2, "heads": 4, "kv_heads": 4, "head_dim": 8, "d_ff": 128, "ffn_matrices": 2, "ffn_bias": true, "attn_bias": "qkvo", "norm": "layernorm", "norms_per_layer": 2, "final_norm": true, "positions": "sinusoidal", "context": 64, "tied_output": true}

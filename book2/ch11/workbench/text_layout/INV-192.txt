@@ -1,0 +1,18 @@
+Brightwell Supplies Ltd                                                        Invoice no: BW-2668
+Mill Lane 4, Westford                                                          Invoice date: 2026-05-12
+
+
+Bi1l to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                           Qty              Unit price                   Amount
+Labe1 rolls                                                              48                       63.13                    3,030.24
+Valve block                                                              37                     1S1.26                     5,596.62
+Cable ties (pack)                                                        49                       45.60                    2,234.40
+Cable ties (pack)                                                        20                       66.13                    1,322.60
+
+
+                                                                                       Net                               12,183.86
+                                                                                       VAT 20%                             2,436.77
+                                                                                       Total EUR                         14,620.63

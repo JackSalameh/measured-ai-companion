@@ -1,0 +1,29 @@
+Brightwell Supp1ies Ltd
+Mill Lane 4, Westford
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: BW-2626
+Invoice date: 2026-01-27
+Purchase order: PO-444
+Description
+Qty
+Unit price
+Amount
+Valve block
+42
+174.49
+7328.58
+Shipping cartons
+16
+375.51
+6,008.16
+Bolts M8 (box)
+l9
+34.29
+651.51
+Net
+13,988.25
+VAT 20%
+2,797.65
+Total EUR
+16,785.90
+

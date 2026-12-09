@@ -1,0 +1,28 @@
+Kestrel Metals GmbH
+Hafenstrasse 12, Nordhaven
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no
+KM-2666
+Date
+2026-04-09
+PO
+PO-749
+Description
+Qty
+Unit price
+Amount
+Seal kit
+39
+305.78
+11,925.42
+Seal kit
+14
+275.79
+3,861.06
+Net
+15,786.48
+VAT 20%
+3,157.30
+Total EUR
+18,943.78
+

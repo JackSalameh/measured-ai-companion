@@ -1,0 +1,13 @@
+One isolation tree on 8 values of log10(amount), subsample 8 (all), height limit 3; seed 61
+  split at 3.260
+    split at 2.916
+      split at 2.807
+        leaf with 3 point(s), depth 3, correction c(3) = 1.207
+        leaf with 1 point(s), depth 3, correction c(1) = 0.000
+      split at 3.001
+        leaf with 2 point(s), depth 3, correction c(2) = 1.000
+        leaf with 1 point(s), depth 3, correction c(1) = 0.000
+    leaf with 1 point(s), depth 1, correction c(1) = 0.000
+  value    2.60  2.70  2.80  2.90  2.95  3.00  3.10  4.60
+  h(x)     4.21  4.21  4.21  3.00  4.00  4.00  3.00  1.00
+  c(8) = 3.296; score 2^(-h/c(8)): 0.413 0.413 0.413 0.532 0.431 0.431 0.532 0.810

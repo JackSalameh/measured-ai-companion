@@ -1,0 +1,25 @@
+Brightwe1l Supplies Ltd
+Mill Lane 4, Westford
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: BW-2679
+Invoice date: 2026-03-18
+Purchase order: PO-356
+Description
+Qty
+Unit price
+Amount
+Work gloves (pair)
+1S
+196.8B
+2,953.20
+Pallet wrap
+30
+181.22
+5,436.60
+Net
+8,3B9.80
+VAT 20%
+1,677.96
+Total EUR
+10,067.76
+

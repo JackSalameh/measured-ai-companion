@@ -1,0 +1,36 @@
+Orchard Textiles Ltd
+Weavers Yard 9, Eastbury
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: OT-2644
+Invoice date: 2026-06-04
+Description
+Qty
+Unit price
+Amount
+Seal kit
+19
+85.62
+1,626.78
+Shipping cartons
+11
+142.71
+1,569.81
+Steel brackets
+1
+328.65
+328.65
+Glass jars (case)
+22
+155.55
+3,422.10
+Glass jars (case)
+50
+330.34
+16,517.00
+Net
+23,464.34
+VAT 20%
+4,692.87
+Total EUR
+28,157.21
+

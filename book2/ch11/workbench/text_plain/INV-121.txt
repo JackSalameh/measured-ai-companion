@@ -1,0 +1,24 @@
+Brightwell Supplies Ltd
+Mill Lane 4, Westford
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: BW-2640
+Invoice date: 2026-04-09
+Description
+Qty
+Unit price
+Amount
+Label rolls
+46
+106.03
+4,877.38
+Valve block
+41
+123.62
+5,068.42
+Net
+9,945.80
+VAT 20%
+1,989.16
+Total EUR
+11,934.96
+

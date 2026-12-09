@@ -1,0 +1,20 @@
+WB2.9-a  Context budget planner: window 2,048 tokens, 300 reserved for the answer (Volume I BPE counts)
+policy: truncate
+   instructions        272 tokens (always kept)
+   tool definition     344 tokens (always kept)
+   current message      10 tokens (always kept)
+   left for history and retrieval: 1,122
+   history           1101 tokens: 48 of 80 lines kept (all lines would take 1,851)
+   retrieved            0 tokens: 0 of 40 tickets kept (all would take 873)
+   unused              21 tokens
+   older history (all but the newest 4 exchanges): order or parcel numbers still visible 8 of 12; older customer turns kept word for word 20 of 36
+policy: compact
+   instructions        272 tokens (always kept)
+   tool definition     344 tokens (always kept)
+   current message      10 tokens (always kept)
+   left for history and retrieval: 1,122
+   history            492 tokens: 9 of 9 lines kept (all lines would take 492)
+   retrieved          625 tokens: 28 of 40 tickets kept (all would take 873)
+   unused               5 tokens
+   older history (all but the newest 4 exchanges): order or parcel numbers still visible 12 of 12; older customer turns kept word for word 0 of 36
+tool definition as sent: {"name": "lookup_ticket", "description": "Return one support...

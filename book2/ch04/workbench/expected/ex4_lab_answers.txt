@@ -1,0 +1,6 @@
+Lab. Early stopping with validation on an unseen bearing size (seed 411)
+  test 7 mils, validation 14 mils: stopped after 4 epochs, best epoch 1, test balanced accuracy 0.405
+  test 14 mils, validation 21 mils: stopped after 4 epochs, best epoch 1, test balanced accuracy 0.590
+  test 21 mils, validation 28 mils: stopped after 5 epochs, best epoch 2, test balanced accuracy 0.408
+  test 28 mils, validation 7 mils: stopped after 5 epochs, best epoch 2, test balanced accuracy 0.500
+  mean 0.476

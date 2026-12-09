@@ -1,0 +1,17 @@
+Orchard Textiles Ltd                                                          Invoice no: OT-2629
+Weavers Yard 9, Eastbury                                                      Invoice date: 2026-01-19
+
+
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                           Qty              Unit price                  Amount
+Valve block                                                               7                     238.49                    1,669.43
+Seal kit                                                                 16                     323.69                    5,179.04
+Seal kit                                                                 35                        3.34                     116.90
+
+
+                                                                                       Net                                6,965.37
+                                                                                       VAT 20%                            1,393.07
+                                                                                       Total EUR                          8,358.44

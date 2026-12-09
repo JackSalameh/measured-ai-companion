@@ -1,0 +1,38 @@
+Larch Packaging Ltd
+Dock Road 21, Southport
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no
+LP-2648
+Date
+2026-01-27
+Description
+Qty
+Unit price
+Amount
+Shipping cartons
+15
+80.02
+1,200.30
+Bolts M8 (box)
+35
+361.95
+12,668.25
+Glass jars (case)
+31
+322.72
+10,004.32
+Hydraulic hose 1 m
+46
+97.93
+4,504.78
+Shipping cartons
+4
+385.18
+l,540.72
+Net
+29,918.37
+VAT 20%
+5,98367
+Total EUR
+35,902.04
+

@@ -1,0 +1,33 @@
+WB2.5-b. Calibration and intervals
+Part 1. Calibration (confidence = largest class probability; 10 equal-width bins)
+  seen bearings (random split, fold 1): 519 segments, accuracy 1.000, mean confidence 0.997, ECE 0.003, NLL 0.003
+    bin upper edge    0.1   0.2   0.3   0.4   0.5   0.6   0.7   0.8   0.9   1.0
+    segments            0     0     0     0     0     1     0     0     2   516
+    mean confidence     -     -     -     -     - 0.597     -     - 0.868 0.999
+    accuracy            -     -     -     -     - 1.000     -     - 1.000 1.000
+  unseen bearings (held-out sizes): 2595 segments, accuracy 0.501, mean confidence 0.976, ECE 0.476, NLL 5.644
+    bin upper edge    0.1   0.2   0.3   0.4   0.5   0.6   0.7   0.8   0.9   1.0
+    segments            0     0     0     1     1    25    44    42    81  2401
+    mean confidence     -     -     - 0.399 0.473 0.548 0.650 0.754 0.861 0.995
+    accuracy            -     -     - 0.000 1.000 0.520 0.455 0.452 0.580 0.499
+
+  temperature fitted on seen-bearing validation: T = 0.011; on unseen bearings: accuracy 0.501, mean confidence 1.000, ECE 0.499, NLL 287.908
+  (the search interval for T is 0.01 to 100; a value at an end means the likelihood kept improving toward it)
+  temperature cross-fitted on the other held-out sizes: T = 61.30, 12.73, 16.98, 11.40 (for 7, 14, 21, 28 mils); accuracy 0.501, mean confidence 0.510, ECE 0.283, NLL 1.130
+
+Part 2. Balanced accuracy of the network on unseen bearings, pooled: 0.507
+  resampling segments  (2595 units): 95% percentile interval 0.489 to 0.526 (width 0.037; 2000 usable resamples)
+  resampling bearings  (  11 units): 95% percentile interval 0.222 to 0.802 (width 0.580; 1915 usable resamples)
+
+Part 3. A proportion of k out of n = 11 units: three 95% intervals and their exact coverage
+  k =  9: percentile bootstrap 0.545 to 1.000; Wilson 0.523 to 0.949; Clopper-Pearson 0.482 to 0.977
+  k =  6: percentile bootstrap 0.273 to 0.818; Wilson 0.280 to 0.787; Clopper-Pearson 0.234 to 0.833
+  true proportion          0.50   0.70   0.80   0.90   0.95
+  percentile bootstrap    0.935  0.865  0.902  0.683  0.430
+  Wilson                  0.935  0.959  0.950  0.981  0.898
+  Clopper-Pearson         0.988  0.959  0.988  0.981  0.985
+
+Part 4. Network and rule on the same 44 records (majority vote)
+  both right 12, both wrong 2, only the network right 10, only the rule right 20; exact McNemar p = 0.0987
+  pooled balanced accuracy: network 0.507, rule 0.668; rule alone, bootstrap over bearings (seed 504) 95% 0.442 to 0.838 (width 0.396)
+  balanced accuracy, rule minus network: 0.161; paired bootstrap over bearings 95% -0.225 to 0.572 (1913 usable resamples; share of resamples at or below 0: 0.227)

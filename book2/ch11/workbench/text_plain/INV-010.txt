@@ -1,0 +1,38 @@
+Larch Packaging Ltd
+Dock Road 21, Southport
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no
+LP-2636
+Date
+2026-02-05
+Description
+Qty
+Unit price
+Amount
+Work gloves (pair)
+20
+194.26
+3,885.20
+Glass jars (case)
+9
+6.61
+59.49
+Cable ties (pack)
+34
+337.94
+11,489.96
+Shipping cartons
+2
+339.38
+678.76
+Valve block
+23
+184.08
+4,233.84
+Net
+20,347.25
+VAT 20%
+4,069.45
+Total EUR
+24,416.70
+

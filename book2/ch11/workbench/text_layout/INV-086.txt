@@ -1,0 +1,17 @@
+Moselle Verre SARL                                                             Invoice no: MV-2686
+Rue du Port 8, Vieilleville                                                    Invoice date: 11.04.2026
+
+
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                            Qty              Unit price                  Amount
+Steel brackets                                                             5                     148,95                      744,75
+Steel brackets                                                           19                       47,15                      895,85
+Glass jars (case)                                                        27                      245,02                    6.615,54
+
+
+                                                                                        Net                                8.256,14
+                                                                                        VAT 20%                            1.651,23
+                                                                                        Total EUR                          9.907,37

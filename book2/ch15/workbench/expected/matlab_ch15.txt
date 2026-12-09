@@ -1,0 +1,4 @@
+% Output of wb2_15_check.m, run with MATLAB on the author's PC on 9 Dec 2026 (G5)
+latency (ms): n 36; mean 1920; nearest-rank p50 1790, p90 2874, p95 3130, p99 3821; max 3821; min 702; above mean 17
+MATLAB prctile (interpolated): p50 1849.5, p90 2866.8, p95 3110.5, p99 3821.0
+tokens: input mean 268 (max 328), output mean 25.5 (max 70); cost per thousand requests 0.1723 mean, 0.2540 max

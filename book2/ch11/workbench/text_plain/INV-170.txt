@@ -1,0 +1,36 @@
+Kestrel Metals GmbH
+Hafenstrasse 12, Nordhaven
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no
+KM-2664
+Date
+2026-04-25
+PO
+PO-512
+Description
+Qty
+Unit price
+Amount
+Valve block
+5
+373.52
+1,867.60
+Cotton fabric (m)
+40
+198.98
+7,959.20
+Bolts M8 (box)
+10
+248.06
+2,480.60
+Glass jars (case)
+29
+96.69
+2,804.01
+Net
+15,111.41
+VAT 20%
+3,022.28
+Total EUR
+18,133.69
+

@@ -1,0 +1,14 @@
+MATLAB R2026a (26.1.0.3346908) Update 5, author's PC, 9 Dec 2026, run through the session's MATLAB connection:
+wb2_12_check  80 attempts
+harness 1: accepted 0/20 (workflow 15/20); only agent 0, only workflow 15, McNemar p = 6.1e-05
+   calls per task mean 6.00 (max 6); prompt tokens mean 2530, total 50599
+   stops: step budget 20;
+   self-check yes on 17 of 20 rejected runs
+   retried 20, accepted on retry 0
+harness 2: accepted 0/20 (workflow 15/20); only agent 0, only workflow 15, McNemar p = 6.1e-05
+   calls per task mean 3.70 (max 6); prompt tokens mean 1219, total 24374
+   stops: no progress 19; step budget 1;
+   self-check yes on 15 of 20 rejected runs
+   retried 20, accepted on retry 0
+harness 2 against 1: only 2 0, only 1 0, McNemar p = 1
+All values match the Python outputs (wb2_12_a_loop.txt).

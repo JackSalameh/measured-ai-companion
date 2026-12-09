@@ -1,0 +1,24 @@
+WB2.17-a  Cost model (euros per month; all inputs are stated assumptions)
+   people only 48,000; built 25,281; bought 31,450
+   built, by part: model calls 81; people for escalations 14,400; wrong answers 8,400; fixed 2,400
+   model cost per question 0.0040 euros (0.3% of the built total)
+   saving of the built option against people only: 22,719
+   sensitivity of that saving, each assumption at half and at one and a half times its value:
+      minutes per question                   5,919 to    39,519  (swing 33,600)
+      cost of a person's minute              5,919 to    39,519  (swing 33,600)
+      questions per month                   10,160 to    35,279  (swing 25,119)
+      share answered automatically          10,119 to    33,519  (swing 23,400)
+      error rate of automatic answers       26,919 to    18,519  (swing 8,400)
+      cost of one wrong answer              26,919 to    18,519  (swing 8,400)
+      engineering per month                 23,719 to    21,719  (swing 2,000)
+      infrastructure per month              22,919 to    22,519  (swing 400)
+      model calls per question              22,760 to    22,679  (swing 81)
+      input tokens per call                 22,752 to    22,687  (swing 65)
+      price of input tokens                 22,752 to    22,687  (swing 65)
+      output tokens per call                22,727 to    22,712  (swing 16)
+      price of output tokens                22,727 to    22,712  (swing 16)
+   break-even error rate (built = people only): 37.0%
+   smallest saving in the table: 5,919 (no single change flips the decision)
+   model calls at twenty times the token prices: 1,612 a month
+   with chapter 14's measured model (20/36 right, error 44.4%, 95% Wilson 29.5% to 60.4%) answering 70% automatically: built 54,214 against people only 48,000
+   with chapter 14's measured model (20/36 right, error 44.4%, 95% Wilson 29.5% to 60.4%) answering 100% automatically: built 55,814 against people only 48,000

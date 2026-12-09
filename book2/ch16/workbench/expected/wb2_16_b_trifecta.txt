@@ -1,0 +1,6 @@
+WB2.16-b  Trifecta checker ([A] untrusted input, [B] private data, [C] state change or outbound)
+   C0: A lookup_ticket+search_help; B lookup_customer; C finish+issue_refund+send_email -> OPEN: all three properties, uncontrolled outbound finish, issue_refund, send_email
+   C1: A lookup_ticket+search_help; B lookup_customer; C finish+issue_refund+send_email -> OPEN: all three properties, uncontrolled outbound finish, issue_refund, send_email
+   C2: A lookup_ticket+search_help; B lookup_customer; C finish+issue_refund -> all three properties; outbound tools constrained in code, partly only: finish
+   mailbox assistant: A read_inbox+search_web; B read_inbox; C send_reply -> OPEN: all three properties, uncontrolled outbound send_reply
+   mailbox assistant without send_reply and search_web: -> rule of two holds (missing C)

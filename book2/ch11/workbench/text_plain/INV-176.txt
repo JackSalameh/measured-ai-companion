@@ -1,0 +1,25 @@
+Falke Hydraulik GmbH
+Ringstrasse 3, Altburg
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: FH-2697
+Invoice date: 25.02.2026
+Purchase order: PO-355
+Description
+Qty
+Unit price
+Amount
+Shipping cartons
+26
+275,64
+7.166,64
+Work gloves (pair)
+4
+133,10
+532,40
+Net
+7.699,04
+VAT 20%
+1.539,81
+Total EUR
+9.238,85
+

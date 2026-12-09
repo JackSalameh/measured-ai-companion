@@ -1,0 +1,25 @@
+ex7_counts  Parameters and arithmetic from published configurations
+1  Vaswani et al. 2017 (vocabulary 37,000 shared; biases; no position parameters)
+   base encoder 18,914,304  decoder 25,224,192  embedding 18,944,000  total 63,082,496  (63.1 million; paper 65)
+        vocabulary sizes that would round to 65 million: 39,769 to 41,721
+   big  encoder 75,577,344  decoder 100,780,032  embedding 37,888,000  total 214,245,376  (214.2 million; paper 213)
+        vocabulary sizes that would round to 213 million: 35,296 to 36,272
+   base without any bias: 63,014,912
+2  GPT-2 (Radford et al. 2019): vocabulary 50,257, context 1,024, d_ff = 4 d_model
+   12 layers, d_model  768:   124,439,808  (  124.4 million; paper 117)
+   24 layers, d_model 1024:   354,823,168  (  354.8 million; paper 345)
+   36 layers, d_model 1280:   774,030,080  (  774.0 million; paper 762)
+   48 layers, d_model 1600: 1,557,611,200  ( 1557.6 million; paper 1542)
+3  Mixtral (Jiang et al. 2024): 8 experts, 2 active per token
+   attention per layer 41,943,040; one expert 176,160,768; eight experts 1,409,286,144
+   routers and normalizations together: 1,314,816 (0.003% of the total)
+   total 46,702,792,704 (46.7 billion; paper 47B)  active per token 12,879,925,248 (12.9 billion; paper 13B); active share 0.28
+4  Arithmetic per layer, d_model 512, d_ff 2048 (multiply-add = 2 operations)
+   n    512: projections     1.07 G  attention     0.54 G  feed-forward     2.15 G  attention share 0.14
+   n   1024: projections     2.15 G  attention     2.15 G  feed-forward     4.29 G  attention share 0.25
+   n   3072: projections     6.44 G  attention    19.33 G  feed-forward    12.88 G  attention share 0.50
+   n   8192: projections    17.18 G  attention   137.44 G  feed-forward    34.36 G  attention share 0.73
+   n  32768: projections    68.72 G  attention  2199.02 G  feed-forward   137.44 G  attention share 0.91
+   with d_ff = 4 d, the n^2 terms (4 n^2 d) equal the rest (24 n d^2) when n = 6 d = 3,072
+   one 2,048 x 2,048 weight matrix of 4-byte numbers, if stored whole: 16.8 MB = 16 MiB (per head, per layer)
+   one 32,768 x 32,768 weight matrix of 4-byte numbers, if stored whole: 4,295.0 MB = 4,096 MiB (per head, per layer)

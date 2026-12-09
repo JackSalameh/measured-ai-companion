@@ -3,7 +3,7 @@
 Workbench programs and data for the *Measured AI* book series by Jack Salameh:
 
 - Volume I, *Beginner's Journey Into AI*
-- Volume II, *Intermediate Mastery* (forthcoming)
+- Volume II, *Intermediate Mastery*
 - Volume III, *Professional Strategies* (forthcoming)
 
 ## Download
@@ -20,11 +20,15 @@ instead, and `git pull` later to receive corrections.
 
 ```text
 measured-ai-companion/
+  requirements.txt     the library versions Volume II was tested with
   book1/
     ch01/workbench/    one folder per chapter: the programs, their test file,
     ch02/workbench/    any input files, and expected/ (the exact output each
     ...                program must print, with its SHA-256 checksum)
     ch16/workbench/
+  book2/
+    check_setup.py     Volume II software check (versions and one program per project)
+    ch01/workbench/    ... ch17/workbench/, same layout as book1
   workbench/
     data/              the series datasets shared by several chapters:
                        generators, DATA_CARD.md, and out/ (tickets, ledger,
@@ -66,6 +70,52 @@ Or run the capstone's portfolio runner, which runs every chapter's checks and pr
 cd book1/ch16/workbench
 python wb1_16_a_portfolio_runner.py
 ```
+
+## Volume II
+
+Install the libraries once, in the top folder:
+
+```text
+python -m pip install -r requirements.txt        (python3 on macOS and Linux)
+python book2/check_setup.py
+```
+
+The software check prints the library versions and runs one program from each of the three
+portfolio projects; every line must say *match*. To run every Volume II check and print one
+table, run the portfolio runner of chapter 17:
+
+```text
+cd book2/ch17/workbench
+python wb2_17_b_portfolio_runner.py
+```
+
+Chapters 3 to 5 use the public Case Western Reserve University bearing data, which is not stored
+here: `book2/ch03/workbench/get_cwru.py` downloads it, and the environment variable
+`MEASUREDAI_CWRU` tells the programs where it is. Without it, those checks are skipped. The
+language-model chapters (8 to 16) replay recorded runs of a small local model from the files in
+their folders, so no network, server or key is needed.
+
+## Contents of Volume II
+
+| Folder | Chapter |
+|---|---|
+| `book2/ch01/workbench` | 1. Machine-learning pipelines |
+| `book2/ch02/workbench` | 2. Signals for AI |
+| `book2/ch03/workbench` | 3. Condition monitoring with machine learning |
+| `book2/ch04/workbench` | 4. Deep learning in practice |
+| `book2/ch05/workbench` | 5. Uncertainty and evaluation of models |
+| `book2/ch06/workbench` | 6. Analytics for ledgers |
+| `book2/ch07/workbench` | 7. Transformers in depth |
+| `book2/ch08/workbench` | 8. Local models and inference basics |
+| `book2/ch09/workbench` | 9. Context engineering and structured output |
+| `book2/ch10/workbench` | 10. Retrieval-augmented generation |
+| `book2/ch11/workbench` | 11. Document and multimodal AI |
+| `book2/ch12/workbench` | 12. Agents: tools, harnesses and loops |
+| `book2/ch13/workbench` | 13. AI-assisted software engineering |
+| `book2/ch14/workbench` | 14. Evaluating language-model systems |
+| `book2/ch15/workbench` | 15. Building, shipping and observing |
+| `book2/ch16/workbench` | 16. Security, privacy and reliability |
+| `book2/ch17/workbench` | 17. Capstones and decisions |
 
 ## Contents of Volume I
 

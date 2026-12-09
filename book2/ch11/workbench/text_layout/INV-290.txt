@@ -1,0 +1,18 @@
+Falke Hydraulik GmbH                                                           Invoice no: FH-2741
+Ringstrasse 3, Altburg                                                         Invoice date: 23.02.2026
+                                                                               Purchase order: PO-126
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                           Qty              Unit price                  Amount
+Pallet wrap                                                               5                     386,25                    1.931,25
+Steel brackets                                                           47                     104,03                    4.889,41
+Cotton fabric (m)                                                        37                     253,34                    9.373,58
+Pallet wrap                                                              45                     202,91                    9.130,95
+Cotton fabric (m)                                                        44                     157,64                    6.936,16
+
+
+                                                                                       Net                               32.261,35
+                                                                                       VAT 20%                            6.452,27
+                                                                                       Total EUR                         38.713,62

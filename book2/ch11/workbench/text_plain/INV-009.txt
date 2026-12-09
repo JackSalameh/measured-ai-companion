@@ -1,0 +1,25 @@
+Brightwell Supplies Ltd
+Mill Lane 4, Westford
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: BW-2601
+Invoice date: 2026-02-16
+Purchase order: PO-594
+Description
+Qty
+Unit price
+Amount
+Hydraulic hose l m
+34
+185.53
+6,308.02
+Cotton fabric (m)
+44
+1S4.80
+6,B11.20
+Net
+13,119.22
+VAT 20%
+2,623.84
+Total EUR
+15,743.06
+

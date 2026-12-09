@@ -1,0 +1,28 @@
+Falke Hydraulik GmbH
+Ringstrasse 3, Altburg
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: FH-2648
+Invoice date: 20.02.2026
+Description
+Qty
+Unit price
+Amount
+Bolts M8 (box)
+4
+294,97
+1.179,88
+Hydraulic hose 1 m
+13
+283,41
+3.684,33
+Cotton fabric (m)
+44
+90,56
+3.984,64
+Net
+8.848,85
+VAT 20%
+1.769,77
+Total EUR
+10.618,62
+

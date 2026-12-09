@@ -1,0 +1,25 @@
+8rightwell Supplies Ltd
+Mill Lane 4, Westford
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: 8W-2703
+Invoice date: 2026-01-12
+Purchase order: PO-747
+Description
+Qty
+Unit price
+Amount
+Hydraulic hose 1 m
+28
+10B.48
+3037.44
+Valve block
+11
+341.94
+3761.34
+Net
+6,798.78
+VAT 20%
+1,359.76
+Total EUR
+8,158.54
+

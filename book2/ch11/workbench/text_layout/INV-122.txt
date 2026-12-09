@@ -1,0 +1,17 @@
+Moselle Verre SARL                                                             Invoice no: MV-2701
+Rue du Port 8, Vieilleville                                                    Invoice date: 25.05.2026
+
+
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                            Qty              Unit price                  Amount
+Cotton fabric (m)                                                         17                     236,26                    4.016,42
+Label rolls                                                               41                     232,62                    9.537,42
+Seal kit                                                                  30                     336,67                   10.100,10
+
+
+                                                                                        Net                               23.653,94
+                                                                                        VAT 20%                            4.730,79
+                                                                                        Total EUR                         28.384,73

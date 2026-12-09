@@ -1,0 +1,36 @@
+Kestrel Metals GmbH
+Hafenstrasse 12, Nordhaven
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no
+KM-2644
+Date
+2026-06-21
+PO
+PO-823
+Description
+Qty
+Unit price
+Amount
+Bolts M8 (box)
+40
+43.86
+1,754.40
+Valve block
+42
+276.87
+11,628.54
+Hydraulic hose 1 m
+5
+47.66
+238.30
+Bolts M8 (box)
+8
+313.60
+2,508.80
+Net
+16,130.04
+VAT 20%
+3,226.01
+Total EUR
+19,356.05
+

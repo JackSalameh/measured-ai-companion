@@ -1,0 +1,20 @@
+0.00.340.465 D create_tensor: loading tensor output.weight
+0.00.340.419 D create_tensor: loading tensor token_embd.weight
+0.00.356.227 I llama_kv_cache: n_rot_k = 0, n_embd_head_k_all = 64
+0.00.356.228 I llama_kv_cache: n_rot_v = 0, n_embd_head_k_all = 64
+0.00.356.224 I llama_kv_cache: size =   48.00 MiB (  4096 cells,  24 layers,  1/1 seqs), K (f16):   24.00 MiB, V (f16):   24.00 MiB
+0.00.107.479 I llama_model_loader: - type  f32:  121 tensors
+0.00.107.481 I llama_model_loader: - type q4_K:   12 tensors
+0.00.107.480 I llama_model_loader: - type q5_0:  133 tensors
+0.00.107.482 I llama_model_loader: - type q6_K:   12 tensors
+0.00.107.481 I llama_model_loader: - type q8_0:   13 tensors
+0.00.107.488 I print_info: file size   = 462.96 MiB (6.16 BPW) 
+0.00.107.486 I print_info: file type   = Q4_K - Medium
+0.00.340.317 I print_info: model params          = 630.17 M
+0.00.340.212 I print_info: n_embd                = 896
+0.00.340.278 I print_info: n_embd_head_k         = 64
+0.00.340.285 I print_info: n_embd_k_gqa          = 128
+0.00.340.266 I print_info: n_head                = 14
+0.00.340.271 I print_info: n_head_kv             = 2
+0.00.340.213 I print_info: n_layer               = 24
+0.00.922.892 I system_info: n_threads = 4 (n_threads_batch = 4) / 8 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 

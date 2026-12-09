@@ -1,0 +1,28 @@
+Orchard Textiles Ltd
+Weavers Yard 9, Eastbury
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: OT-2687
+Invoice date: 2026-04-23
+Description
+Qty
+Unit price
+Amount
+Cotton fabric (m)
+27
+44.61
+1,204.47
+Bolts M8 (box)
+25
+375.92
+9,398.00
+Cable ties (pack)
+15
+126.94
+1,904.10
+Net
+12,506.57
+VAT 20%
+2,501.31
+Total EUR
+15,007.88
+

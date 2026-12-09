@@ -1,0 +1,34 @@
+Section A. Spectra and the 2-4 kHz band-pass (Butterworth design order 4, so 8 poles; zero-phase)
+  R001 healthy: total RMS 0.773 m/s^2, band RMS 0.110 m/s^2
+  R004 faulty: total RMS 0.893 m/s^2, band RMS 0.468 m/s^2
+  R004, 256-sample segments (46.88 Hz bins): peaks near 3 kHz at 2953 Hz
+  R004, 2048-sample segments (5.86 Hz bins): peaks near 3 kHz at 2801, 2889, 2977, 3064, 3152 Hz; spacing 87.9 Hz
+
+Section B. Band energy frame by frame in R004 (Hann frames, hop 16 samples)
+   frame  duration      bin  depth  strongest rhythm
+      64     5.3 ms  187.5 Hz   0.99          87.3 Hz
+     128    10.7 ms   93.8 Hz   0.96          87.8 Hz
+     256    21.3 ms   46.9 Hz   0.47          87.8 Hz
+    2048   170.7 ms    5.9 Hz   0.04           1.2 Hz
+
+Section C. Decimation by 5 (12,000 to 2,400 samples per second); power between 450 and 750 Hz
+  record            before  every 5th sample  decimate (filter first)
+  R001 healthy      0.0022            0.0112                   0.0021
+  R004 faulty       0.0024            0.1740                   0.0025
+  the 3,000 Hz resonance folds to |3000 - 2400| = 600 Hz in the new band (Nyquist 1200 Hz)
+
+Section D. Features for all 120 records (Welch, 1,024-sample Hann segments, half overlap)
+  band mean square         healthy     0.0001 to     0.0141   faulty     0.2198 to     0.2304
+  band fraction            healthy     0.0154 to     0.0461   faulty     0.2161 to     0.3356
+  centroid (Hz)            healthy   164.5072 to   432.4005   faulty   759.3551 to  1163.5009
+  peak frequency (Hz)      healthy    23.4375 to    23.4375   faulty    23.4375 to    23.4375
+  current sidebands (dB)   healthy   -92.6071 to   -72.6920   faulty   -30.4847 to   -30.4249
+  records logged in g (vibration divided by 9.80665):
+    R018: band mean square 0.01412 -> 0.0001468 (ratio 96.17); band fraction 0.0254 -> 0.0254; centroid 246.9 -> 246.9 Hz
+    R059: band mean square 0.01393 -> 0.0001448 (ratio 96.17); band fraction 0.0220 -> 0.0220; centroid 214.9 -> 214.9 Hz
+    R102: band mean square 0.01329 -> 0.0001382 (ratio 96.17); band fraction 0.0270 -> 0.0270; centroid 265.4 -> 265.4 Hz
+  what if R004 (faulty) had been logged in g: band mean square 0.2198 -> 0.0023 (largest healthy value in m/s^2: 0.0141); band fraction 0.2758 -> 0.2758
+
+Section E. One pass against zero-phase: lag of the band-passed burst envelope behind the planted one, R004
+  one pass   +5 samples (+0.42 ms)
+  zero-phase +0 samples (+0.00 ms)

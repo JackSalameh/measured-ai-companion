@@ -1,0 +1,23 @@
+WB2.5-a. Curves and areas
+Part 1. Hand example: scores 0.9 0.8 0.7 0.6 0.55 0.4 0.3 0.2, labels 1 1 0 1 0 0 1 0
+  threshold   0.90  0.80  0.70  0.60  0.55  0.40  0.30  0.20
+  TPR         0.25  0.50  0.50  0.75  0.75  0.75  1.00  1.00
+  FPR         0.00  0.00  0.25  0.25  0.50  0.75  0.75  1.00
+  recall      0.25  0.50  0.50  0.75  0.75  0.75  1.00  1.00
+  precision   1.00  1.00  0.67  0.75  0.60  0.50  0.57  0.50
+  ROC area: trapezoid 0.7500, pair count 0.7500; average precision 0.8304
+
+Part 2. Inner race against the rest, 2595 segments of unseen bearings (944 inner race, prevalence 0.364)
+  network P(inner race)    ROC area: trapezoid 0.5936, pair count 0.5936, |difference| 0.0e+00; average precision 0.415
+  envelope ratio at BPFI   ROC area: trapezoid 0.8068, pair count 0.8068, |difference| 0.0e+00; average precision 0.841
+
+  operating point: the threshold with the largest TPR at FPR of 0.05 or less; precision at other prevalences
+  score                       TPR    FPR   precision at prevalence 0.364  0.10   0.01
+  network P(inner race)     0.068  0.050                          0.438  0.132  0.014
+  envelope ratio at BPFI    0.726  0.050                          0.893  0.619  0.129
+
+Part 3. ROC areas with 95% percentile intervals over bearings (1984 usable resamples of 2,000)
+  network P(inner race)    0.253 to 0.903
+  envelope ratio at BPFI   0.409 to 0.997
+  envelope minus network   -0.219 to 0.666
+  share of resamples where the envelope's area is not larger: 0.150

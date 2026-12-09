@@ -1,0 +1,15 @@
+Falke Hydraulik GmbH                                                          Invoice no: FH-2642
+Ringstrasse 3, Altburg                                                        Invoice date: 14.03.2026
+                                                                              Purchase order: PO-365
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                          Qty              Unit price                  Amount
+Hydraulic hose 1 m                                                      43                     371,57                   15.977,51
+Cable ties (pack)                                                       29                     203,93                    5.913,97
+
+
+                                                                                      Net                               21.891,48
+                                                                                      VAT 20%                            4.378,30
+                                                                                      Total EUR                         26.269,78

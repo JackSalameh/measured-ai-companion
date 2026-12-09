@@ -1,0 +1,18 @@
+Brightwell Supplies Ltd                                                        Invoice no: BW-2698
+Mill Lane 4, Westford                                                          Invoice date: 2026-03-25
+                                                                               Purchase order: PO-671
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                           Qty              Unit price                  Amount
+Steel brackets                                                           29                     239.88                     6,956.52
+Cotton fabric (m)                                                        28                     330.11                     9,243.08
+Shipping cartons                                                         36                     342.16                   12,317.76
+Pallet wrap                                                              50                        4.75                      237.50
+Glass jars (case)                                                        20                       98.71                    1,974.20
+
+
+                                                                                       Net                               30,729.06
+                                                                                       VAT 20%                             6,145.81
+                                                                                       Total EUR                         36,874.87

@@ -1,0 +1,26 @@
+Larch Packaging Ltd
+Dock Road 21, Southport
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no
+LP-2694
+Date
+2026-06-22
+Description
+Qty
+Unit price
+Amount
+Cotton fabric (m)
+8
+308.19
+2,465.52
+Pallet wrap
+3
+307.08
+921.24
+Net
+3,386.76
+VAT 20%
+677.35
+Total EUR
+4,064.11
+

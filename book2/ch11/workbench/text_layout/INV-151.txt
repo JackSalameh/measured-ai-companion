@@ -1,0 +1,19 @@
+Kestrel Metals GmbH                                                          Invoice no               Date                     PO
+Hafenstrasse 12 Nordhaven                                                   KM-2657                  2026-06-21               PO-103
+
+
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                          Qty             Unit price                  Amount
+Bolts M8 (box)                                                          24                    225.55                    5,413.20
+Hydraulic hose 1 m                                                       4                    207.91                      831.64
+Cotton fabric (m)                                                        9                    315.38                    2,83B.42
+Cotton fabric (m)                                                       19                    397.41                    7,550.79
+Bo1ts M8 (box)                                                           6                      63.81                     382.86
+
+
+                                                                                     Net                               17,016.91
+                                                                                     VAT 20%                            3,403.38
+                                                                                     Total EUR                         20,420.29

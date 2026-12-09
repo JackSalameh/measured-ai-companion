@@ -1,0 +1,27 @@
+WB2.10-a  Retrieval lab
+   corpus: 32 documents, 2012 words; 36 questions with planted answers
+1. cosine example: q=(1,1,0), a=(2,1,0), b=(0,1,3): cos(q,a) = 0.9487, cos(q,b) = 0.2236
+2. chunk size and overlap (words), recall at 3 and MRR
+   size  30, overlap  0:  88 chunks, answer inside one chunk for 34/36;  BM25 R@3 22/36 MRR 0.583;  LSA R@3 22/36 MRR 0.583
+   size  30, overlap 10: 101 chunks, answer inside one chunk for 36/36;  BM25 R@3 27/36 MRR 0.631;  LSA R@3 27/36 MRR 0.641
+   size  60, overlap  0:  56 chunks, answer inside one chunk for 36/36;  BM25 R@3 29/36 MRR 0.745;  LSA R@3 29/36 MRR 0.741
+   size  60, overlap 20:  56 chunks, answer inside one chunk for 36/36;  BM25 R@3 30/36 MRR 0.736;  LSA R@3 29/36 MRR 0.711
+   size 120, overlap  0:  32 chunks, answer inside one chunk for 36/36;  BM25 R@3 30/36 MRR 0.766;  LSA R@3 30/36 MRR 0.766
+   size 120, overlap 30:  32 chunks, answer inside one chunk for 36/36;  BM25 R@3 30/36 MRR 0.766;  LSA R@3 30/36 MRR 0.766
+3. size 60, overlap 20: 56 chunks; LSA rank 40; model embeddings: qwen2.5-0.5b-instruct-q4_k_m.gguf, mean pooling, 896 dimensions, recorded 2026-12-09
+   BM25                               R@1 24/36  R@3 30/36  R@5 30/36  R@10 30/36  MRR 0.736   R@3 by type: lexical 18/18, paraphrase 9/15, identifier 3/3
+   LSA                                R@1 23/36  R@3 29/36  R@5 30/36  R@10 30/36  MRR 0.711   R@3 by type: lexical 18/18, paraphrase 8/15, identifier 3/3
+   model embeddings                   R@1  5/36  R@3 10/36  R@5 15/36  R@10 19/36  MRR 0.245   R@3 by type: lexical 4/18, paraphrase 4/15, identifier 2/3
+   BM25 + LSA (RRF)                   R@1 24/36  R@3 30/36  R@5 30/36  R@10 31/36  MRR 0.735   R@3 by type: lexical 18/18, paraphrase 9/15, identifier 3/3
+   BM25 + model (RRF)                 R@1 16/36  R@3 21/36  R@5 23/36  R@10 29/36  MRR 0.537   R@3 by type: lexical 12/18, paraphrase 7/15, identifier 2/3
+   BM25 + LSA, model reranks top 10   R@1 14/36  R@3 21/36  R@5 26/36  R@10 31/36  MRR 0.531   R@3 by type: lexical 11/18, paraphrase 8/15, identifier 2/3
+   95% exact (Clopper-Pearson) intervals for recall at 3: BM25 30/36: 0.67 to 0.94; LSA 29/36: 0.64 to 0.92; model embeddings 10/36: 0.14 to 0.45
+4. reranking vs the order it reranks, recall at 3 per question: lost 10, gained 1; exact McNemar p = 0.0117
+   model's P(yes): mean 0.181 over 360 pairs; mean 0.344 over the 35 pairs whose chunk holds the answer; mean 0.163 over the others
+5. retrieval budget (BM25 + LSA): k, recall at k, mean words of context per question
+   k =  1: recall 24/36, 45 words
+   k =  3: recall 30/36, 130 words
+   k =  5: recall 30/36, 217 words
+   k = 10: recall 31/36, 431 words
+   reranking: 360 model calls, mean 0.538 s per call, mean 5.38 s per question on the author's PC (4 CPU threads)
+6. LSA rank: rank 5: R@3 20/36 (paraphrase 8/15); rank 10: R@3 26/36 (paraphrase 8/15); rank 20: R@3 29/36 (paraphrase 9/15); rank 40: R@3 29/36 (paraphrase 8/15)

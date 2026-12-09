@@ -1,0 +1,15 @@
+Brightwell Supplies Ltd                                                       Invoice no: BW-2614
+Mill Lane 4, Westford                                                         Invoice date: 2026-02-13
+                                                                              Purchase order: PO-916
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                          Qty              Unit price                  Amount
+Hydraulic hose 1 m                                                       2                     146.08                      292.16
+Seal kit                                                                 1                     125.01                      125.01
+
+
+                                                                                      Net                                  417.17
+                                                                                      VAT 20%                               83.43
+                                                                                      Total EUR                            500.60

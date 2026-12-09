@@ -1,0 +1,36 @@
+Orchard Textiles Ltd
+Weavers Yard 9, Eastbury
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: OT-2652
+Invoice date: 2026-03-17
+Description
+Qty
+Unit price
+Amount
+Glass jars (case)
+45
+149.03
+6,706.35
+Hydraulic hose 1 m
+15
+l17.41
+1761.15
+Work gloves (pair)
+6
+108.36
+650.16
+Bolts M8 (box)
+11
+351.52
+3,866.72
+Hydraulic hose 1 m
+39
+128.35
+5,005.65
+Net
+17,990.03
+VAT 20%
+3,598.01
+Total EUR
+21,588.04
+

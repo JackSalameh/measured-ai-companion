@@ -1,0 +1,26 @@
+WB2.4-b. 1-D network (1611 parameters), Adam lr 0.003, batch 32, 20 epochs
+  random split of segments (fold 1): balanced accuracy 1.000
+
+  held-out fault size: balanced accuracy per fold
+  model                               7 mils  14 mils  21 mils  28 mils   mean  epochs    time
+  network, plain, seed 411              1.000    0.319    0.333    0.272  0.481      20     66s
+  network, plain, seed 412              1.000    0.436    0.333    0.138  0.477      20     65s
+  network, plain, seed 413              0.790    0.366    0.338    0.240  0.433      20     69s
+  network, weight decay                 1.000    0.353    0.335    0.204  0.473      20     67s
+  network, dropout                      0.993    0.304    0.333    0.126  0.439      20     69s
+  network, augmentation                 1.000    0.246    0.333    0.143  0.430      20     65s
+  network, early stopping               0.833    0.359    0.333    0.338  0.466      20     56s
+  chapter 3 forest, 13 features         0.636    0.326    0.436    0.053  0.363
+  chapter 3 rule, no training           0.767    0.614    0.764    0.406  0.638
+
+  spread over the three seeds: mean 0.433 to 0.481; per fold, largest range 0.210
+
+  held-out fault size, majority vote of the segments of each record (Wilson 95% intervals)
+  network, plain, seed 411           records 22 of 44 (0.358 to 0.642);  bearings  5 of 11 (0.213 to 0.720)
+  network, plain, seed 412           records 22 of 44 (0.358 to 0.642);  bearings  5 of 11 (0.213 to 0.720)
+  network, plain, seed 413           records 19 of 44 (0.297 to 0.578);  bearings  4 of 11 (0.152 to 0.646)
+  network, weight decay              records 21 of 44 (0.338 to 0.621);  bearings  5 of 11 (0.213 to 0.720)
+  network, dropout                   records 21 of 44 (0.338 to 0.621);  bearings  5 of 11 (0.213 to 0.720)
+  network, augmentation              records 21 of 44 (0.338 to 0.621);  bearings  5 of 11 (0.213 to 0.720)
+  network, early stopping            records 21 of 44 (0.338 to 0.621);  bearings  5 of 11 (0.213 to 0.720)
+  total training time 476 s on this machine (NumPy, one CPU core)

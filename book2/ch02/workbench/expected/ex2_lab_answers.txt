@@ -1,0 +1,13 @@
+Lab (b). R004 band RMS, zero-phase band-pass, two end treatments
+  default padding          whole record 0.468027  interior 0.466838
+  no padding (padlen=0)    whole record 0.467901  interior 0.466838
+
+SciPy end treatments against MATLAB filtfilt, whole-record band RMS, relative difference
+  R001: default 1.5e-06, method='gust' 9.4e-05
+  R004: default 1.2e-06, method='gust' 4.8e-06
+
+Problem 3. Butterworth order 4, cutoff 150 Hz, fs = 2000 Hz: gain of the blocked tone
+  low-pass at 400 Hz   analog formula 0.0198  with warping 0.0119  digital filter 0.0119
+  high-pass at 50 Hz   analog formula 0.0123  with warping 0.0115  digital filter 0.0115
+
+Stretch. Features of 120 records written to out/features_python.txt

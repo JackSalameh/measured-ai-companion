@@ -1,0 +1,29 @@
+Brightwell Supplies Ltd
+Mill Lane 4, Westford
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: BW-2663
+Invoice date: 2026-04-24
+Purchase order: PO-997
+Description
+Qty
+Unit price
+Amount
+Seal kit
+45
+136.73
+6,152.85
+Valve block
+28
+303.91
+8,509.48
+Hydraulic hose 1 m
+16
+249.77
+3,996.32
+Net
+18,658.65
+VAT 20%
+3,731.73
+Total EUR
+22,390.38
+

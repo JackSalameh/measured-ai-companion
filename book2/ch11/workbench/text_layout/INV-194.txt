@@ -1,0 +1,17 @@
+Brightwell Supplies Ltd                                                        Invoice no: BW-2673
+Mill Lane 4, Westford                                                          Invoice date: 2026-04-12
+                                                                               Purchase order: PO-852
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                           Qty              Unit price                   Amount
+Label rolls                                                              30                     321.16                     9,634.80
+Cotton fabric (m)                                                        47                     356.94                   16,776.18
+Label rolls                                                              50                     156.99                     7,849.50
+Steel brackets                                                           10                     168.99                     1,689.90
+
+
+                                                                                       Net                               35,950.38
+                                                                                       VAT 20%                             7,190.08
+                                                                                       Total EUR                         43,140.46

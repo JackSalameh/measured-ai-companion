@@ -1,0 +1,28 @@
+Brightwell Supplies Ltd
+Mill Lane 4, Westford
+Bil1 to: A1der and Finch Trading, Quay Street 2 Harbourtown
+Invoice no: BW-2625
+Invoice date: 2026-01-20
+Description
+Qty
+Unit price
+Amount
+Hydraulic hose 1 m
+15
+383.60
+5,754.00
+Label rolls
+28
+32.84
+919.52
+Steel brackets
+38
+8859
+3,366.42
+Net
+l0,O39.94
+VAT 20%
+2,007.99
+Total EUR
+12,047.93
+

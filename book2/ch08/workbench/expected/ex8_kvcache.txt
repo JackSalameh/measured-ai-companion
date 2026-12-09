@@ -1,0 +1,5 @@
+ex8_kvcache  Key-value cache on the tiny model of chapter 7 (seed 701; tokens seed 8101)
+1  scores at 64 positions, full recomputation vs cache: largest difference 1.1e-14; same top token at 64 of 64
+2  cache after 64 tokens: 65,536 bytes; formula 2 x 2 layers x 64 tokens x 32 x 8 bytes = 65,536; per token 1,024 bytes
+3  projection multiply-adds for 64 positions: without cache 17,039,360, with cache 524,288 (ratio 32.5)
+4  wall-clock for 64 positions on this computer: without cache 0.034 s, with cache 0.011 s

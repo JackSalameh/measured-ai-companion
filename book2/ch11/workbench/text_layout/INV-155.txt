@@ -1,0 +1,18 @@
+Brightwell Supplies Ltd                                                       Invoice no: BW-2654
+Mill Lane 4, Westford                                                         Invoice date: 2026-03-07
+                                                                              Purchase order: PO-886
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                           Qty              Unit price                  Amount
+Steel brackets                                                            4                     166.68                      666.72
+Seal kit                                                                 13                     161.35                    2,097.55
+Shipping cartons                                                          9                     164.82                    1,483.38
+Valve block                                                              17                     389.76                    6,625.92
+Label rolls                                                              32                     322.44                   10,318.08
+
+
+                                                                                       Net                               21,191.65
+                                                                                       VAT 20%                            4,238.33
+                                                                                       Total EUR                         25,429.98

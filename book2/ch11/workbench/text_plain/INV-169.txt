@@ -1,0 +1,32 @@
+Orchard Textiles Ltd
+Weavers Yard 9, Eastbury
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: OT-2664
+Invoice date: 2026-02-08
+Description
+Qty
+Unit price
+Amount
+Valve block
+15
+124.73
+1,870.95
+Steel brackets
+48
+385.06
+18,482.88
+Cotton fabric (m)
+17
+184.97
+3,144.49
+Hydraulic hose 1 m
+7
+272.93
+1,910.51
+Net
+25,408.83
+VAT 20%
+5,081.77
+Total EUR
+30,490.60
+

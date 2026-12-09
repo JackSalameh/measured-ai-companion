@@ -1,0 +1,22 @@
+WB2.1-b Split chooser: 2168 tickets, 400 customers, 294 escalated (0.136)
+Part 1. Balanced accuracy, mean ± SD over 5 folds
+  split                         logistic          forest   shared customers
+  random                   0.709 ± 0.040   0.723 ± 0.052              0.963
+  stratified               0.716 ± 0.044   0.737 ± 0.017              0.967
+  grouped (customer)       0.710 ± 0.046   0.743 ± 0.028              0.000
+  time-ordered             0.690 ± 0.042   0.698 ± 0.059              0.860
+  tickets whose account_days value belongs to one customer only: 0.826
+  time-ordered folds in detail (logistic): training rows, test days (0 = 1 January), balanced accuracy
+      362 rows   days  28 to  59   0.668
+      724 rows   days  59 to  91   0.686
+     1085 rows   days  91 to 119   0.637
+     1446 rows   days 119 to 150   0.744
+     1807 rows   days 150 to 180   0.717
+Part 2. Stratified folds: accuracy, balanced accuracy, recall and precision for escalations
+  never escalates                  acc 0.864 ± 0.001  bal 0.500 ± 0.000  recall 0.000 ± 0.000  precision none flagged
+  logistic, threshold 0.5          acc 0.863 ± 0.008  bal 0.542 ± 0.014  recall 0.102 ± 0.029  precision 0.487
+  logistic, threshold = base rate  acc 0.720 ± 0.022  bal 0.716 ± 0.044  recall 0.711 ± 0.080  precision 0.286
+Part 3. Logistic regression, 20 seeds (balanced accuracy)
+  one 80/20 split      range 0.655 to 0.763, SD 0.030
+  5-fold CV (mean)     range 0.700 to 0.720, SD 0.005
+  ratio of the two SDs 6.5

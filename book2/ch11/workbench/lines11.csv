@@ -1,0 +1,1043 @@
+file,description,qty,unit_price,amount
+INV-001,Work gloves (pair),32,61.48,1967.36
+INV-001,Cable ties (pack),37,340.67,12604.79
+INV-001,Cotton fabric (m),6,338.70,2032.20
+INV-001,Valve block,32,208.79,6681.28
+INV-001,Cotton fabric (m),10,124.29,1242.90
+INV-002,Work gloves (pair),11,11.83,130.13
+INV-002,Label rolls,34,114.87,3905.58
+INV-003,Pallet wrap,7,10.64,74.48
+INV-003,Hydraulic hose 1 m,19,124.05,2356.95
+INV-004,Hydraulic hose 1 m,43,371.57,15977.51
+INV-004,Cable ties (pack),29,203.93,5913.97
+INV-005,Seal kit,14,324.61,4544.54
+INV-005,Glass jars (case),24,235.12,5642.88
+INV-005,Steel brackets,39,38.21,1490.19
+INV-005,Shipping cartons,3,262.24,786.72
+INV-005,Pallet wrap,3,333.97,1001.91
+INV-006,Bolts M8 (box),20,343.18,6863.60
+INV-006,Label rolls,37,202.59,7495.83
+INV-006,Label rolls,45,306.77,13804.65
+INV-007,Work gloves (pair),29,17.02,493.58
+INV-007,Glass jars (case),46,42.46,1953.16
+INV-007,Label rolls,40,323.79,12951.60
+INV-008,Work gloves (pair),13,77.56,1008.28
+INV-008,Cotton fabric (m),41,167.91,6884.31
+INV-008,Label rolls,19,18.52,351.88
+INV-008,Shipping cartons,31,182.75,5665.25
+INV-009,Hydraulic hose 1 m,34,185.53,6308.02
+INV-009,Cotton fabric (m),44,154.80,6811.20
+INV-010,Work gloves (pair),20,194.26,3885.20
+INV-010,Glass jars (case),9,6.61,59.49
+INV-010,Cable ties (pack),34,337.94,11489.96
+INV-010,Shipping cartons,2,339.38,678.76
+INV-010,Valve block,23,184.08,4233.84
+INV-011,Steel brackets,13,314.53,4088.89
+INV-011,Steel brackets,22,64.07,1409.54
+INV-012,Cotton fabric (m),12,47.53,570.36
+INV-012,Bolts M8 (box),28,376.74,10548.72
+INV-012,Bolts M8 (box),36,307.03,11053.08
+INV-012,Glass jars (case),38,296.91,11282.58
+INV-013,Seal kit,22,100.73,2216.06
+INV-013,Valve block,46,27.39,1259.94
+INV-013,Glass jars (case),2,116.93,233.86
+INV-013,Cotton fabric (m),11,217.30,2390.30
+INV-014,Cotton fabric (m),35,98.37,3442.95
+INV-014,Cotton fabric (m),29,248.79,7214.91
+INV-014,Bolts M8 (box),2,338.09,676.18
+INV-014,Cotton fabric (m),8,149.30,1194.40
+INV-015,Seal kit,44,380.40,16737.60
+INV-015,Steel brackets,21,343.53,7214.13
+INV-015,Shipping cartons,47,28.58,1343.26
+INV-015,Hydraulic hose 1 m,10,384.52,3845.20
+INV-015,Pallet wrap,35,116.89,4091.15
+INV-016,Glass jars (case),10,388.50,3885.00
+INV-016,Glass jars (case),9,391.84,3526.56
+INV-016,Bolts M8 (box),24,201.59,4838.16
+INV-016,Pallet wrap,32,31.85,1019.20
+INV-016,Steel brackets,46,174.72,8037.12
+INV-017,Shipping cartons,2,113.68,227.36
+INV-017,Work gloves (pair),34,304.05,10337.70
+INV-017,Glass jars (case),47,290.75,13665.25
+INV-018,Hydraulic hose 1 m,32,49.17,1573.44
+INV-018,Cable ties (pack),5,181.88,909.40
+INV-018,Glass jars (case),25,2.80,70.00
+INV-018,Cotton fabric (m),50,156.89,7844.50
+INV-019,Pallet wrap,50,379.97,18998.50
+INV-019,Glass jars (case),27,57.37,1548.99
+INV-020,Seal kit,26,101.10,2628.60
+INV-020,Cotton fabric (m),33,336.70,11111.10
+INV-020,Shipping cartons,7,221.82,1552.74
+INV-021,Bolts M8 (box),4,294.97,1179.88
+INV-021,Hydraulic hose 1 m,13,283.41,3684.33
+INV-021,Cotton fabric (m),44,90.56,3984.64
+INV-022,Bolts M8 (box),28,249.21,6977.88
+INV-022,Valve block,15,51.28,769.20
+INV-022,Valve block,11,139.99,1539.89
+INV-022,Label rolls,36,354.95,12778.20
+INV-022,Pallet wrap,22,347.87,7653.14
+INV-023,Hydraulic hose 1 m,10,359.17,3591.70
+INV-023,Hydraulic hose 1 m,49,212.14,10394.86
+INV-023,Work gloves (pair),36,12.29,442.44
+INV-023,Cable ties (pack),42,212.74,8935.08
+INV-024,Cable ties (pack),24,71.06,1705.44
+INV-024,Pallet wrap,35,47.14,1649.90
+INV-025,Hydraulic hose 1 m,28,168.63,4721.64
+INV-025,Cotton fabric (m),12,33.51,402.12
+INV-025,Label rolls,36,359.95,12958.20
+INV-025,Seal kit,6,176.70,1060.20
+INV-026,Seal kit,10,372.86,3728.60
+INV-026,Valve block,35,341.83,11964.05
+INV-027,Seal kit,35,257.86,9025.10
+INV-027,Steel brackets,39,250.46,9767.94
+INV-027,Pallet wrap,24,143.66,3447.84
+INV-028,Work gloves (pair),6,83.97,503.82
+INV-028,Pallet wrap,33,262.28,8655.24
+INV-028,Shipping cartons,41,234.55,9616.55
+INV-028,Valve block,17,218.86,3720.62
+INV-029,Valve block,11,343.18,3774.98
+INV-029,Work gloves (pair),10,80.76,807.60
+INV-029,Glass jars (case),19,118.38,2249.22
+INV-029,Seal kit,1,261.35,261.35
+INV-029,Cable ties (pack),5,154.35,771.75
+INV-030,Hydraulic hose 1 m,24,72.75,1746.00
+INV-030,Shipping cartons,33,376.50,12424.50
+INV-030,Valve block,21,174.28,3659.88
+INV-031,Glass jars (case),12,220.58,2646.96
+INV-031,Cotton fabric (m),50,152.54,7627.00
+INV-031,Hydraulic hose 1 m,35,95.78,3352.30
+INV-032,Pallet wrap,15,380.62,5709.30
+INV-032,Valve block,33,80.02,2640.66
+INV-033,Pallet wrap,10,96.04,960.40
+INV-033,Cable ties (pack),35,115.87,4055.45
+INV-034,Pallet wrap,41,107.65,4413.65
+INV-034,Shipping cartons,24,259.14,6219.36
+INV-034,Hydraulic hose 1 m,3,217.41,652.23
+INV-034,Shipping cartons,16,165.18,2642.88
+INV-035,Work gloves (pair),17,145.24,2469.08
+INV-035,Shipping cartons,41,51.36,2105.76
+INV-035,Cable ties (pack),32,344.70,11030.40
+INV-036,Cotton fabric (m),8,193.99,1551.92
+INV-036,Seal kit,5,99.04,495.20
+INV-036,Glass jars (case),37,195.14,7220.18
+INV-036,Valve block,8,287.65,2301.20
+INV-037,Cable ties (pack),37,371.68,13752.16
+INV-037,Work gloves (pair),8,382.33,3058.64
+INV-037,Steel brackets,27,71.74,1936.98
+INV-037,Work gloves (pair),10,334.88,3348.80
+INV-037,Steel brackets,12,344.33,4131.96
+INV-038,Label rolls,12,336.61,4039.32
+INV-038,Valve block,10,316.94,3169.40
+INV-038,Seal kit,17,342.18,5817.06
+INV-039,Hydraulic hose 1 m,38,136.21,5175.98
+INV-039,Label rolls,23,363.55,8361.65
+INV-039,Shipping cartons,33,186.79,6164.07
+INV-039,Valve block,31,208.31,6457.61
+INV-040,Glass jars (case),10,63.11,631.10
+INV-040,Cotton fabric (m),25,353.33,8833.25
+INV-040,Label rolls,7,150.80,1055.60
+INV-041,Cotton fabric (m),32,60.99,1951.68
+INV-041,Work gloves (pair),11,219.64,2416.04
+INV-041,Steel brackets,16,368.16,5890.56
+INV-041,Cable ties (pack),24,312.94,7510.56
+INV-042,Cable ties (pack),27,295.23,7971.21
+INV-042,Valve block,40,286.78,11471.20
+INV-043,Cotton fabric (m),19,250.67,4762.73
+INV-043,Pallet wrap,35,343.25,12013.75
+INV-043,Shipping cartons,44,342.41,15066.04
+INV-043,Seal kit,13,117.94,1533.22
+INV-043,Cable ties (pack),6,282.51,1695.06
+INV-044,Shipping cartons,15,80.02,1200.30
+INV-044,Bolts M8 (box),35,361.95,12668.25
+INV-044,Glass jars (case),31,322.72,10004.32
+INV-044,Hydraulic hose 1 m,46,97.93,4504.78
+INV-044,Shipping cartons,4,385.18,1540.72
+INV-045,Valve block,23,44.50,1023.50
+INV-045,Seal kit,50,392.85,19642.50
+INV-045,Label rolls,48,395.77,18996.96
+INV-046,Bolts M8 (box),46,48.42,2227.32
+INV-046,Cotton fabric (m),41,312.52,12813.32
+INV-047,Bolts M8 (box),4,344.90,1379.60
+INV-047,Label rolls,29,121.72,3529.88
+INV-047,Work gloves (pair),20,41.59,831.80
+INV-047,Work gloves (pair),14,381.68,5343.52
+INV-047,Label rolls,41,6.10,250.10
+INV-048,Shipping cartons,13,6.03,78.39
+INV-048,Bolts M8 (box),28,378.13,10587.64
+INV-048,Pallet wrap,20,4.95,99.00
+INV-048,Shipping cartons,45,294.03,13231.35
+INV-049,Work gloves (pair),5,166.99,834.95
+INV-049,Glass jars (case),5,249.86,1249.30
+INV-049,Cotton fabric (m),45,87.61,3942.45
+INV-049,Glass jars (case),16,28.54,456.64
+INV-050,Work gloves (pair),34,255.65,8692.10
+INV-050,Bolts M8 (box),50,47.21,2360.50
+INV-051,Glass jars (case),7,74.10,518.70
+INV-051,Hydraulic hose 1 m,13,354.78,4612.14
+INV-051,Cotton fabric (m),46,88.00,4048.00
+INV-051,Valve block,43,319.63,13744.09
+INV-051,Hydraulic hose 1 m,49,32.52,1593.48
+INV-052,Valve block,3,15.08,45.24
+INV-052,Valve block,49,313.55,15363.95
+INV-052,Hydraulic hose 1 m,17,122.06,2075.02
+INV-052,Cable ties (pack),38,110.95,4216.10
+INV-052,Seal kit,40,239.84,9593.60
+INV-053,Cable ties (pack),30,38.02,1140.60
+INV-053,Hydraulic hose 1 m,39,122.83,4790.37
+INV-054,Label rolls,24,118.04,2832.96
+INV-054,Steel brackets,2,371.04,742.08
+INV-055,Pallet wrap,35,396.90,13891.50
+INV-055,Label rolls,34,67.70,2301.80
+INV-056,Seal kit,14,148.63,2080.82
+INV-056,Work gloves (pair),18,54.88,987.84
+INV-056,Bolts M8 (box),32,386.88,12380.16
+INV-056,Cable ties (pack),41,190.92,7827.72
+INV-056,Hydraulic hose 1 m,39,23.75,926.25
+INV-057,Cotton fabric (m),46,99.76,4588.96
+INV-057,Seal kit,20,121.46,2429.20
+INV-058,Glass jars (case),37,337.85,12500.45
+INV-058,Label rolls,8,115.82,926.56
+INV-058,Seal kit,25,192.61,4815.25
+INV-058,Shipping cartons,40,104.72,4188.80
+INV-059,Hydraulic hose 1 m,2,146.08,292.16
+INV-059,Seal kit,1,125.01,125.01
+INV-060,Valve block,7,238.49,1669.43
+INV-060,Seal kit,16,323.69,5179.04
+INV-060,Seal kit,35,3.34,116.90
+INV-061,Valve block,29,98.59,2859.11
+INV-061,Shipping cartons,50,25.82,1291.00
+INV-061,Cable ties (pack),47,6.40,300.80
+INV-061,Steel brackets,17,323.18,5494.06
+INV-062,Seal kit,6,46.90,281.40
+INV-062,Valve block,29,353.39,10248.31
+INV-062,Label rolls,15,226.38,3395.70
+INV-062,Hydraulic hose 1 m,39,110.57,4312.23
+INV-063,Bolts M8 (box),45,28.55,1284.75
+INV-063,Valve block,38,155.59,5912.42
+INV-063,Seal kit,14,299.37,4191.18
+INV-063,Seal kit,37,306.42,11337.54
+INV-064,Label rolls,9,219.39,1974.51
+INV-064,Cotton fabric (m),36,289.03,10405.08
+INV-064,Seal kit,24,192.80,4627.20
+INV-064,Seal kit,38,343.01,13034.38
+INV-065,Shipping cartons,11,226.83,2495.13
+INV-065,Bolts M8 (box),13,96.28,1251.64
+INV-066,Cable ties (pack),39,140.52,5480.28
+INV-066,Work gloves (pair),14,124.70,1745.80
+INV-066,Cotton fabric (m),39,342.50,13357.50
+INV-067,Bolts M8 (box),13,86.98,1130.74
+INV-067,Steel brackets,26,13.83,359.58
+INV-067,Shipping cartons,23,373.85,8598.55
+INV-067,Glass jars (case),49,91.79,4497.71
+INV-067,Bolts M8 (box),40,182.98,7319.20
+INV-068,Hydraulic hose 1 m,17,98.39,1672.63
+INV-068,Pallet wrap,32,63.58,2034.56
+INV-068,Seal kit,10,321.97,3219.70
+INV-068,Valve block,19,357.41,6790.79
+INV-068,Label rolls,50,380.82,19041.00
+INV-069,Seal kit,15,228.03,3420.45
+INV-069,Bolts M8 (box),13,81.23,1055.99
+INV-069,Steel brackets,20,209.76,4195.20
+INV-069,Valve block,20,382.75,7655.00
+INV-069,Cotton fabric (m),32,99.32,3178.24
+INV-070,Pallet wrap,19,136.84,2599.96
+INV-070,Cable ties (pack),31,67.07,2079.17
+INV-070,Label rolls,37,96.08,3554.96
+INV-070,Bolts M8 (box),21,93.58,1965.18
+INV-071,Glass jars (case),26,11.26,292.76
+INV-071,Cotton fabric (m),36,303.67,10932.12
+INV-071,Label rolls,34,91.89,3124.26
+INV-071,Cable ties (pack),47,119.71,5626.37
+INV-071,Cotton fabric (m),46,25.25,1161.50
+INV-072,Bolts M8 (box),40,43.86,1754.40
+INV-072,Valve block,42,276.87,11628.54
+INV-072,Hydraulic hose 1 m,5,47.66,238.30
+INV-072,Bolts M8 (box),8,313.60,2508.80
+INV-073,Label rolls,18,265.31,4775.58
+INV-073,Cable ties (pack),39,188.77,7362.03
+INV-073,Steel brackets,6,159.44,956.64
+INV-073,Glass jars (case),19,206.09,3915.71
+INV-073,Label rolls,23,143.61,3303.03
+INV-074,Pallet wrap,14,76.43,1070.02
+INV-074,Pallet wrap,10,356.13,3561.30
+INV-074,Cable ties (pack),41,195.02,7995.82
+INV-074,Glass jars (case),22,290.00,6380.00
+INV-074,Bolts M8 (box),1,377.87,377.87
+INV-075,Valve block,35,65.81,2303.35
+INV-075,Glass jars (case),3,112.13,336.39
+INV-075,Glass jars (case),27,251.35,6786.45
+INV-076,Pallet wrap,29,72.07,2090.03
+INV-076,Work gloves (pair),26,136.23,3541.98
+INV-076,Work gloves (pair),48,74.09,3556.32
+INV-077,Steel brackets,1,372.36,372.36
+INV-077,Cable ties (pack),9,85.20,766.80
+INV-078,Pallet wrap,20,157.31,3146.20
+INV-078,Seal kit,14,324.61,4544.54
+INV-079,Shipping cartons,26,290.11,7542.86
+INV-079,Cable ties (pack),46,45.61,2098.06
+INV-079,Work gloves (pair),39,213.97,8344.83
+INV-079,Shipping cartons,36,35.30,1270.80
+INV-079,Work gloves (pair),28,243.57,6819.96
+INV-080,Cable ties (pack),45,360.21,16209.45
+INV-080,Hydraulic hose 1 m,17,356.59,6062.03
+INV-080,Label rolls,2,381.67,763.34
+INV-080,Label rolls,21,162.22,3406.62
+INV-081,Label rolls,21,9.18,192.78
+INV-081,Glass jars (case),44,349.84,15392.96
+INV-082,Pallet wrap,8,87.98,703.84
+INV-082,Shipping cartons,29,289.05,8382.45
+INV-082,Steel brackets,2,220.95,441.90
+INV-082,Bolts M8 (box),36,250.18,9006.48
+INV-083,Bolts M8 (box),42,90.07,3782.94
+INV-083,Valve block,44,93.10,4096.40
+INV-083,Valve block,34,283.33,9633.22
+INV-083,Shipping cartons,15,263.70,3955.50
+INV-084,Work gloves (pair),39,303.16,11823.24
+INV-084,Pallet wrap,45,255.95,11517.75
+INV-085,Bolts M8 (box),27,65.21,1760.67
+INV-085,Glass jars (case),11,25.35,278.85
+INV-086,Steel brackets,5,148.95,744.75
+INV-086,Steel brackets,19,47.15,895.85
+INV-086,Glass jars (case),27,245.02,6615.54
+INV-087,Pallet wrap,50,108.03,5401.50
+INV-087,Glass jars (case),23,228.70,5260.10
+INV-088,Pallet wrap,7,207.78,1454.46
+INV-088,Glass jars (case),39,377.69,14729.91
+INV-088,Seal kit,39,122.04,4759.56
+INV-088,Hydraulic hose 1 m,44,89.77,3949.88
+INV-088,Work gloves (pair),20,6.49,129.80
+INV-089,Cable ties (pack),48,311.25,14940.00
+INV-089,Hydraulic hose 1 m,28,370.92,10385.76
+INV-089,Bolts M8 (box),4,38.11,152.44
+INV-089,Bolts M8 (box),3,6.32,18.96
+INV-089,Cotton fabric (m),50,138.99,6949.50
+INV-090,Steel brackets,31,110.36,3421.16
+INV-090,Bolts M8 (box),21,337.62,7090.02
+INV-090,Bolts M8 (box),14,381.20,5336.80
+INV-090,Glass jars (case),11,272.01,2992.11
+INV-090,Cable ties (pack),33,209.48,6912.84
+INV-091,Glass jars (case),13,344.41,4477.33
+INV-091,Bolts M8 (box),32,399.17,12773.44
+INV-091,Cotton fabric (m),7,364.53,2551.71
+INV-091,Pallet wrap,50,43.34,2167.00
+INV-092,Pallet wrap,43,51.38,2209.34
+INV-092,Shipping cartons,18,213.42,3841.56
+INV-092,Shipping cartons,37,218.71,8092.27
+INV-092,Hydraulic hose 1 m,44,29.91,1316.04
+INV-093,Steel brackets,12,291.19,3494.28
+INV-093,Cable ties (pack),26,164.24,4270.24
+INV-093,Glass jars (case),18,250.56,4510.08
+INV-094,Shipping cartons,11,103.94,1143.34
+INV-094,Glass jars (case),20,14.34,286.80
+INV-094,Shipping cartons,46,395.56,18195.76
+INV-094,Valve block,6,48.06,288.36
+INV-095,Hydraulic hose 1 m,11,165.08,1815.88
+INV-095,Work gloves (pair),46,174.85,8043.10
+INV-096,Seal kit,19,85.62,1626.78
+INV-096,Shipping cartons,11,142.71,1569.81
+INV-096,Steel brackets,1,328.65,328.65
+INV-096,Glass jars (case),22,155.55,3422.10
+INV-096,Glass jars (case),50,330.34,16517.00
+INV-097,Hydraulic hose 1 m,15,383.60,5754.00
+INV-097,Label rolls,28,32.84,919.52
+INV-097,Steel brackets,38,88.59,3366.42
+INV-098,Seal kit,14,342.28,4791.92
+INV-098,Glass jars (case),38,212.61,8079.18
+INV-098,Bolts M8 (box),9,382.08,3438.72
+INV-099,Seal kit,12,122.75,1473.00
+INV-099,Steel brackets,41,181.81,7454.21
+INV-099,Seal kit,16,279.46,4471.36
+INV-099,Pallet wrap,14,166.72,2334.08
+INV-100,Valve block,42,174.49,7328.58
+INV-100,Shipping cartons,16,375.51,6008.16
+INV-100,Bolts M8 (box),19,34.29,651.51
+INV-101,Hydraulic hose 1 m,11,78.28,861.08
+INV-101,Hydraulic hose 1 m,43,34.89,1500.27
+INV-101,Pallet wrap,41,283.14,11608.74
+INV-101,Cable ties (pack),32,24.52,784.64
+INV-101,Bolts M8 (box),46,306.31,14090.26
+INV-102,Bolts M8 (box),10,288.97,2889.70
+INV-102,Label rolls,25,119.34,2983.50
+INV-103,Shipping cartons,6,153.34,920.04
+INV-103,Label rolls,29,260.79,7562.91
+INV-104,Label rolls,42,82.09,3447.78
+INV-104,Work gloves (pair),42,396.44,16650.48
+INV-104,Pallet wrap,8,89.59,716.72
+INV-104,Pallet wrap,5,251.98,1259.90
+INV-104,Work gloves (pair),14,142.69,1997.66
+INV-105,Cable ties (pack),8,372.61,2980.88
+INV-105,Bolts M8 (box),22,386.76,8508.72
+INV-106,Valve block,12,62.49,749.88
+INV-106,Shipping cartons,39,270.10,10533.90
+INV-106,Label rolls,21,363.83,7640.43
+INV-107,Work gloves (pair),47,59.69,2805.43
+INV-107,Pallet wrap,27,201.96,5452.92
+INV-108,Bolts M8 (box),1,255.57,255.57
+INV-108,Cotton fabric (m),40,76.41,3056.40
+INV-108,Seal kit,4,290.63,1162.52
+INV-109,Steel brackets,6,179.88,1079.28
+INV-109,Cable ties (pack),29,69.93,2027.97
+INV-109,Hydraulic hose 1 m,43,302.55,13009.65
+INV-109,Cable ties (pack),31,64.48,1998.88
+INV-109,Pallet wrap,36,234.09,8427.24
+INV-110,Bolts M8 (box),30,341.17,10235.10
+INV-110,Cotton fabric (m),45,94.44,4249.80
+INV-110,Seal kit,33,368.40,12157.20
+INV-111,Shipping cartons,32,39.73,1271.36
+INV-111,Shipping cartons,34,306.73,10428.82
+INV-111,Seal kit,27,269.40,7273.80
+INV-111,Label rolls,17,97.48,1657.16
+INV-112,Seal kit,41,179.69,7367.29
+INV-112,Shipping cartons,8,349.14,2793.12
+INV-112,Steel brackets,7,352.85,2469.95
+INV-113,Seal kit,44,206.59,9089.96
+INV-113,Cotton fabric (m),20,254.98,5099.60
+INV-114,Hydraulic hose 1 m,39,305.34,11908.26
+INV-114,Pallet wrap,46,310.50,14283.00
+INV-115,Pallet wrap,44,253.96,11174.24
+INV-115,Cable ties (pack),24,187.56,4501.44
+INV-115,Steel brackets,23,51.03,1173.69
+INV-115,Steel brackets,37,103.70,3836.90
+INV-116,Valve block,3,138.76,416.28
+INV-116,Work gloves (pair),17,244.02,4148.34
+INV-116,Shipping cartons,36,390.81,14069.16
+INV-116,Bolts M8 (box),10,78.89,788.90
+INV-116,Bolts M8 (box),44,187.10,8232.40
+INV-117,Label rolls,11,359.24,3951.64
+INV-117,Hydraulic hose 1 m,41,189.05,7751.05
+INV-117,Cable ties (pack),15,217.68,3265.20
+INV-117,Cable ties (pack),39,365.00,14235.00
+INV-117,Cable ties (pack),4,47.83,191.32
+INV-118,Glass jars (case),45,149.03,6706.35
+INV-118,Hydraulic hose 1 m,15,117.41,1761.15
+INV-118,Work gloves (pair),6,108.36,650.16
+INV-118,Bolts M8 (box),11,351.52,3866.72
+INV-118,Hydraulic hose 1 m,39,128.35,5005.65
+INV-119,Label rolls,14,159.11,2227.54
+INV-119,Cable ties (pack),18,261.68,4710.24
+INV-119,Label rolls,29,275.87,8000.23
+INV-119,Seal kit,11,252.74,2780.14
+INV-120,Shipping cartons,22,278.50,6127.00
+INV-120,Hydraulic hose 1 m,18,289.35,5208.30
+INV-120,Cotton fabric (m),26,119.03,3094.78
+INV-120,Label rolls,27,69.99,1889.73
+INV-120,Pallet wrap,41,127.94,5245.54
+INV-121,Label rolls,46,106.03,4877.38
+INV-121,Valve block,41,123.62,5068.42
+INV-122,Cotton fabric (m),17,236.26,4016.42
+INV-122,Label rolls,41,232.62,9537.42
+INV-122,Seal kit,30,336.67,10100.10
+INV-123,Hydraulic hose 1 m,48,298.16,14311.68
+INV-123,Shipping cartons,27,137.39,3709.53
+INV-123,Seal kit,24,207.78,4986.72
+INV-123,Shipping cartons,17,199.65,3394.05
+INV-123,Cotton fabric (m),2,32.98,65.96
+INV-124,Glass jars (case),29,229.96,6668.84
+INV-124,Work gloves (pair),40,209.91,8396.40
+INV-124,Cotton fabric (m),27,306.66,8279.82
+INV-125,Glass jars (case),43,189.53,8149.79
+INV-125,Steel brackets,33,261.29,8622.57
+INV-125,Hydraulic hose 1 m,28,20.63,577.64
+INV-125,Label rolls,10,391.69,3916.90
+INV-125,Cotton fabric (m),24,177.51,4260.24
+INV-126,Glass jars (case),41,278.97,11437.77
+INV-126,Cable ties (pack),38,38.12,1448.56
+INV-126,Steel brackets,48,368.93,17708.64
+INV-127,Steel brackets,12,385.78,4629.36
+INV-127,Seal kit,42,123.68,5194.56
+INV-127,Shipping cartons,41,219.41,8995.81
+INV-127,Seal kit,32,246.05,7873.60
+INV-128,Label rolls,23,292.90,6736.70
+INV-128,Work gloves (pair),42,326.32,13705.44
+INV-128,Work gloves (pair),15,92.27,1384.05
+INV-128,Valve block,30,185.80,5574.00
+INV-128,Seal kit,10,30.13,301.30
+INV-129,Cable ties (pack),24,274.24,6581.76
+INV-129,Pallet wrap,19,215.23,4089.37
+INV-129,Steel brackets,25,30.05,751.25
+INV-130,Label rolls,28,16.92,473.76
+INV-130,Label rolls,17,251.42,4274.14
+INV-131,Glass jars (case),2,305.62,611.24
+INV-131,Work gloves (pair),39,360.65,14065.35
+INV-132,Pallet wrap,26,73.77,1918.02
+INV-132,Seal kit,13,4.25,55.25
+INV-133,Steel brackets,42,382.30,16056.60
+INV-133,Work gloves (pair),40,55.09,2203.60
+INV-133,Pallet wrap,6,177.36,1064.16
+INV-133,Hydraulic hose 1 m,8,175.51,1404.08
+INV-134,Shipping cartons,10,25.14,251.40
+INV-134,Steel brackets,22,30.38,668.36
+INV-134,Valve block,47,313.92,14754.24
+INV-134,Bolts M8 (box),3,278.30,834.90
+INV-134,Valve block,40,355.10,14204.00
+INV-135,Valve block,40,149.65,5986.00
+INV-135,Bolts M8 (box),28,21.59,604.52
+INV-135,Work gloves (pair),46,58.88,2708.48
+INV-135,Work gloves (pair),42,231.97,9742.74
+INV-136,Valve block,44,384.51,16918.44
+INV-136,Cable ties (pack),33,210.11,6933.63
+INV-137,Shipping cartons,28,52.39,1466.92
+INV-137,Hydraulic hose 1 m,3,301.75,905.25
+INV-137,Glass jars (case),48,353.83,16983.84
+INV-137,Cable ties (pack),16,214.45,3431.20
+INV-138,Seal kit,48,253.33,12159.84
+INV-138,Cable ties (pack),32,163.88,5244.16
+INV-138,Bolts M8 (box),8,252.83,2022.64
+INV-139,Shipping cartons,49,367.76,18020.24
+INV-139,Hydraulic hose 1 m,17,138.28,2350.76
+INV-139,Pallet wrap,40,164.10,6564.00
+INV-139,Hydraulic hose 1 m,29,158.29,4590.41
+INV-139,Work gloves (pair),23,126.34,2905.82
+INV-140,Pallet wrap,19,225.39,4282.41
+INV-140,Pallet wrap,38,248.18,9430.84
+INV-140,Bolts M8 (box),20,313.41,6268.20
+INV-141,Glass jars (case),5,139.71,698.55
+INV-141,Seal kit,13,219.61,2854.93
+INV-141,Glass jars (case),40,169.02,6760.80
+INV-141,Glass jars (case),32,364.57,11666.24
+INV-142,Bolts M8 (box),37,131.23,4855.51
+INV-142,Valve block,21,329.50,6919.50
+INV-143,Label rolls,26,95.69,2487.94
+INV-143,Valve block,34,194.72,6620.48
+INV-143,Hydraulic hose 1 m,24,256.24,6149.76
+INV-144,Hydraulic hose 1 m,38,370.55,14080.90
+INV-144,Valve block,46,277.00,12742.00
+INV-144,Steel brackets,9,37.93,341.37
+INV-144,Label rolls,18,219.88,3957.84
+INV-144,Hydraulic hose 1 m,44,388.04,17073.76
+INV-145,Bolts M8 (box),44,99.90,4395.60
+INV-145,Hydraulic hose 1 m,2,260.21,520.42
+INV-146,Cable ties (pack),24,270.53,6492.72
+INV-146,Bolts M8 (box),7,216.92,1518.44
+INV-146,Pallet wrap,9,129.10,1161.90
+INV-146,Label rolls,40,220.46,8818.40
+INV-147,Pallet wrap,44,6.54,287.76
+INV-147,Bolts M8 (box),32,318.36,10187.52
+INV-148,Cable ties (pack),24,193.20,4636.80
+INV-148,Label rolls,47,341.56,16053.32
+INV-148,Hydraulic hose 1 m,35,237.93,8327.55
+INV-148,Valve block,37,123.41,4566.17
+INV-148,Seal kit,2,395.61,791.22
+INV-149,Cable ties (pack),33,194.51,6418.83
+INV-149,Glass jars (case),9,342.28,3080.52
+INV-150,Cable ties (pack),5,306.72,1533.60
+INV-150,Bolts M8 (box),27,145.83,3937.41
+INV-151,Bolts M8 (box),24,225.55,5413.20
+INV-151,Hydraulic hose 1 m,4,207.91,831.64
+INV-151,Cotton fabric (m),9,315.38,2838.42
+INV-151,Cotton fabric (m),19,397.41,7550.79
+INV-151,Bolts M8 (box),6,63.81,382.86
+INV-152,Bolts M8 (box),47,227.80,10706.60
+INV-152,Cable ties (pack),10,58.18,581.80
+INV-152,Hydraulic hose 1 m,34,304.14,10340.76
+INV-153,Cotton fabric (m),17,42.17,716.89
+INV-153,Cotton fabric (m),20,27.04,540.80
+INV-153,Pallet wrap,9,369.83,3328.47
+INV-153,Glass jars (case),3,92.92,278.76
+INV-153,Seal kit,41,117.65,4823.65
+INV-154,Shipping cartons,26,228.38,5937.88
+INV-154,Cotton fabric (m),26,167.00,4342.00
+INV-154,Cable ties (pack),20,306.39,6127.80
+INV-154,Pallet wrap,27,15.55,419.85
+INV-155,Steel brackets,4,166.68,666.72
+INV-155,Seal kit,13,161.35,2097.55
+INV-155,Shipping cartons,9,164.82,1483.38
+INV-155,Valve block,17,389.76,6625.92
+INV-155,Label rolls,32,322.44,10318.08
+INV-156,Hydraulic hose 1 m,39,314.87,12279.93
+INV-156,Steel brackets,45,375.71,16906.95
+INV-156,Steel brackets,39,364.24,14205.36
+INV-156,Hydraulic hose 1 m,2,359.97,719.94
+INV-157,Label rolls,5,36.49,182.45
+INV-157,Hydraulic hose 1 m,10,67.47,674.70
+INV-157,Valve block,24,207.91,4989.84
+INV-157,Glass jars (case),50,306.71,15335.50
+INV-158,Cotton fabric (m),41,67.22,2756.02
+INV-158,Valve block,3,201.47,604.41
+INV-159,Cotton fabric (m),32,291.26,9320.32
+INV-159,Pallet wrap,14,116.01,1624.14
+INV-159,Cable ties (pack),35,111.66,3908.10
+INV-159,Cotton fabric (m),6,368.26,2209.56
+INV-159,Glass jars (case),12,293.02,3516.24
+INV-160,Bolts M8 (box),39,103.49,4036.11
+INV-160,Label rolls,44,74.06,3258.64
+INV-161,Seal kit,33,384.24,12679.92
+INV-161,Glass jars (case),14,118.20,1654.80
+INV-162,Seal kit,10,224.33,2243.30
+INV-162,Hydraulic hose 1 m,29,201.50,5843.50
+INV-162,Work gloves (pair),49,380.23,18631.27
+INV-163,Seal kit,9,2.39,21.51
+INV-163,Valve block,45,63.68,2865.60
+INV-163,Hydraulic hose 1 m,37,44.41,1643.17
+INV-164,Glass jars (case),46,343.18,15786.28
+INV-164,Bolts M8 (box),31,50.37,1561.47
+INV-164,Shipping cartons,50,70.99,3549.50
+INV-164,Shipping cartons,49,332.50,16292.50
+INV-165,Cotton fabric (m),13,103.83,1349.79
+INV-165,Valve block,32,293.51,9392.32
+INV-165,Steel brackets,41,286.53,11747.73
+INV-165,Bolts M8 (box),4,290.89,1163.56
+INV-165,Cotton fabric (m),38,111.80,4248.40
+INV-166,Bolts M8 (box),9,22.25,200.25
+INV-166,Pallet wrap,16,66.69,1067.04
+INV-166,Cotton fabric (m),3,25.97,77.91
+INV-166,Seal kit,28,8.86,248.08
+INV-167,Label rolls,38,41.23,1566.74
+INV-167,Shipping cartons,19,245.66,4667.54
+INV-167,Cable ties (pack),14,369.66,5175.24
+INV-167,Pallet wrap,33,283.20,9345.60
+INV-167,Glass jars (case),5,395.23,1976.15
+INV-168,Valve block,40,35.95,1438.00
+INV-168,Shipping cartons,13,54.57,709.41
+INV-168,Seal kit,5,268.91,1344.55
+INV-168,Valve block,21,143.76,3018.96
+INV-169,Valve block,15,124.73,1870.95
+INV-169,Steel brackets,48,385.06,18482.88
+INV-169,Cotton fabric (m),17,184.97,3144.49
+INV-169,Hydraulic hose 1 m,7,272.93,1910.51
+INV-170,Valve block,5,373.52,1867.60
+INV-170,Cotton fabric (m),40,198.98,7959.20
+INV-170,Bolts M8 (box),10,248.06,2480.60
+INV-170,Glass jars (case),29,96.69,2804.01
+INV-171,Glass jars (case),34,53.03,1803.02
+INV-171,Glass jars (case),28,235.27,6587.56
+INV-171,Work gloves (pair),44,273.60,12038.40
+INV-171,Valve block,35,349.85,12244.75
+INV-171,Steel brackets,28,263.07,7365.96
+INV-172,Seal kit,39,305.78,11925.42
+INV-172,Seal kit,14,275.79,3861.06
+INV-173,Hydraulic hose 1 m,10,368.00,3680.00
+INV-173,Cotton fabric (m),40,234.47,9378.80
+INV-173,Hydraulic hose 1 m,2,142.46,284.92
+INV-173,Bolts M8 (box),32,136.80,4377.60
+INV-174,Steel brackets,38,379.64,14426.32
+INV-174,Bolts M8 (box),31,205.29,6363.99
+INV-174,Hydraulic hose 1 m,14,42.20,590.80
+INV-174,Pallet wrap,33,250.35,8261.55
+INV-174,Cable ties (pack),32,247.50,7920.00
+INV-175,Shipping cartons,36,45.50,1638.00
+INV-175,Work gloves (pair),1,105.17,105.17
+INV-175,Cable ties (pack),35,306.10,10713.50
+INV-175,Cable ties (pack),13,251.66,3271.58
+INV-176,Shipping cartons,26,275.64,7166.64
+INV-176,Work gloves (pair),4,133.10,532.40
+INV-177,Hydraulic hose 1 m,32,306.74,9815.68
+INV-177,Pallet wrap,18,261.42,4705.56
+INV-177,Pallet wrap,20,217.04,4340.80
+INV-178,Valve block,48,350.35,16816.80
+INV-178,Steel brackets,37,131.47,4864.39
+INV-178,Hydraulic hose 1 m,47,197.24,9270.28
+INV-179,Seal kit,44,386.11,16988.84
+INV-179,Glass jars (case),50,60.93,3046.50
+INV-179,Valve block,18,102.09,1837.62
+INV-179,Label rolls,18,364.53,6561.54
+INV-179,Cotton fabric (m),47,256.47,12054.09
+INV-180,Glass jars (case),35,343.05,12006.75
+INV-180,Pallet wrap,25,65.03,1625.75
+INV-180,Glass jars (case),37,58.72,2172.64
+INV-180,Bolts M8 (box),11,371.60,4087.60
+INV-181,Glass jars (case),29,151.38,4390.02
+INV-181,Bolts M8 (box),40,363.09,14523.60
+INV-181,Bolts M8 (box),12,322.39,3868.68
+INV-182,Cable ties (pack),20,156.30,3126.00
+INV-182,Pallet wrap,34,135.61,4610.74
+INV-182,Seal kit,46,264.81,12181.26
+INV-182,Glass jars (case),21,9.84,206.64
+INV-183,Seal kit,45,136.73,6152.85
+INV-183,Valve block,28,303.91,8509.48
+INV-183,Hydraulic hose 1 m,16,249.77,3996.32
+INV-184,Steel brackets,42,365.18,15337.56
+INV-184,Glass jars (case),39,320.60,12503.40
+INV-184,Glass jars (case),6,264.60,1587.60
+INV-185,Hydraulic hose 1 m,44,320.99,14123.56
+INV-185,Valve block,28,302.11,8459.08
+INV-186,Shipping cartons,18,81.30,1463.40
+INV-186,Valve block,8,212.13,1697.04
+INV-187,Work gloves (pair),8,93.10,744.80
+INV-187,Seal kit,19,335.09,6366.71
+INV-187,Seal kit,41,348.22,14277.02
+INV-187,Work gloves (pair),46,195.51,8993.46
+INV-187,Pallet wrap,34,83.23,2829.82
+INV-188,Pallet wrap,28,253.96,7110.88
+INV-188,Valve block,30,380.73,11421.90
+INV-188,Work gloves (pair),40,179.36,7174.40
+INV-189,Label rolls,48,151.11,7253.28
+INV-189,Label rolls,2,264.16,528.32
+INV-190,Cotton fabric (m),35,328.86,11510.10
+INV-190,Bolts M8 (box),19,285.66,5427.54
+INV-190,Pallet wrap,13,10.22,132.86
+INV-190,Cotton fabric (m),33,3.40,112.20
+INV-191,Pallet wrap,18,87.69,1578.42
+INV-191,Label rolls,44,151.84,6680.96
+INV-191,Glass jars (case),28,104.82,2934.96
+INV-192,Label rolls,48,63.13,3030.24
+INV-192,Valve block,37,151.26,5596.62
+INV-192,Cable ties (pack),49,45.60,2234.40
+INV-192,Cable ties (pack),20,66.13,1322.60
+INV-193,Glass jars (case),44,98.89,4351.16
+INV-193,Cable ties (pack),37,124.29,4598.73
+INV-193,Pallet wrap,28,304.84,8535.52
+INV-193,Hydraulic hose 1 m,34,236.69,8047.46
+INV-194,Label rolls,30,321.16,9634.80
+INV-194,Cotton fabric (m),47,356.94,16776.18
+INV-194,Label rolls,50,156.99,7849.50
+INV-194,Steel brackets,10,168.99,1689.90
+INV-195,Glass jars (case),11,14.83,163.13
+INV-195,Pallet wrap,1,95.54,95.54
+INV-195,Seal kit,3,240.30,720.90
+INV-195,Shipping cartons,7,37.39,261.73
+INV-196,Steel brackets,7,242.67,1698.69
+INV-196,Steel brackets,25,285.11,7127.75
+INV-196,Steel brackets,12,7.76,93.12
+INV-196,Cable ties (pack),37,268.01,9916.37
+INV-197,Valve block,22,177.39,3902.58
+INV-197,Label rolls,34,150.59,5120.06
+INV-197,Shipping cartons,45,153.13,6890.85
+INV-198,Seal kit,23,164.67,3787.41
+INV-198,Work gloves (pair),7,267.59,1873.13
+INV-198,Valve block,30,89.89,2696.70
+INV-198,Valve block,18,245.41,4417.38
+INV-198,Steel brackets,7,117.59,823.13
+INV-199,Glass jars (case),28,33.63,941.64
+INV-199,Label rolls,37,52.18,1930.66
+INV-200,Pallet wrap,7,51.84,362.88
+INV-200,Glass jars (case),21,304.43,6393.03
+INV-200,Valve block,29,51.42,1491.18
+INV-200,Seal kit,34,205.26,6978.84
+INV-201,Bolts M8 (box),47,284.16,13355.52
+INV-201,Cable ties (pack),7,178.70,1250.90
+INV-201,Cable ties (pack),21,348.77,7324.17
+INV-201,Cable ties (pack),3,74.98,224.94
+INV-202,Work gloves (pair),15,196.88,2953.20
+INV-202,Pallet wrap,30,181.22,5436.60
+INV-203,Label rolls,6,81.00,486.00
+INV-203,Bolts M8 (box),38,262.36,9969.68
+INV-204,Valve block,14,167.69,2347.66
+INV-204,Seal kit,13,324.01,4212.13
+INV-204,Cable ties (pack),14,133.48,1868.72
+INV-205,Shipping cartons,34,22.14,752.76
+INV-205,Pallet wrap,40,19.34,773.60
+INV-205,Work gloves (pair),7,107.66,753.62
+INV-205,Label rolls,38,365.19,13877.22
+INV-205,Seal kit,48,147.70,7089.60
+INV-206,Cotton fabric (m),26,142.93,3716.18
+INV-206,Steel brackets,5,136.44,682.20
+INV-206,Hydraulic hose 1 m,12,202.41,2428.92
+INV-206,Valve block,50,194.66,9733.00
+INV-207,Shipping cartons,8,255.38,2043.04
+INV-207,Cable ties (pack),10,20.23,202.30
+INV-208,Cotton fabric (m),8,308.19,2465.52
+INV-208,Pallet wrap,3,307.08,921.24
+INV-209,Glass jars (case),22,121.41,2671.02
+INV-209,Hydraulic hose 1 m,39,50.16,1956.24
+INV-210,Work gloves (pair),47,239.35,11249.45
+INV-210,Cotton fabric (m),30,276.15,8284.50
+INV-210,Hydraulic hose 1 m,48,131.49,6311.52
+INV-210,Steel brackets,37,241.08,8919.96
+INV-211,Work gloves (pair),36,42.17,1518.12
+INV-211,Steel brackets,47,218.27,10258.69
+INV-212,Shipping cartons,39,370.98,14468.22
+INV-212,Hydraulic hose 1 m,35,324.05,11341.75
+INV-212,Shipping cartons,43,279.74,12028.82
+INV-212,Cable ties (pack),15,74.19,1112.85
+INV-213,Steel brackets,36,202.51,7290.36
+INV-213,Valve block,46,118.47,5449.62
+INV-213,Valve block,38,360.50,13699.00
+INV-213,Steel brackets,11,91.21,1003.31
+INV-213,Work gloves (pair),6,83.33,499.98
+INV-214,Hydraulic hose 1 m,36,144.86,5214.96
+INV-214,Glass jars (case),17,74.84,1272.28
+INV-215,Label rolls,38,255.96,9726.48
+INV-215,Shipping cartons,7,171.55,1200.85
+INV-216,Cable ties (pack),5,346.79,1733.95
+INV-216,Glass jars (case),22,187.23,4119.06
+INV-216,Steel brackets,39,313.79,12237.81
+INV-217,Label rolls,39,176.54,6885.06
+INV-217,Steel brackets,48,212.72,10210.56
+INV-217,Steel brackets,26,287.77,7482.02
+INV-217,Shipping cartons,14,311.01,4354.14
+INV-218,Glass jars (case),19,279.30,5306.70
+INV-218,Work gloves (pair),5,186.25,931.25
+INV-218,Hydraulic hose 1 m,27,100.47,2712.69
+INV-218,Valve block,49,334.86,16408.14
+INV-218,Steel brackets,12,211.47,2537.64
+INV-219,Work gloves (pair),8,78.70,629.60
+INV-219,Seal kit,16,19.05,304.80
+INV-219,Shipping cartons,17,323.62,5501.54
+INV-219,Steel brackets,19,83.90,1594.10
+INV-219,Pallet wrap,24,29.28,702.72
+INV-220,Bolts M8 (box),8,276.23,2209.84
+INV-220,Label rolls,35,131.72,4610.20
+INV-220,Seal kit,11,260.79,2868.69
+INV-221,Work gloves (pair),2,31.33,62.66
+INV-221,Hydraulic hose 1 m,10,288.36,2883.60
+INV-222,Steel brackets,35,45.50,1592.50
+INV-222,Steel brackets,10,288.62,2886.20
+INV-222,Hydraulic hose 1 m,1,375.98,375.98
+INV-222,Seal kit,44,223.39,9829.16
+INV-223,Label rolls,5,318.81,1594.05
+INV-223,Cable ties (pack),26,176.64,4592.64
+INV-223,Steel brackets,3,67.57,202.71
+INV-223,Hydraulic hose 1 m,5,61.95,309.75
+INV-223,Pallet wrap,24,235.04,5640.96
+INV-224,Bolts M8 (box),47,71.88,3378.36
+INV-224,Valve block,39,42.15,1643.85
+INV-224,Hydraulic hose 1 m,22,263.32,5793.04
+INV-225,Cotton fabric (m),29,206.11,5977.19
+INV-225,Steel brackets,39,53.50,2086.50
+INV-226,Label rolls,5,292.24,1461.20
+INV-226,Work gloves (pair),32,199.69,6390.08
+INV-227,Valve block,46,374.79,17240.34
+INV-227,Bolts M8 (box),17,335.34,5700.78
+INV-227,Seal kit,10,81.70,817.00
+INV-227,Work gloves (pair),10,235.48,2354.80
+INV-228,Valve block,4,14.30,57.20
+INV-228,Bolts M8 (box),47,88.01,4136.47
+INV-229,Glass jars (case),37,284.37,10521.69
+INV-229,Shipping cartons,27,376.28,10159.56
+INV-229,Pallet wrap,20,350.67,7013.40
+INV-230,Cable ties (pack),7,84.70,592.90
+INV-230,Glass jars (case),40,172.78,6911.20
+INV-230,Label rolls,8,70.05,560.40
+INV-230,Pallet wrap,14,81.13,1135.82
+INV-231,Valve block,27,162.22,4379.94
+INV-231,Pallet wrap,22,374.76,8244.72
+INV-231,Valve block,5,368.54,1842.70
+INV-232,Hydraulic hose 1 m,10,134.87,1348.70
+INV-232,Valve block,22,362.12,7966.64
+INV-232,Pallet wrap,10,167.85,1678.50
+INV-233,Cable ties (pack),49,74.50,3650.50
+INV-233,Cable ties (pack),19,364.27,6921.13
+INV-233,Steel brackets,38,134.28,5102.64
+INV-233,Valve block,10,159.38,1593.80
+INV-233,Label rolls,39,24.16,942.24
+INV-234,Work gloves (pair),30,368.14,11044.20
+INV-234,Valve block,38,242.46,9213.48
+INV-234,Work gloves (pair),44,371.92,16364.48
+INV-234,Label rolls,31,224.04,6945.24
+INV-234,Cable ties (pack),27,204.36,5517.72
+INV-235,Glass jars (case),39,352.27,13738.53
+INV-235,Label rolls,7,43.83,306.81
+INV-235,Seal kit,32,42.56,1361.92
+INV-235,Steel brackets,29,210.67,6109.43
+INV-236,Seal kit,29,278.01,8062.29
+INV-236,Cotton fabric (m),32,294.32,9418.24
+INV-236,Hydraulic hose 1 m,24,118.03,2832.72
+INV-237,Steel brackets,18,142.68,2568.24
+INV-237,Valve block,31,340.66,10560.46
+INV-238,Seal kit,19,6.39,121.41
+INV-238,Work gloves (pair),5,172.30,861.50
+INV-238,Work gloves (pair),17,195.80,3328.60
+INV-238,Hydraulic hose 1 m,8,227.40,1819.20
+INV-238,Cotton fabric (m),8,175.51,1404.08
+INV-239,Shipping cartons,24,180.42,4330.08
+INV-239,Valve block,28,191.60,5364.80
+INV-239,Bolts M8 (box),28,88.69,2483.32
+INV-240,Shipping cartons,7,116.31,814.17
+INV-240,Cable ties (pack),23,10.35,238.05
+INV-241,Work gloves (pair),27,83.66,2258.82
+INV-241,Shipping cartons,35,397.94,13927.90
+INV-241,Hydraulic hose 1 m,22,342.20,7528.40
+INV-242,Bolts M8 (box),45,277.48,12486.60
+INV-242,Cable ties (pack),12,19.11,229.32
+INV-242,Valve block,5,41.77,208.85
+INV-242,Glass jars (case),44,337.58,14853.52
+INV-242,Bolts M8 (box),1,261.63,261.63
+INV-243,Seal kit,21,391.65,8224.65
+INV-243,Cotton fabric (m),18,287.52,5175.36
+INV-243,Label rolls,6,287.67,1726.02
+INV-243,Pallet wrap,3,247.62,742.86
+INV-243,Hydraulic hose 1 m,29,63.20,1832.80
+INV-244,Shipping cartons,25,346.91,8672.75
+INV-244,Label rolls,33,160.24,5287.92
+INV-244,Cable ties (pack),47,229.04,10764.88
+INV-244,Steel brackets,45,340.55,15324.75
+INV-244,Label rolls,27,100.76,2720.52
+INV-245,Cable ties (pack),20,175.32,3506.40
+INV-245,Steel brackets,32,392.09,12546.88
+INV-246,Pallet wrap,50,273.77,13688.50
+INV-246,Valve block,21,393.55,8264.55
+INV-246,Cotton fabric (m),46,91.04,4187.84
+INV-246,Work gloves (pair),21,154.29,3240.09
+INV-247,Label rolls,23,375.87,8645.01
+INV-247,Cable ties (pack),27,265.32,7163.64
+INV-247,Bolts M8 (box),45,345.60,15552.00
+INV-247,Work gloves (pair),32,287.40,9196.80
+INV-248,Cable ties (pack),12,154.40,1852.80
+INV-248,Shipping cartons,45,93.84,4222.80
+INV-248,Steel brackets,38,233.01,8854.38
+INV-249,Pallet wrap,41,26.34,1079.94
+INV-249,Bolts M8 (box),36,367.60,13233.60
+INV-249,Shipping cartons,33,397.82,13128.06
+INV-250,Seal kit,31,351.17,10886.27
+INV-250,Label rolls,45,75.92,3416.40
+INV-250,Cable ties (pack),17,396.01,6732.17
+INV-251,Bolts M8 (box),16,56.04,896.64
+INV-251,Glass jars (case),45,152.18,6848.10
+INV-252,Bolts M8 (box),24,277.01,6648.24
+INV-252,Pallet wrap,32,343.59,10994.88
+INV-252,Cotton fabric (m),18,119.35,2148.30
+INV-252,Pallet wrap,11,299.93,3299.23
+INV-252,Pallet wrap,27,357.40,9649.80
+INV-253,Seal kit,17,239.15,4065.55
+INV-253,Shipping cartons,38,27.92,1060.96
+INV-254,Cotton fabric (m),22,232.91,5124.02
+INV-254,Valve block,41,362.41,14858.81
+INV-255,Label rolls,34,137.78,4684.52
+INV-255,Valve block,10,243.94,2439.40
+INV-255,Hydraulic hose 1 m,20,187.62,3752.40
+INV-255,Seal kit,1,223.49,223.49
+INV-255,Work gloves (pair),14,46.87,656.18
+INV-256,Seal kit,50,139.87,6993.50
+INV-256,Label rolls,23,227.05,5222.15
+INV-256,Pallet wrap,3,327.59,982.77
+INV-257,Label rolls,4,127.77,511.08
+INV-257,Valve block,26,193.75,5037.50
+INV-257,Bolts M8 (box),39,15.84,617.76
+INV-257,Shipping cartons,24,277.68,6664.32
+INV-257,Bolts M8 (box),41,253.56,10395.96
+INV-258,Cotton fabric (m),12,219.53,2634.36
+INV-258,Cotton fabric (m),5,221.59,1107.95
+INV-258,Pallet wrap,30,202.31,6069.30
+INV-258,Hydraulic hose 1 m,32,280.45,8974.40
+INV-258,Cable ties (pack),23,325.43,7484.89
+INV-259,Hydraulic hose 1 m,6,217.38,1304.28
+INV-259,Glass jars (case),24,114.33,2743.92
+INV-260,Valve block,9,131.17,1180.53
+INV-260,Glass jars (case),47,219.28,10306.16
+INV-260,Label rolls,9,300.72,2706.48
+INV-261,Cotton fabric (m),34,223.39,7595.26
+INV-261,Steel brackets,24,32.46,779.04
+INV-261,Steel brackets,32,274.97,8799.04
+INV-261,Steel brackets,46,88.57,4074.22
+INV-262,Cotton fabric (m),2,114.66,229.32
+INV-262,Pallet wrap,35,361.75,12661.25
+INV-262,Seal kit,2,169.40,338.80
+INV-263,Bolts M8 (box),44,133.64,5880.16
+INV-263,Seal kit,7,283.90,1987.30
+INV-264,Bolts M8 (box),11,395.04,4345.44
+INV-264,Steel brackets,15,122.70,1840.50
+INV-264,Shipping cartons,25,363.83,9095.75
+INV-265,Pallet wrap,9,272.74,2454.66
+INV-265,Cable ties (pack),46,106.18,4884.28
+INV-265,Hydraulic hose 1 m,26,160.17,4164.42
+INV-265,Glass jars (case),11,115.35,1268.85
+INV-266,Glass jars (case),42,315.89,13267.38
+INV-266,Cable ties (pack),3,348.70,1046.10
+INV-266,Cable ties (pack),34,48.18,1638.12
+INV-266,Steel brackets,35,364.99,12774.65
+INV-267,Label rolls,22,53.46,1176.12
+INV-267,Cable ties (pack),9,5.60,50.40
+INV-267,Shipping cartons,19,102.47,1946.93
+INV-268,Work gloves (pair),19,96.66,1836.54
+INV-268,Cotton fabric (m),20,269.35,5387.00
+INV-268,Cable ties (pack),49,314.98,15434.02
+INV-269,Steel brackets,29,239.88,6956.52
+INV-269,Cotton fabric (m),28,330.11,9243.08
+INV-269,Shipping cartons,36,342.16,12317.76
+INV-269,Pallet wrap,50,4.75,237.50
+INV-269,Glass jars (case),20,98.71,1974.20
+INV-270,Seal kit,27,351.30,9485.10
+INV-270,Hydraulic hose 1 m,44,33.56,1476.64
+INV-270,Hydraulic hose 1 m,14,104.15,1458.10
+INV-271,Steel brackets,30,222.01,6660.30
+INV-271,Label rolls,19,213.24,4051.56
+INV-271,Valve block,24,198.21,4757.04
+INV-271,Pallet wrap,47,357.71,16812.37
+INV-271,Shipping cartons,42,29.15,1224.30
+INV-272,Steel brackets,34,5.52,187.68
+INV-272,Shipping cartons,22,59.31,1304.82
+INV-272,Label rolls,39,228.35,8905.65
+INV-272,Work gloves (pair),43,101.71,4373.53
+INV-272,Valve block,31,19.02,589.62
+INV-273,Hydraulic hose 1 m,20,215.99,4319.80
+INV-273,Pallet wrap,40,101.92,4076.80
+INV-274,Bolts M8 (box),2,374.86,749.72
+INV-274,Cable ties (pack),10,377.60,3776.00
+INV-274,Steel brackets,36,231.42,8331.12
+INV-275,Steel brackets,25,396.39,9909.75
+INV-275,Cotton fabric (m),33,350.11,11553.63
+INV-276,Bolts M8 (box),41,285.32,11698.12
+INV-276,Valve block,45,11.69,526.05
+INV-276,Shipping cartons,45,113.02,5085.90
+INV-276,Valve block,31,113.15,3507.65
+INV-277,Cotton fabric (m),27,44.61,1204.47
+INV-277,Bolts M8 (box),25,375.92,9398.00
+INV-277,Cable ties (pack),15,126.94,1904.10
+INV-278,Glass jars (case),7,308.43,2159.01
+INV-278,Bolts M8 (box),15,363.11,5446.65
+INV-279,Valve block,48,207.31,9950.88
+INV-279,Shipping cartons,14,198.48,2778.72
+INV-280,Cable ties (pack),34,311.89,10604.26
+INV-280,Glass jars (case),38,362.51,13775.38
+INV-280,Label rolls,41,240.52,9861.32
+INV-280,Steel brackets,12,185.67,2228.04
+INV-281,Pallet wrap,7,98.27,687.89
+INV-281,Seal kit,26,323.69,8415.94
+INV-281,Seal kit,26,90.61,2355.86
+INV-281,Work gloves (pair),30,315.83,9474.90
+INV-282,Valve block,26,166.64,4332.64
+INV-282,Cotton fabric (m),11,274.53,3019.83
+INV-283,Label rolls,2,105.32,210.64
+INV-283,Pallet wrap,4,26.36,105.44
+INV-284,Pallet wrap,29,155.35,4505.15
+INV-284,Hydraulic hose 1 m,35,66.96,2343.60
+INV-285,Hydraulic hose 1 m,28,108.48,3037.44
+INV-285,Valve block,11,341.94,3761.34
+INV-286,Glass jars (case),3,138.71,416.13
+INV-286,Seal kit,43,109.47,4707.21
+INV-286,Seal kit,6,335.68,2014.08
+INV-286,Bolts M8 (box),13,348.01,4524.13
+INV-286,Pallet wrap,32,351.91,11261.12
+INV-287,Steel brackets,4,225.93,903.72
+INV-287,Label rolls,16,185.45,2967.20
+INV-287,Label rolls,35,85.00,2975.00
+INV-287,Shipping cartons,1,23.38,23.38
+INV-288,Pallet wrap,45,221.80,9981.00
+INV-288,Bolts M8 (box),9,84.72,762.48
+INV-288,Label rolls,50,314.23,15711.50
+INV-288,Bolts M8 (box),44,381.36,16779.84
+INV-289,Glass jars (case),26,90.69,2357.94
+INV-289,Work gloves (pair),18,384.33,6917.94
+INV-289,Glass jars (case),40,48.85,1954.00
+INV-290,Pallet wrap,5,386.25,1931.25
+INV-290,Steel brackets,47,104.03,4889.41
+INV-290,Cotton fabric (m),37,253.34,9373.58
+INV-290,Pallet wrap,45,202.91,9130.95
+INV-290,Cotton fabric (m),44,157.64,6936.16
+INV-291,Valve block,39,331.53,12929.67
+INV-291,Cable ties (pack),14,384.20,5378.80
+INV-291,Shipping cartons,4,192.50,770.00
+INV-291,Glass jars (case),27,349.54,9437.58
+INV-291,Shipping cartons,44,53.01,2332.44
+INV-292,Seal kit,18,25.86,465.48
+INV-292,Hydraulic hose 1 m,27,69.73,1882.71
+INV-292,Cable ties (pack),2,229.34,458.68
+INV-293,Cotton fabric (m),3,91.22,273.66
+INV-293,Shipping cartons,23,352.05,8097.15
+INV-293,Steel brackets,28,232.94,6522.32
+INV-294,Label rolls,32,307.86,9851.52
+INV-294,Hydraulic hose 1 m,32,319.05,10209.60
+INV-294,Shipping cartons,19,32.45,616.55
+INV-295,Pallet wrap,31,159.44,4942.64
+INV-295,Seal kit,16,290.46,4647.36
+INV-295,Bolts M8 (box),42,16.96,712.32
+INV-295,Glass jars (case),12,262.89,3154.68
+INV-295,Bolts M8 (box),50,37.36,1868.00
+INV-296,Bolts M8 (box),10,177.68,1776.80
+INV-296,Seal kit,50,43.80,2190.00
+INV-296,Work gloves (pair),21,141.58,2973.18
+INV-296,Valve block,11,46.17,507.87
+INV-296,Hydraulic hose 1 m,32,337.96,10814.72
+INV-297,Steel brackets,50,308.46,15423.00
+INV-297,Label rolls,8,219.55,1756.40
+INV-297,Valve block,33,81.75,2697.75
+INV-298,Shipping cartons,5,127.04,635.20
+INV-298,Shipping cartons,43,30.92,1329.56
+INV-298,Work gloves (pair),19,173.76,3301.44
+INV-298,Steel brackets,45,22.78,1025.10
+INV-299,Shipping cartons,12,228.57,2742.84
+INV-299,Pallet wrap,17,156.59,2662.03
+INV-299,Hydraulic hose 1 m,23,7.03,161.69
+INV-300,Steel brackets,24,274.30,6583.20
+INV-300,Label rolls,45,330.23,14860.35

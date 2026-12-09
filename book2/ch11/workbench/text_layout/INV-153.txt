@@ -1,0 +1,18 @@
+Brightwell 5upplies Ltd                                                        Invoice no: BW-26S2
+Mill Lane 4, Westford                                                          Invoice date: 2026-03-14
+                                                                               Purchase order: PO-940
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                           Qty              Unit price                   Amount
+Cotton fabric (m)                                                        17                       42.17                      716.89
+Cotton fabric (m)                                                        20                       27.04                      540.80
+Pallet wrap                                                                9                     369.83                    3,328.47
+Glass jars (case)                                                          3                      92.92                      278.76
+Seal kit                                                                 4l                      117.65                    4,823.65
+
+
+                                                                                       Net                                 9,688.57
+                                                                                       VAT 20%                             1,937.71
+                                                                                       Total EUR                         11,626.28

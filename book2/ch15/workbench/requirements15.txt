@@ -1,0 +1,3 @@
+# Versions the chapter was checked with (the same pins as the repository's CI, .github/workflows/ci.yml).
+numpy==2.5.3
+pytest==9.1.1

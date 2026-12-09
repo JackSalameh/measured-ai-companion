@@ -1,0 +1,28 @@
+WB2.6-a. Reconcile at scale
+Part 1. 183 ledger lines on account 1000, 195 bank lines; date tolerance 5 days
+  R1 key                    174
+  R2 amount                   6
+  R3 split                    1
+  R4 key, amount differs      1
+  ledger only                 1
+  bank only                  12
+  difference report (everything not matched by R1):
+    R2 amount                J0065  B0044        bank reference 'none'
+    R2 amount                J0139  B0085        bank reference 'REF J0193'
+    R2 amount                J0224  B0129        bank reference 'none'
+    R2 amount                J0142  B0087        bank reference 'REF J2410'
+    R2 amount                J0267  B0148        bank reference 'none'
+    R2 amount                J0039  B0020        bank reference 'none'
+    R4 key, amount differs   J0108  B0067        difference -540.00 (multiple of 9 cents: possible transposition)
+    R3 split                 J0206  B0122,B0123  two bank lines, one entry
+    ledger only              J0355  -            -1210.50 on 2026-12-26
+    bank only, 'BANK FEE': 12 lines of -12.50 (not listed one by one)
+
+Part 2. Date tolerance (days): matched by R1 / R2 / left unmatched on either side
+   0:   38    0  302
+   1:   83    2  206
+   3:  174    6   13
+   5:  174    6   13
+  10:  174    6   13
+
+Part 3. Comparisons: dictionary method 192; every pair 35,685

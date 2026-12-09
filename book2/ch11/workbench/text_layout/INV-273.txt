@@ -1,0 +1,16 @@
+Kestrel Metals GmbH                                                         Invoice no              Date                     PO
+Hafenstrasse 12, Nordhaven                                                  KM-2695                 2026-06-16               PO-850
+
+
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                         Qty             Unit price                 Amount
+Hydraulic hose 1 m                                                    20                     215.99                   4,319.80
+Pallet wrap                                                           40                     101.92                   4,076.80
+
+
+                                                                                    Net                               8,396.60
+                                                                                    VAT 20%                           1,679.32
+                                                                                    Total EUR                        10,075.92

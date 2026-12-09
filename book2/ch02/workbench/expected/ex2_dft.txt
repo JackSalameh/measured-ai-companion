@@ -1,0 +1,29 @@
+Example 1. DFT of x = [1, 2, 0, -1]
+  X[0] = +2 +0i
+  X[1] = +1 -3i
+  X[2] = +0 +0i
+  X[3] = +1 +3i
+  largest difference from numpy.fft.fft: 8.9e-16
+  Parseval: sum x^2 = 6, sum |X|^2 / N = 6
+
+Example 2. Tones at 100 Hz and 102 Hz, fs = 1000 Hz
+  250 samples, Hann           bin spacing  4.0 Hz  peaks between 90 and 112 Hz: 100
+  250 padded to 1000, Hann    bin spacing  1.0 Hz  peaks between 90 and 112 Hz: 101
+  1000 samples, Hann          bin spacing  1.0 Hz  peaks between 90 and 112 Hz: 101
+  1000 samples, rectangular   bin spacing  1.0 Hz  peaks between 90 and 112 Hz: 100, 102
+  2000 samples, Hann          bin spacing  0.5 Hz  peaks between 90 and 112 Hz: 100, 102
+  the same tones 2 Hz apart, second tone shifted in phase by 0, 1/4 and 1/2 cycle, both tones on bins or
+  both moved up by half a bin: how many of the 6 cases show two peaks
+  1000 samples, Hann          3 of 6
+  1000 samples, rectangular   4 of 6
+  2000 samples, Hann          6 of 6
+  2000 samples, rectangular   6 of 6
+
+Example 3. Tones at 50 Hz and 400 Hz (amplitude 1), fs = 2000 Hz; output amplitude, last second
+  filter                             50 Hz  400 Hz  400 Hz, two passes
+  IIR low-pass, cutoff 150 Hz       0.9999  0.0119            0.000142
+  IIR high-pass, cutoff 150 Hz      0.0115  0.9999            0.999858
+  IIR band-pass, 300 to 500 Hz      0.0000  1.0000            1.000000
+  FIR low-pass, 101 taps, 150 Hz    1.0009  0.0005            0.000000
+  IIR low-pass gain at its cutoff: 0.7071 (-3.01 dB)
+  FIR low-pass gain at its cutoff: 0.5007 (-6.01 dB)

@@ -1,0 +1,12 @@
+P1 milestone: 618 tickets, 32 templates, 294 distinct texts
+  classifier      split                         accuracy        balanced
+  naive Bayes     random 5-fold            0.995 ± 0.004   0.992 ± 0.008
+  naive Bayes     grouped by template      0.175 ± 0.093   0.209 ± 0.130
+  1-NN (Vol. I)   random 5-fold            1.000 ± 0.000   1.000 ± 0.000
+  1-NN (Vol. I)   grouped by template      0.313 ± 0.261   0.302 ± 0.227
+  rules v2        random 5-fold            0.853 ± 0.052   0.865 ± 0.048
+  rules v2        grouped by template      0.851 ± 0.154   0.907 ± 0.091
+  majority        random 5-fold            0.325 ± 0.023   0.250 ± 0.000
+  majority        grouped by template      0.129 ± 0.123   0.167 ± 0.156
+  test tickets whose template is also in training, random 5-fold: 1.000
+  test tickets whose template is also in training, grouped by template: 0.000

@@ -1,0 +1,9 @@
+ex9_needle  Position of a fact in the context: recorded run (expected/recorded/run9_needle.jsonl)
+   model qwen2.5-0.5b-instruct-q4_k_m; recorded 2026-12-08T20:06:57; server window 8192 tokens; 4 distinct tickets per cell
+   tickets  tokens   right at position 0%  25%  50%  75% 100%   all
+        80    1243                      2/4  1/4  0/4  1/4  2/4   6/20
+       160    2466                      3/4  0/4  0/4  0/4  1/4   4/20
+       360    5535                      2/4  0/4  0/4  2/4  2/4   6/20
+   all lengths                            7/12  1/12  0/12  3/12  5/12
+   right answers at 0% that are one of the first two numbers of the context (8892, 5022): 6 of 7
+   all 60 answers: right 16; one of the first 3 numbers of the context 5; other number of the context 32; number not in the context 7; no 4-digit number 0

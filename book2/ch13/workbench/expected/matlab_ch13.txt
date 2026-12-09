@@ -1,0 +1,7 @@
+MATLAB R2026a (26.1.0.3346908) Update 5, author's PC, 9 Dec 2026, run through the session's MATLAB connection:
+wb2_13_check  320 rows
+vague: all 0; per candidate 2 3 2 6 1 0 0 0 3 0; mean 1.7; allow passed 9 of 60
+spec: all 0; per candidate 0 0 6 1 10 10 10 0 10 10; mean 5.7; allow passed 0 of 60
+constant refuse passes 10 of 16
+pass@k n=10 c=2: k=1 0.200, k=3 0.533, k=5 0.778 (nchoosek)
+All values match wb2_13_a_spec.txt.

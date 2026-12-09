@@ -1,0 +1,12 @@
+WB2.14-b  Regression gate: 36 questions; old prompt = chapter 10, new prompt = run14; margin 0.05
+   dev      n 18: old 10/18, new 9/18; right only with new 0, only with old 1; McNemar p = 1.000; difference -0.056, bootstrap 95% [-0.167, +0.000]; rule on this half alone HOLD
+   held-out n 18: old 8/18, new 11/18; right only with new 3, only with old 0; McNemar p = 0.250; difference +0.167, bootstrap 95% [+0.000, +0.333]; rule on this half alone PASS
+   all      n 36: old 18/36, new 20/36; right only with new 3, only with old 1; McNemar p = 0.625; difference +0.056, bootstrap 95% [-0.056, +0.167]; gate HOLD
+   questions lost by the new prompt: Q01 (30 days; new answer: [3] You can return most items within 14 days of delivery.)
+   questions gained by the new prompt: Q04, Q16, Q20
+   lexical    old 11/18, new 12/18
+   paraphrase old 5/15, new 6/15
+   identifier old 2/3, new 2/3
+   new prompt: mean prompt tokens 268, mean answer tokens 25.5
+sizing: questions for a 95% interval of half-width h around an accuracy near 0.5: h = 0.1: 97, h = 0.05: 385, h = 0.02: 2401
+sizing of the paired difference with the observed share of changed answers d = 0.111: h = 0.1: 43, h = 0.05: 171

@@ -1,0 +1,8 @@
+% Output of wb2_17_check.m, run with MATLAB on the author's PC on 9 Dec 2026 (G5): identical to WB2.17-a
+people 48000; built 25281; bought 31450; saving 22719
+person_min 33600 / person_eur_min 33600 / volume 25119 / auto_share 23400 / error_rate 8400 / error_eur 8400 / build_eur 2000 / infra_eur 400 / calls 81 / tok_in 65 / eur_in 65 / tok_out 16 / eur_out 16
+break-even error rate 37.0%
+ch14 model answering all: built 55814 against people 48000
+ch14 model at 70% automatic: built 54214
+model calls at 20x prices 1612
+Wilson 16/36: 29.5% to 60.4%

@@ -1,0 +1,17 @@
+WB2.4-b. 1-D network (1611 parameters), Adam lr 0.003, batch 32, 20 epochs
+  random split of segments (fold 1): balanced accuracy 1.000
+
+  held-out fault size: balanced accuracy per fold
+  model                               7 mils  14 mils  21 mils  28 mils   mean  epochs    time
+  network, plain, seed 411              1.000    0.319    0.333    0.272  0.481      20     64s
+  network, plain, seed 412              1.000    0.436    0.333    0.138  0.477      20     63s
+  network, plain, seed 413              0.790    0.366    0.338    0.240  0.433      20     65s
+  network, weight decay                 1.000    0.353    0.335    0.204  0.473      20     64s
+  network, dropout                      0.993    0.304    0.333    0.126  0.439      20     64s
+  network, augmentation                 1.000    0.246    0.333    0.143  0.430      20     66s
+  network, early stopping               0.833    0.359    0.333    0.338  0.466      20     54s
+  chapter 3 forest, 13 features         0.636    0.326    0.436    0.053  0.363
+  chapter 3 rule, no training           0.767    0.614    0.764    0.406  0.638
+
+  spread over the three seeds: mean 0.433 to 0.481; per fold, largest range 0.210
+  total training time 458 s on this machine (NumPy, one CPU core)

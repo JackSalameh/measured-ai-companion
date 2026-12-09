@@ -1,0 +1,20 @@
+WB2.8-a  Memory calculator (configs/*.json)
+GPT-2 small: 124,439,808 parameters
+   weights: float32 474.7 MiB; float16/bfloat16 237.4 MiB; 8-bit blocks 126.1 MiB; 4-bit blocks 66.8 MiB
+   key-value cache in 16-bit numbers: 36,864 bytes per token; at 1,024 tokens 36.0 MiB
+Mixtral (8 experts, top 2): 46,702,792,704 parameters (12,879,925,248 active per token)
+   weights: float32 173.98 GiB; float16/bfloat16 86.99 GiB; 8-bit blocks 46.21 GiB; 4-bit blocks 24.47 GiB
+   key-value cache in 16-bit numbers: 131,072 bytes per token; at 32,768 tokens 4.00 GiB
+   with one key-value head per query head (32) the cache would be 4 times larger
+Qwen2.5-0.5B-Instruct: 494,032,768 parameters
+   weights: float32 1.84 GiB; float16/bfloat16 942.3 MiB; 8-bit blocks 500.6 MiB; 4-bit blocks 265.0 MiB
+   key-value cache in 16-bit numbers: 12,288 bytes per token; at 32,768 tokens 384.0 MiB
+   with one key-value head per query head (14) the cache would be 7 times larger
+TinyLM (chapter 7, seed 701): 27,520 parameters
+   weights: float32 107.5 KiB; float16/bfloat16 53.8 KiB; 8-bit blocks 28.6 KiB; 4-bit blocks 15.1 KiB
+   key-value cache in 16-bit numbers: 256 bytes per token; at 64 tokens 16.0 KiB
+Check against llama.cpp b13026 (recorded 2026-12-06, Qwen2.5-0.5B-Instruct Q8_0 file):
+   parameters: tied output 494,032,768; with a separate output matrix 630,167,424 = 630.17 M; llama.cpp reports 630.17 M (the file stores token_embd.weight and output.weight)
+   bits per weight of 8-bit blocks: 8.50; llama.cpp reports 8.50
+   cache for 4,096 tokens: 48.00 MiB; llama.cpp allocated 48.00 MiB
+Check against ex8_kvcache.py: tiny model, 64 tokens in 8-byte numbers: 65,536 bytes

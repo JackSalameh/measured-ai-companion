@@ -1,0 +1,12 @@
+MATLAB R2026a (26.1.0.3346908) Update 5, author's PC, 9 Dec 2026, run through the session's MATLAB connection:
+wb2_11_check  8400 field rows
+rules_plain   precision 1812/1876 = 0.966 [0.957, 0.974]; recall 1812/1912 = 0.948 [0.937, 0.957]; all right 238/300
+rules_layout  precision 1825/1876 = 0.973 [0.964, 0.980]; recall 1825/1912 = 0.954 [0.944, 0.963]; all right 240/300
+model_plain   precision 1580/2006 = 0.788 [0.769, 0.805]; recall 1580/1912 = 0.826 [0.809, 0.843]; all right 106/300
+model_layout  precision 1543/1815 = 0.850 [0.833, 0.866]; recall 1543/1912 = 0.807 [0.789, 0.824]; all right 113/300
+(rerun after 'wrong' was widened to fields or line items, G9/advisor fix) threshold sweep: identical to wb2_11_b_review.py at every level (0 to 2 in steps of 0.125)
+ratio   1: threshold 1.000, automated 228, errors 6, reviews 72, cost 78
+ratio   5: threshold 1.000, automated 228, errors 6, reviews 72, cost 102
+ratio  20: threshold 1.000, automated 228, errors 6, reviews 72, cost 192
+ratio 100: threshold 2.000, automated 0, errors 0, reviews 300, cost 300
+All values match the Python outputs.

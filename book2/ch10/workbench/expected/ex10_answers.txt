@@ -1,0 +1,7 @@
+ex10_answers  Chapter 10 problems
+P1 0.83 x 0.60 = 0.498 (answers correct if the generator never answers without the passage)
+P2 cos(q, d1) = 0.8165; cos(q, d2) = 0.7071
+P3 chunk A at ranks 2 and 9: 0.03062; chunk B at ranks 4 and 4: 0.03125; higher: B
+P5 from k = 1 to k = 3: 6 more question(s) found for 85 more words per question, 14 words per extra answer
+P5 from k = 3 to k = 10: 1 more question(s) found for 301 more words per question
+Stretch: 10 reranking calls x 0.538 s = 5.38 s per question; 200 questions per hour need 17.9 minutes of one server's time per hour

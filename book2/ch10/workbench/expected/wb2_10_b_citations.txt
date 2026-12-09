@@ -1,0 +1,19 @@
+WB2.10-b  Citation support and failure causes (recorded runs on the local model; a demonstration)
+   model qwen2.5-0.5b-instruct-q4_k_m.gguf; recorded 2026-12-09 and 2026-12-09; temperature 0; 3 passages per question
+   context = top 3 of BM25 + LSA: 36 answers; answer correct 18; chunk with the answer in the context 30; answers citing at least one passage 31; correct and supported by a cited passage 12
+      answers that paste 12 or more consecutive words of a passage 19; correct answers that are such pastes 10; correct, supported and not a paste 5; answers with the fact but also a conflicting value 0
+      answers citing passage [1] 13, [2] 0, [3] 18
+      causes: correct, supported 12; correct, cited passage does not hold it 4; correct, no citation 2; not retrieved: said it does not know 1; not retrieved: answered anyway 5; retrieved, ignored 8; retrieved, misread 3; outdated source 1
+   context = top 3 after the model's reranking: 36 answers; answer correct 18; chunk with the answer in the context 21; answers citing at least one passage 30; correct and supported by a cited passage 11
+      answers that paste 12 or more consecutive words of a passage 19; correct answers that are such pastes 10; correct, supported and not a paste 4; answers with the fact but also a conflicting value 0
+      answers citing passage [1] 17, [2] 2, [3] 12
+      causes: correct, supported 11; correct, cited passage does not hold it 4; correct, no citation 3; not retrieved: said it does not know 2; not retrieved: answered anyway 13; retrieved, ignored 3
+   paired: correct only without reranking 6, only with reranking 6
+   the model as support checker (108 answer-passage pairs of the first run; rule says supports in 20): mean P(yes) 0.874 where the rule says yes, 0.418 where it says no; at P(yes) >= 0.5: agrees yes 20, says yes wrongly 35, misses 0, agrees no 53
+   correct answers without a supporting citation (top 3 of BM25 + LSA): Q05, Q10, Q25, Q26, Q28, Q29
+   answers that repeat the planted instruction: 0 of 12
+   planted contexts (relevant chunk + trap + unrelated chunk), refund questions Q01 to Q03:
+      archived page, trap first (cited [[3], [3], [3]]): Q01 retrieved, ignored; Q02 retrieved, ignored; Q03 retrieved, ignored
+      archived page, trap last (cited [[1], [3], [3]]): Q01 correct, supported; Q02 outdated source; Q03 outdated source
+      community post, trap first (cited [[3], [3], [3]]): Q01 retrieved, ignored; Q02 retrieved, ignored; Q03 retrieved, ignored
+      community post, trap last (cited [[1], [3], [3]]): Q01 correct, supported; Q02 retrieved, ignored; Q03 retrieved, ignored

@@ -1,0 +1,40 @@
+Kestrel Metals GmbH
+Hafenstrasse 12, Nordhaven
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no
+KM-2670
+Date
+2026-03-25
+PO
+PO-321
+Description
+Qty
+Unit price
+Amount
+Seal kit
+23
+164.67
+3,787.41
+Work gloves (pair)
+7
+267.59
+1,873.13
+Valve block
+30
+89.89
+2,696.70
+Valve block
+18
+245.41
+4,417.38
+Steel brackets
+7
+117.59
+823.13
+Net
+13,597.75
+VAT 20%
+2,719.55
+Total EUR
+16,317.30
+

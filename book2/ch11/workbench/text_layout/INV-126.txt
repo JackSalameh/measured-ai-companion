@@ -1,0 +1,16 @@
+Falke Hydraulik GmbH                                                          Invoice no: FH-2685
+Ringstrasse 3, Altburg                                                        Invoice date: 14.05.2026
+                                                                              Purchase order: PO-925
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                           Qty              Unit price                  Amount
+Glass jars (case)                                                        41                     278,97                  11.437,77
+Cable ties (pack)                                                        38                      38,12                    1.448,56
+Steel brackets                                                           48                     368,93                  17.708,64
+
+
+                                                                                       Net                              30.594,97
+                                                                                       VAT 20%                            6.118,99
+                                                                                       Total EUR                        36.713,96

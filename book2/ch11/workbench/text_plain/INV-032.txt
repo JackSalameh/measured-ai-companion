@@ -1,0 +1,24 @@
+Moselle Verre SARL
+Rue du Port 8, Vieilleville
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: MV-2665
+Invoice date: 25.05.2026
+Description
+Qty
+Unit price
+Amount
+Pallet wrap
+15
+380,62
+5.709,30
+Valve block
+33
+80,02
+2.640,66
+Net
+8.349,96
+VAT 20%
+1.669,99
+Total EUR
+10.019,95
+

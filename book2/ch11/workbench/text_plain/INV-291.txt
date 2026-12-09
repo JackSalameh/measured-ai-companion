@@ -1,0 +1,37 @@
+Falke Hydraulik GmbH
+Ringstrasse 3, Altburg
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: FH-2742
+Invoice date: 01.06.2026
+Purchase order: PO-557
+Description
+Qty
+Unit price
+Amount
+Valve block
+39
+331,53
+12.929,67
+Cable ties (pack)
+14
+384,20
+5.378,80
+Shipping cartons
+4
+192,50
+770,00
+Glass jars (case)
+27
+349,54
+9.437,58
+Shipping cartons
+44
+53,01
+2.332,44
+Net
+30.848,49
+VAT 20%
+6.169,70
+Total EUR
+37.018,19
+

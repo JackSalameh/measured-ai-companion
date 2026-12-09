@@ -1,0 +1,25 @@
+Fa1ke Hydraulik GmbH
+Ringstrasse 3, Altburg
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: FH-2737
+Invoice date: 28.04.2026
+Purchase order: PO-169
+Description
+Qty
+Unit price
+Amount
+Glass jars (case)
+7
+30B,43
+2.159,01
+Bolts M8 (box)
+15
+363,11
+5.446,65
+Net
+7.605,66
+VAT 20%
+1.521,13
+Total EUR
+9.126,79
+

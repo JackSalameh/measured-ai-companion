@@ -1,0 +1,24 @@
+Orchard Textiles Ltd
+Weavers Yard 9, Eastbury
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: OT-2625
+Invoice date: 2026-05-03
+Description
+Qty
+Unit price
+Amount
+Cable ties (pack)
+30
+38.02
+1,140.60
+Hydraulic hose 1 m
+39
+122.83
+4,790.37
+Net
+5,930.97
+VAT 20%
+1,186.19
+Total EUR
+7,117.16
+

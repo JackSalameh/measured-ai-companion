@@ -1,0 +1,7 @@
+% Record of the verified route (section 15.3), run in this workspace on 9 Dec 2026: a clean virtual environment, Python 3.12.3
+python3.12 -m venv /tmp/v15
+/tmp/v15/bin/python -m pip install -r requirements15.txt
+/tmp/v15/bin/python -m pip freeze   -> iniconfig==2.3.1, numpy==2.5.3, packaging==26.4, pluggy==1.7.0, Pygments==2.21.0, pytest==9.1.1
+/tmp/v15/bin/python -m pytest -q    -> 10 passed
+python helpdesk_api.py --port 8099; curl /health and POST /v1/refund-decision -> answered (status ok; decision auto)
+docker info                         -> failed to connect to the docker API (no daemon in this workspace): the Dockerfile was not built

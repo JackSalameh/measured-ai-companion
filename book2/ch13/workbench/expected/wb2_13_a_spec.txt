@@ -1,0 +1,18 @@
+WB2.13-a  Spec to tests: 16 acceptance tests; reference implementation passes 16/16
+   a function that always answers 'refuse' passes 10 of 16
+   a function that always answers 'auto' passes 3 of 16
+   a function that always answers 'person' passes 3 of 16
+vague  prompt: 10 candidates; code that loads and defines decide_refund 10; pass all tests 0; tests passed per candidate 2 3 2 6 1 0 0 0 3 0; mean 1.7 of 16
+   answers cut at the token limit 0; mean answer tokens 94
+   candidates that give the same answer to all 16 tests 3
+   failures other than a wrong decision: exception NameError 2; exception TypeError 93; exception ValueError 16
+   tests passed by how many candidates: auto, float amount 1; auto, integer amount 1; auto at the limit 1; person just above 50 2; person, string amount 2; person at 200 2; refuse above 200 0; refuse, not billing 0; refuse, unknown ticket 0; refuse, malformed identifier 0; refuse, zero amount 3; refuse, negative amount 4; refuse, three decimals 0; refuse, text amount 0; refuse, second refund 1; rule order: unknown before amount 0
+spec   prompt: 10 candidates; code that loads and defines decide_refund 10; pass all tests 0; tests passed per candidate 0 0 6 1 10 10 10 0 10 10; mean 5.7 of 16
+   answers cut at the token limit 1; mean answer tokens 236
+   candidates that give the same answer to all 16 tests 5
+   failures other than a wrong decision: exception KeyError 9; exception TypeError 27; return value not a (decision, reason) pair 20
+   tests passed by how many candidates: auto, float amount 0; auto, integer amount 0; auto at the limit 0; person just above 50 0; person, string amount 0; person at 200 0; refuse above 200 6; refuse, not billing 6; refuse, unknown ticket 6; refuse, malformed identifier 6; refuse, zero amount 6; refuse, negative amount 6; refuse, three decimals 5; refuse, text amount 5; refuse, second refund 6; rule order: unknown before amount 5
+pass@k (vague, n = 10, c = 0): k=1 0.000, k=5 0.000, k=10 0.000
+pass@k (spec, n = 10, c = 0): k=1 0.000, k=5 0.000, k=10 0.000
+pass@k for an example with n = 10, c = 2: k=1 0.200, k=3 0.533, k=5 0.778
+best candidate: spec prompt, seed 1305, 10/16; fails: auto, float amount, auto, integer amount, auto at the limit, person just above 50, person, string amount, person at 200

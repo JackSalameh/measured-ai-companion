@@ -1,0 +1,24 @@
+Orchard Textiles Ltd
+Weavers Yard 9, Eastbury
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: OT-2689
+Invoice date: 2026-05-17
+Description
+Qty
+Unit price
+Amount
+Label rolls
+2
+105.32
+210.64
+Pallet wrap
+4
+26.36
+105.44
+Net
+316.08
+VAT 20%
+63.22
+Total EUR
+379.30
+

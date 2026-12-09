@@ -1,0 +1,18 @@
+Moselle Verre 5ARL                                                             Invoice no: MV-2735
+Rue du Port 8, Vieilleville                                                    Invoice date: 10.01.2026
+
+
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                            Qty              Unit price                  Amount
+Steel brackets                                                             7                     242,67                    1.698,69
+Steel brackets                                                            25                     285,11                    7.127,75
+Steel brackets                                                            12                        7,76                       93,12
+Cable ties (pack)                                                         37                     268,0l                    9.916,37
+
+
+                                                                                        Net                               18.83S,93
+                                                                                        VAT 20%                            3.767,19
+                                                                                        Total EUR                         22.603,12

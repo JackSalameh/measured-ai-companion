@@ -1,0 +1,18 @@
+Kestrel Metals GmbH                                                         Invoice no               Date                     PO
+Hafenstrasse 12, Nordhaven                                                  KM-2658                  2026-06-18               PO-367
+
+
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                         Qty              Unit price                 Amount
+Hydraulic hose 1 m                                                     39                     314.87                  12,279.93
+Steel brackets                                                         45                     375.71                  16,906.95
+Steel brackets                                                         39                     364.24                  14,205.36
+Hydraulic hose 1 m                                                      2                     359.97                     719.94
+
+
+                                                                                     Net                              44,112.18
+                                                                                     VAT 20%                           8,822.44
+                                                                                     Total EUR                        52,934.62

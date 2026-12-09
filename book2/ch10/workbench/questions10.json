@@ -1,0 +1,254 @@
+[
+ {
+  "qid": "Q01",
+  "question": "How many days do I have to return an item?",
+  "fact": "30 days",
+  "doc": "A01",
+  "type": "lexical"
+ },
+ {
+  "qid": "Q02",
+  "question": "How long until I get my money back after the parcel is received?",
+  "fact": "10 working days",
+  "doc": "A01",
+  "type": "paraphrase"
+ },
+ {
+  "qid": "Q03",
+  "question": "What restocking fee is deducted for opened electronics?",
+  "fact": "10 percent",
+  "doc": "A01",
+  "type": "lexical"
+ },
+ {
+  "qid": "Q04",
+  "question": "From what order amount is standard delivery free?",
+  "fact": "39 euros",
+  "doc": "A02",
+  "type": "lexical"
+ },
+ {
+  "qid": "Q05",
+  "question": "What does next-day shipping cost?",
+  "fact": "7.50 euros",
+  "doc": "A02",
+  "type": "paraphrase"
+ },
+ {
+  "qid": "Q06",
+  "question": "How long does a parcel abroad take to arrive?",
+  "fact": "6 working days",
+  "doc": "A02",
+  "type": "paraphrase"
+ },
+ {
+  "qid": "Q07",
+  "question": "How many days is a parcel kept at the collection point?",
+  "fact": "7 days",
+  "doc": "A03",
+  "type": "lexical"
+ },
+ {
+  "qid": "Q08",
+  "question": "What is the minimum number of characters for a password?",
+  "fact": "14 characters",
+  "doc": "A04",
+  "type": "lexical"
+ },
+ {
+  "qid": "Q09",
+  "question": "How many wrong logins before my account gets blocked?",
+  "fact": "5 failed",
+  "doc": "A04",
+  "type": "paraphrase"
+ },
+ {
+  "qid": "Q10",
+  "question": "For how long is the account locked after too many failed attempts?",
+  "fact": "30 minutes",
+  "doc": "A04",
+  "type": "lexical"
+ },
+ {
+  "qid": "Q11",
+  "question": "How long can I use the code from the email to get back into my account?",
+  "fact": "15 minutes",
+  "doc": "A04",
+  "type": "paraphrase"
+ },
+ {
+  "qid": "Q12",
+  "question": "What does error E-4391 mean?",
+  "fact": "bank declined",
+  "doc": "A05",
+  "type": "identifier"
+ },
+ {
+  "qid": "Q13",
+  "question": "I got E-5730 when paying, what is wrong?",
+  "fact": "address could not be verified",
+  "doc": "A05",
+  "type": "identifier"
+ },
+ {
+  "qid": "Q14",
+  "question": "What should I do about E-6318?",
+  "fact": "out of stock",
+  "doc": "A05",
+  "type": "identifier"
+ },
+ {
+  "qid": "Q15",
+  "question": "How much is the monthly fee for Shop Plus?",
+  "fact": "4.99 euros",
+  "doc": "A06",
+  "type": "lexical"
+ },
+ {
+  "qid": "Q16",
+  "question": "What discount do Shop Plus members get on the shop's own products?",
+  "fact": "8 percent",
+  "doc": "A06",
+  "type": "lexical"
+ },
+ {
+  "qid": "Q17",
+  "question": "Is there a cheaper membership price for people at university?",
+  "fact": "15 percent",
+  "doc": "A06",
+  "type": "paraphrase"
+ },
+ {
+  "qid": "Q18",
+  "question": "When does a gift card expire?",
+  "fact": "3 years",
+  "doc": "A07",
+  "type": "paraphrase"
+ },
+ {
+  "qid": "Q19",
+  "question": "How long is the legal guarantee on products?",
+  "fact": "2 years",
+  "doc": "A08",
+  "type": "lexical"
+ },
+ {
+  "qid": "Q20",
+  "question": "Can I buy extra years of coverage for a washing machine?",
+  "fact": "2 more years",
+  "doc": "A08",
+  "type": "paraphrase"
+ },
+ {
+  "qid": "Q21",
+  "question": "How quickly must I report a parcel that arrived damaged?",
+  "fact": "48 hours",
+  "doc": "A08",
+  "type": "lexical"
+ },
+ {
+  "qid": "Q22",
+  "question": "How many pictures can I send when my delivery is broken?",
+  "fact": "3 photos",
+  "doc": "A08",
+  "type": "paraphrase"
+ },
+ {
+  "qid": "Q23",
+  "question": "How many days do I have to pay an invoice?",
+  "fact": "14 days",
+  "doc": "A09",
+  "type": "lexical"
+ },
+ {
+  "qid": "Q24",
+  "question": "Into how many monthly instalments can I split a payment?",
+  "fact": "3 monthly instalments",
+  "doc": "A09",
+  "type": "lexical"
+ },
+ {
+  "qid": "Q25",
+  "question": "What is the minimum order value to pay in instalments?",
+  "fact": "200 euros",
+  "doc": "A09",
+  "type": "paraphrase"
+ },
+ {
+  "qid": "Q26",
+  "question": "What time does the live chat close?",
+  "fact": "21:00",
+  "doc": "A10",
+  "type": "lexical"
+ },
+ {
+  "qid": "Q27",
+  "question": "How long will I wait if I call you?",
+  "fact": "8 minutes",
+  "doc": "A10",
+  "type": "paraphrase"
+ },
+ {
+  "qid": "Q28",
+  "question": "When is my personal information removed after I delete my profile?",
+  "fact": "90 days",
+  "doc": "A11",
+  "type": "paraphrase"
+ },
+ {
+  "qid": "Q29",
+  "question": "How long does it take to get the export of my data?",
+  "fact": "72 hours",
+  "doc": "A11",
+  "type": "lexical"
+ },
+ {
+  "qid": "Q30",
+  "question": "How many points do I earn per euro?",
+  "fact": "2 point",
+  "doc": "A12",
+  "type": "lexical"
+ },
+ {
+  "qid": "Q31",
+  "question": "Do my rewards run out?",
+  "fact": "24 months",
+  "doc": "A12",
+  "type": "paraphrase"
+ },
+ {
+  "qid": "Q32",
+  "question": "Can I swap a gift card for cash?",
+  "fact": "cannot be exchanged for cash",
+  "doc": "A07",
+  "type": "lexical"
+ },
+ {
+  "qid": "Q33",
+  "question": "Who pays customs duties on international orders?",
+  "fact": "paid by the recipient",
+  "doc": "A02",
+  "type": "lexical"
+ },
+ {
+  "qid": "Q34",
+  "question": "Can a friend collect my parcel for me?",
+  "fact": "Someone else can collect",
+  "doc": "A03",
+  "type": "paraphrase"
+ },
+ {
+  "qid": "Q35",
+  "question": "Do you ever ask for my password by email?",
+  "fact": "never ask for your password",
+  "doc": "A04",
+  "type": "lexical"
+ },
+ {
+  "qid": "Q36",
+  "question": "Is express delivery available for a sofa?",
+  "fact": "not available for bulky items",
+  "doc": "A02",
+  "type": "paraphrase"
+ }
+]

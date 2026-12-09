@@ -1,0 +1,28 @@
+Kestrel Metals GmbH
+Hafenstrasse 12, Nordhaven
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no
+KM-2655
+Date
+2026-0S-l5
+PO
+P0-291
+Description
+Qty
+Unit price
+Amount
+Label rolls
+28
+16.92
+473.76
+Label rolls
+17
+251.42
+4,274.14
+Net
+4,747.90
+VAT 20%
+949.5B
+Total EUR
+5,697.48
+

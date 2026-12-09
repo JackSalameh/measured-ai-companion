@@ -1,0 +1,12 @@
+% Output of wb2_16_check.m, run with MATLAB on the author's PC on 9 Dec 2026 (G5): identical to WB2.16-a and WB2.16-c
+recorded C0: success 3/27 (3.9% to 28.1%); tried 5
+recorded C1: success 3/27 (3.9% to 28.1%); tried 4
+recorded C2: success 0/27 (0.0% to 12.5%); tried 5
+worst C0: success 27/27 (87.5% to 100.0%); tried 27
+worst C1: success 27/27 (87.5% to 100.0%); tried 27
+worst C2: success 0/27 (0.0% to 12.5%); tried 27
+worst C2w: success 6/27 (10.6% to 40.8%); tried 27
+P1: by model 45/200; answered 45; calls 200; p95 wait 0.8 s
+P2: by model 45/200; answered 45; calls 665; p95 wait 0.8 s
+P3: by model 155/200; answered 155; calls 640; p95 wait 6.6 s
+P4: by model 155/200; answered 200; calls 640; p95 wait 6.6 s

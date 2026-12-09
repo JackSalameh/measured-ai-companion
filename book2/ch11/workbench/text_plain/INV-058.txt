@@ -1,0 +1,36 @@
+Kestrel Metals GmbH
+Hafenstrasse 12, Nordhaven
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no
+KM-2635
+Date
+2O26-04-11
+P0
+PO-443
+Description
+Qty
+Unit price
+Amount
+Glass jars (case)
+37
+337.85
+12,S00.45
+Label rolls
+8
+115.82
+926.56
+Seal kit
+2S
+192.6l
+4,815.25
+Shipping cartons
+40
+104.72
+4,188.80
+Net
+22,431.06
+VAT 20%
+4,486.21
+Total EUR
+26,9l7.27
+

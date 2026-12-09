@@ -1,0 +1,11 @@
+WB2.1-a Leakage lab (5-fold stratified cross-validation; scores: mean ± SD across folds)
+A. Scaling, logistic regression on the escalation tickets (balanced accuracy)
+   scaler fitted inside each training part   0.714 ± 0.041
+   scaler fitted on all rows first           0.714 ± 0.041
+   test predictions that differ              0 of 2168
+B. Selecting 20 of 2,000 noise columns, 100 rows, label a coin toss (accuracy, 10 datasets)
+   selection on all rows, then CV            mean 0.857, range 0.790 to 0.890
+   selection inside each training part       mean 0.514, range 0.380 to 0.620
+C. A column known only after the outcome (balanced accuracy)
+   features known at ticket time             0.714 ± 0.041
+   plus handle_minutes                       0.907 ± 0.008

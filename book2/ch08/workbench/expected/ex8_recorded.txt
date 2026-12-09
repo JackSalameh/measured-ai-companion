@@ -1,0 +1,20 @@
+ex8_recorded  Measurements on the author's PC, 6 Dec 2026 (llama.cpp b13026, 4 threads)
+   cpu: Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz; build 4f96610ea
+1  file     size (MB)   pp512 tok/s        tg128 tok/s
+   Q8_0        669.8    185.95 ± 3.21     25.99 ± 0.33
+   Q4_K_M      485.5    155.48 ± 2.47     33.52 ± 0.55
+2  weights read per second during generation (file size x tg128):
+   Q8_0      17.4 GB/s
+   Q4_K_M    16.3 GB/s
+   ratios Q8_0/Q4_K_M: size 1.38, pp512 1.20, tg128 0.78
+3  perplexity on corpus8.txt (11 chunks of 512 tokens):
+   Q8_0     4.6792 ± 0.17901
+   Q4_K_M   4.7218 ± 0.18112
+   paired by chunk (mean log-loss per chunk recovered from the running estimates, assuming equal tokens per chunk):
+   Q4_K_M minus Q8_0: mean 0.0091 nats [0.0026, 0.0155]; Q4_K_M worse in 8 of 11 chunks; as a perplexity ratio 1.0091
+   rounding of the printed estimates (4 decimals) moves a chunk's loss by at most 0.0003 nats and the mean by at most 0.00003
+4  harness runs (WB2.8-b), 10 counted runs each:
+   Q8_0     prompt cache on : prompt tokens processed 1, output tokens 49; latency 1.97 s [1.93, 2.02]; prompt phase 26.2 tok/s; generation 24.9 tok/s [24.4, 25.4]
+   Q8_0     prompt cache off: prompt tokens processed 58, output tokens 49; latency 2.51 s [1.97, 3.05]; prompt phase 163.6 tok/s; generation 23.9 tok/s [20.2, 27.6]
+   Q4_K_M   prompt cache on : prompt tokens processed 1, output tokens 33; latency 1.00 s [0.97, 1.03]; prompt phase 32.6 tok/s; generation 33.2 tok/s [32.2, 34.3]
+   Q4_K_M   prompt cache off: prompt tokens processed 58, output tokens 33; latency 1.37 s [1.34, 1.40]; prompt phase 151.7 tok/s; generation 32.6 tok/s [31.8, 33.5]

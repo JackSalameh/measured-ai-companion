@@ -1,0 +1,25 @@
+Brightwell Supplies Ltd
+Mill Lane 4, Westford
+8ill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: BW-2602
+Invoice date: 2026-01-20
+Purchase order: PO-590
+Description
+Qty
+Unit price
+Amount
+Pallet wrap
+S0
+379.97
+18,998.50
+G1ass jars (case)
+27
+57.37
+1,548.99
+Net
+20,547.49
+VAT 20%
+4,109.50
+Total EUR
+24,656.99
+

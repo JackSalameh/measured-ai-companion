@@ -1,0 +1,16 @@
+Mose1le Verre SARL                                                             Invoice no: MV-2757
+Rue du Port 8, Vieilleville                                                    Invoice date: 12.01.2026
+
+
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                           Qty              Unit price                  Amount
+Steel brackets                                                           18                     142,68                    2.568,24
+Valve block                                                              31                     340,66                   10.560,46
+
+
+                                                                                       Net                               1312B,70
+                                                                                       VAT 20%                            2.62574
+                                                                                       Total EUR                         15.754,44

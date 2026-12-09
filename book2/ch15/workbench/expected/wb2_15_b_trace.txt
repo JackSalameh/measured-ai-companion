@@ -1,0 +1,7 @@
+WB2.15-b  Trace logger: 41 requests, status codes 200 41; traces in traces15.jsonl
+   one trace, t00005: POST /v1/answer -> 200
+      span retrieval help-centre: local, measured on this machine; gen_ai.operation.name=retrieval, gen_ai.data_source.id=help-centre
+      span chat qwen2.5-0.5b-instruct-q4_k_m (replayed): 1492 ms (recorded); gen_ai.operation.name=chat, gen_ai.request.model=qwen2.5-0.5b-instruct-q4_k_m (replayed), gen_ai.usage.input_tokens=315, gen_ai.usage.output_tokens=12
+   model latency over 36 answered requests (ms): mean 1920; p50 1790; p90 2874; p95 3130; p99 3821; max 3821; min 702; requests slower than the mean 17
+   tokens per answered request: input mean 268 (max 328), output mean 25.5 (max 70); at 0.5 and 1.5 euros per million: 0.1723 euros per thousand requests on average, 0.2540 for the most expensive
+   refund decisions: T0010 25.00 -> auto, T0014 120.00 -> person, T0024 480.00 -> refuse, T0004 30.00 -> refuse, T0006 40.0 -> auto

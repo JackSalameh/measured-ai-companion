@@ -1,0 +1,17 @@
+Orchard Textiles Ltd                                                          Invoice no: OT-2666
+Weavers Yard 9, Eastbury                                                      Invoice date: 2026-05-18
+
+
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                           Qty             Unit price                  Amount
+Hydraulic hose 1 m                                                      32                     306.74                    9,815.68
+Pallet wrap                                                             18                     261.42                    4,705.56
+Pallet wrap                                                             20                     217.04                    4,340.80
+
+
+                                                                                      Net                               18,862.04
+                                                                                      VAT 20%                            3,772.41
+                                                                                      Total EUR                         22,634.45

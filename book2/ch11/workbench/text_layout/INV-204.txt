@@ -1,0 +1,16 @@
+Falke Hydraulik GmbH                                                          Invoice no: FH-2707
+Ringstrasse 3, Altburg                                                        Invoice date: 02.04.2026
+                                                                              Purchase order: PO-568
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                           Qty              Unit price                  Amount
+Valve block                                                             14                      167,69                    2.347,66
+Seal kit                                                                13                      324,01                    4.212,13
+Cable ties (pack)                                                       14                      133,48                    1.868,72
+
+
+                                                                                       Net                                8.428,51
+                                                                                       VAT 20%                            1.685,7O
+                                                                                       Total EUR                        10.114,21

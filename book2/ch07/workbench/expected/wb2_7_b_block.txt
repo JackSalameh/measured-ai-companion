@@ -1,0 +1,46 @@
+WB2.7-b  Tiny block forward pass (tfkit.py, ref_block.py)
+A  Hand example: d_model 4, one head, identity projections, FFN(y) = 0.5 max(0, y), post-LN
+   no mask
+     parcel   attention  0.814  0.494  0.506  0.186
+              x + att    1.814  0.494  1.506  0.186
+              LayerNorm  1.201 -0.747  0.747 -1.201
+              FFN        0.600  0.000  0.374  0.000
+              output     1.245 -0.792  0.701 -1.154
+     arrived  attention  0.494  0.814  0.186  0.506
+              x + att    0.494  1.814  0.186  1.506
+              LayerNorm -0.747  1.201 -1.201  0.747
+              FFN        0.000  0.600  0.000  0.374
+              output    -0.792  1.245 -1.154  0.701
+     damaged  attention  0.726  0.726  0.274  0.274
+              x + att    1.726  1.726  0.274  0.274
+              LayerNorm  1.000  1.000 -1.000 -1.000
+              FFN        0.500  0.500  0.000  0.000
+              output     1.000  1.000 -1.000 -1.000
+   causal mask
+     parcel   attention  1.000  0.000  1.000  0.000
+              x + att    2.000  0.000  2.000  0.000
+              LayerNorm  1.000 -1.000  1.000 -1.000
+              FFN        0.500  0.000  0.500  0.000
+              output     1.000 -1.000  1.000 -1.000
+     arrived  attention  0.269  0.731  0.269  0.731
+              x + att    0.269  1.731  0.269  1.731
+              LayerNorm -1.000  1.000 -1.000  1.000
+              FFN        0.000  0.500  0.000  0.500
+              output    -1.000  1.000 -1.000  1.000
+     damaged  attention  0.726  0.726  0.274  0.274
+              x + att    1.726  1.726  0.274  0.274
+              LayerNorm  1.000  1.000 -1.000 -1.000
+              FFN        0.500  0.500  0.000  0.000
+              output     1.000  1.000 -1.000 -1.000
+B  Random block (seed 7201): 5 tokens, d_model 8, 2 heads, d_ff 32; NumPy against plain Python
+   post-LN, no mask         largest difference 8.3e-16; first token  0.456 -1.221  0.873  1.684 ...
+   post-LN, causal mask     largest difference 6.7e-16; first token  1.149 -1.552  1.681  0.317 ...
+   pre-LN, no mask          largest difference 1.1e-15; first token -0.310 -1.893  0.652  0.612 ...
+   pre-LN, causal mask      largest difference 1.1e-15; first token  0.467 -3.190  2.589  1.250 ...
+C  Tiny decoder-only model (tfkit.TinyLM, seed 701): vocab 64, d_model 32, 2 blocks, 4 heads, d_ff 128
+   parameters: embedding 2,048 (shared with the output), 12,704 per block, final norm 64; total 27,520
+   change the last of 6 tokens: largest change at earlier positions 0.0e+00, at the last position 27.64
+   greedy from [5, 17, 42]: [42, 42, 42, 42, 42, 42, 42, 42, 42, 42]
+   50 random tokens (seed 7202): the highest score is the current token itself at 39 of 50 positions
+   blocks removed (embedding + positions, final norm, shared output): current token highest at 49 of 50
+   embedding dot products: with itself 31.7 on average, |with another token| 4.4

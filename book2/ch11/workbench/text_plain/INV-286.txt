@@ -1,0 +1,37 @@
+Falke Hydraulik GmbH
+Ringstrasse 3, Altburg
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: FH-2739
+Invoice date: 02.05.2026
+Purchase order: PO-592
+Description
+Qty
+Unit price
+Amount
+Glass jars (case)
+3
+138,71
+416,13
+Seal kit
+43
+109,47
+4.707,21
+Seal kit
+6
+335,68
+2.014,08
+Bolts M8 (box)
+13
+348,01
+4.524,13
+Pallet wrap
+32
+351,91
+11.261,12
+Net
+22.922,67
+VAT 20%
+4.5B4,53
+Total EUR
+27.507,20
+

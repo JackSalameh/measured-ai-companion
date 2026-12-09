@@ -1,0 +1,33 @@
+Section 1. Data
+  normal          4 records,  206 segments, diameters [0]
+  inner race     16 records,  944 segments, diameters [7, 14, 21, 28]
+  ball           16 records,  943 segments, diameters [7, 14, 21, 28]
+  outer race @6  12 records,  708 segments, diameters [7, 14, 21]
+
+Section 2. Forest on all 13 features; balanced accuracy per test fold
+  (a constant prediction scores 1/3 when a fold has three classes; the 28-mil fold has only inner race and ball, so 1/2)
+  random   fold 1 1.000  fold 2 1.000  fold 3 0.998  fold 4 0.998  fold 5 1.000   mean 0.999
+  by load  0 hp 0.999  1 hp 1.000  2 hp 0.951  3 hp 0.985   mean 0.983
+           records voted right: 43 of 44 (0.977; Wilson 95% 0.882 to 0.996)
+  by size  7 mils 0.636  14 mils 0.326  21 mils 0.436  28 mils 0.053   mean 0.363
+           records voted right: 18 of 44 (0.409; Wilson 95% 0.277 to 0.556)
+           bearings right (more than half of their records): 4 of 11 (0.364; Wilson 95% 0.152 to 0.646)
+
+Section 3. Held-out fault size: five methods
+  method                               7 mils  14 mils  21 mils  28 mils   records right
+  constant: most common training class    0.333    0.333    0.333    0.500   16 of 44 (0.238 to 0.511)
+  forest, all 13 features               0.636    0.326    0.436    0.053   18 of 44 (0.277 to 0.556)
+  logistic, all 13 features             0.946    0.116    0.588    0.000   19 of 44 (0.297 to 0.578)
+  forest, 3 envelope ratios only        0.784    0.504    0.718    0.474   32 of 44 (0.582 to 0.837)
+  rule: largest envelope ratio          0.767    0.614    0.764    0.406   32 of 44 (0.582 to 0.837)
+
+  rule, share of segments right per class and held-out size:
+  inner                                  1.00     0.94     1.00     0.05
+  ball                                   0.37     0.53     0.30     0.76
+  outer                                  0.93     0.37     1.00        -
+
+Section 4. Two condition indicators, median over segments
+  normal       RMS 0.056   kurtosis 2.97
+  inner race   RMS 0.330   kurtosis 6.06
+  ball         RMS 0.143   kurtosis 3.50
+  outer race   RMS 0.559   kurtosis 7.75

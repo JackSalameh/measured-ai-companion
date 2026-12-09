@@ -1,0 +1,25 @@
+Brightwell 5upp1ies Ltd
+Mi1l Lane 4, Westford
+Bill to: Alder and Finch Trading, Quay 5treet 2, Harbourtown
+Invoice no: BW-2611
+Invoice date: 2026-05-03
+Purchase order: P0-956
+Description
+Qty
+Unit price
+Amount
+Pallet wrap
+35
+396.90
+13,B91.50
+Label rolls
+34
+67.7O
+2,301.8O
+Net
+16,193.30
+VAT 2O%
+3,238.66
+Total EUR
+19,431.96
+

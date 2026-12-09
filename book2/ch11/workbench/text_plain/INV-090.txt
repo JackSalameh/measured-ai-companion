@@ -1,0 +1,37 @@
+Brightwell Supplies Ltd
+Mill Lane 4, Westford
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: BW-2621
+Invoice date: 2026-03-05
+Purchase order: PO-634
+Description
+Qty
+Unit price
+Amount
+Steel brackets
+31
+110.36
+3,421.16
+Bolts M8 (box)
+21
+337.62
+7,090.02
+Bolts M8 (box)
+14
+381.20
+5,336.80
+Glass jars (case)
+11
+272.01
+2,992.11
+Cable ties (pack)
+33
+209.48
+6,912.84
+Net
+25,752.93
+VAT 20%
+5,150.59
+Total EUR
+30,903.52
+

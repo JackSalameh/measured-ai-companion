@@ -1,0 +1,11 @@
+MATLAB R2026a (26.1.0.3346908) Update 5, author's PC, 9 Dec 2026, run through the session's MATLAB connection:
+judge: letter A chosen 180/180; mean P(A) 0.9965
+correct: n 36; consistent 0; mean pref 0.5000; lean x 18, y 18; sign p 1
+length: n 36; consistent 0; mean pref 0.4982; lean x 1, y 35; sign p 1.1e-09
+self: n 18; consistent 0; mean pref 0.4980; lean x 1, y 17; sign p 0.00014
+gate dev: old 10/18 new 9/18; b 0 c 1; McNemar p 1.000; diff -0.056
+gate held-out: old 8/18 new 11/18; b 3 c 0; McNemar p 0.250; diff +0.167
+gate all: old 18/36 new 20/36; b 3 c 1; McNemar p 0.625; diff +0.056
+sizing: h 0.10 97, 0.05 385, 0.02 2401; paired d=4/36: h 0.10 43, 0.05 171
+kappa example: po 0.80 pe 0.5792 kappa 0.52; n(0.04) 601; paired n(0.15,0.04) 361; agent tok/task 100000; workflow 6667 (worked example and answers)
+All values match wb2_14_a_judge.txt and wb2_14_b_gate.txt (the bootstrap intervals are not recomputed: they depend on the random generator).

@@ -1,0 +1,31 @@
+wb2_9_check (parts 1 and 2) run by the session's MATLAB connection on the author's PC, 8 Dec 2026, MATLAB 25.2.0.3123386 (R2025b) Update 3.
+Part 1 was first run by the author in R2026a (26.1.0.3346908 Update 5) on 8 Dec 2026; after the G9 changes to WB2.9-a (own ticket excluded from retrieval, turns kept word for word) the whole script was re-run in R2025b, output below.
+wb2_9_check part 1  MATLAB 25.2.0.3123386 (R2025b) Update 3
+budget: fixed 626, left for history and retrieval 1122
+unused: truncate 21, compact 5
+share of retrieval kept by compact: 28 of 40 tickets = 70.0 %
+visible numbers in older history: truncate 66.7 %, compact 100.0 %
+older customer turns kept word for word: truncate 20 of 36 = 55.6 %, compact 0
+prefix 616 tokens
+  OpenAI       2.83 ->   2.83 USD ( 0.0% less)  r = 0.050  break-even k > 1.0000
+  Anthropic    2.83 ->   1.66 USD (41.3% less)  r = 0.050  break-even k > 1.2632
+  Google       2.12 ->   2.12 USD ( 0.0% less)  r = 0.100  break-even k > 1.0000
+  Mistral AI   0.21 ->   0.13 USD (39.1% less)  r = 0.100  break-even k > 1.0000
+prefix 2000 tokens
+  OpenAI       5.60 ->   1.80 USD (67.8% less)  r = 0.050  break-even k > 1.0000
+  Anthropic    5.60 ->   1.80 USD (67.8% less)  r = 0.050  break-even k > 1.2632
+  Google       4.20 ->   4.20 USD ( 0.0% less)  r = 0.100  break-even k > 1.0000
+  Mistral AI   0.42 ->   0.15 USD (64.2% less)  r = 0.100  break-even k > 1.0000
+k = 1: without 0.001232, with 0.001540 USD (prefix part)
+k = 2: without 0.002464, with 0.001602 USD (prefix part)
+k = 3: without 0.003696, with 0.001663 USD (prefix part)
+wb2_9_check part 2
+McNemar reference right 1 vs 15: p = 0.000519
+McNemar queue right 5 vs 0: p = 0.0625
+valid first answers, words prompt: 39/60 = 65.0 %; retry fixed 1 of 21
+needle row totals 6 4 6; column totals 7 1 0 3 5; all 16/60
+wrong answers: 44 (32 + 5 + 7 + 0 = 44)
+P1 left 4692, after history 2692, documents 14
+P2 68.3 % -> 88.3 %, calls 79 (31.7 % more)
+P4 2/4: 0.068 to 0.932; 4/4: 0.398 to 1.000
+P5 w=2: k > 2.111; w=1.25: k > 1.278 (r = 0.1)

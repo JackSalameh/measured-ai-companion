@@ -1,0 +1,25 @@
+Brightwell Supplies Ltd
+Mill Lane 4, Westford
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: BW-2646
+Invoice date: 2026-04-08
+Purchase order: PO-655
+Description
+Qty
+Unit price
+Amount
+Valve block
+44
+384.51
+16,918.44
+Cable ties (pack)
+33
+210.11
+6,933.63
+Net
+23,852.07
+VAT 20%
+4,770.41
+Total EUR
+28,622.48
+

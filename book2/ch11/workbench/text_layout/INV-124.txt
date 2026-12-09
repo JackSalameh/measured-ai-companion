@@ -1,0 +1,16 @@
+Brightwell Supplies Ltd                                                        Invoice no: BW-2641
+Mill Lane 4, Westford                                                          Invoice date: 2026-06-01
+                                                                               Purchase order: PO-566
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                           Qty              Unit price                  Amount
+Glass jars (case)                                                        29                     229.96                    6,668.84
+Work gloves (pair)                                                       40                     209.91                    B,396.40
+Cotton fabric (m)                                                        27                     306.66                    B,279.82
+
+
+                                                                                       Net                               23,345.O6
+                                                                                       VAT 20%                            4,669.01
+                                                                                       Total EUR                         28,014.07

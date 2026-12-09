@@ -1,0 +1,33 @@
+WB2.11-b  Review queue and reconciliation
+   invoices 300; with a wrong field or line item (rules, layout text) 78
+1. threshold sweep: booked automatically, errors among them, reviews
+   threshold 0.000: automated 300/300 (100.0%), wrong among them 78 (26.0%), to review 0
+   threshold 0.125: automated 300/300 (100.0%), wrong among them 78 (26.0%), to review 0
+   threshold 0.250: automated 300/300 (100.0%), wrong among them 78 (26.0%), to review 0
+   threshold 0.375: automated 296/300 (98.7%), wrong among them 74 (25.0%), to review 4
+   threshold 0.500: automated 285/300 (95.0%), wrong among them 63 (22.1%), to review 15
+   threshold 0.625: automated 272/300 (90.7%), wrong among them 50 (18.4%), to review 28
+   threshold 0.750: automated 255/300 (85.0%), wrong among them 33 (12.9%), to review 45
+   threshold 0.875: automated 237/300 (79.0%), wrong among them 15 (6.3%), to review 63
+   threshold 1.000: automated 228/300 (76.0%), wrong among them 6 (2.6%), to review 72
+   threshold 1.125: automated 228/300 (76.0%), wrong among them 6 (2.6%), to review 72
+   threshold 1.250: automated 228/300 (76.0%), wrong among them 6 (2.6%), to review 72
+   threshold 1.375: automated 228/300 (76.0%), wrong among them 6 (2.6%), to review 72
+   threshold 1.500: automated 206/300 (68.7%), wrong among them 5 (2.4%), to review 94
+   threshold 1.625: automated 165/300 (55.0%), wrong among them 4 (2.4%), to review 135
+   threshold 1.750: automated 160/300 (53.3%), wrong among them 4 (2.5%), to review 140
+   threshold 1.875: automated 110/300 (36.7%), wrong among them 3 (2.7%), to review 190
+   threshold 2.000: automated 0/300 (0.0%), wrong among them 0 (0.0%), to review 300
+2. cheapest threshold for a ratio of error cost to review cost (cost = reviews + ratio x automated errors)
+   ratio   1: threshold 1.000, automated 228, errors 6, reviews 72, cost 78 review units
+   ratio   5: threshold 1.000, automated 228, errors 6, reviews 72, cost 102 review units
+   ratio  20: threshold 1.000, automated 228, errors 6, reviews 72, cost 192 review units
+   ratio 100: threshold 2.000, automated 0, errors 0, reviews 300, cost 300 review units
+   at threshold 1.000: wrong among the booked 6/228 = 0.026, 95% exact interval [0.010, 0.056]; reviewing everything (300 reviews) becomes cheaper than threshold 1.000 above a ratio of 38
+2b. held-out check: threshold chosen at ratio 20 on one half of the invoices (by position), applied to the other half
+   chosen on the even positions: threshold 1.500; on the other half booked 104/150, wrong among them 5 [0.016, 0.109], to review 46
+   chosen on the odd positions: threshold 1.000; on the other half booked 115/150, wrong among them 1 [0.000, 0.047], to review 35
+3. reconciliation against 298 bookings with 9 planted differences (4 not booked, 3 digits swapped, 2 without invoice)
+   threshold 0.000: invoice-side differences found 7/7, bookings without invoice found 2/2; false differences caused by extraction errors 31
+   threshold 1.000: invoice-side differences found 7/7, bookings without invoice found 2/2; false differences caused by extraction errors 0
+   threshold 1.875: invoice-side differences found 7/7, bookings without invoice found 2/2; false differences caused by extraction errors 0

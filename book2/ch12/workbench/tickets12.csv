@@ -1,0 +1,12 @@
+ticket_id,created,channel,tier,text,queue
+T0002,2026-01-01,email,pro,The discount code did not apply to order 8892,billing
+T0004,2026-01-01,phone,pro,Order 5022 is missing an item,shipping
+T0005,2026-01-01,chat,free,The password reset email never arrives,login
+T0006,2026-01-02,phone,pro,My card payment for order 2614 failed,billing
+T0008,2026-01-02,phone,free,Where is parcel 4586?,shipping
+T0010,2026-01-02,chat,pro,Please refund order 9852,billing
+T0014,2026-01-03,chat,free,Please refund order 4102,billing
+T0021,2026-01-05,email,free,Where is parcel 8282?,shipping
+T0022,2026-01-05,email,pro,My card payment for order 6997 failed,billing
+T0024,2026-01-05,chat,free,The discount code did not apply to order 3247,billing
+T0034,2026-01-09,email,pro,Please change the delivery address for order 7118,shipping

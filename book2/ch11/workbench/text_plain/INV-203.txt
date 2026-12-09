@@ -1,0 +1,24 @@
+Moselle Verre SARL
+Rue du Port 8, Vieil1eville
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: MV-2736
+Invoice date: 27.02.2026
+Description
+Qty
+Unit price
+Amount
+Label rolls
+6
+81,O0
+486,00
+Bolts M8 (box)
+38
+262,36
+9.969,68
+Net
+10.45S,68
+VAT 20%
+2.091,14
+Total EUR
+12.546,82
+

@@ -1,0 +1,36 @@
+Kestrel Metals GmbH
+Hafenstrasse 12, Nordhaven
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no
+KM-2673
+Date
+2026-01-19
+PO
+PO-556
+Description
+Qty
+Unit price
+Amount
+Work gloves (pair)
+47
+239.35
+11,249.45
+Cotton fabric (m)
+30
+276.15
+8,284.50
+Hydraulic hose 1 m
+48
+131.49
+6,311.52
+Steel brackets
+37
+241.08
+8,919.96
+Net
+34,765.43
+VAT 20%
+6,953.09
+Total EUR
+41,718.52
+

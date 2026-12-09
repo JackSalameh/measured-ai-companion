@@ -1,0 +1,8 @@
+p1_tools  Typed tool interface: lookup_ticket
+   definition: 546 characters of JSON; ticket store: 618 tickets
+   {"name": "lookup_ticket", "arguments": {"ticket_id": "T0002"}} -> isError False The discount code did not apply to order 8892
+   {"name": "lookup_ticket", "arguments": {"ticket_id": "T9999"}} -> isError True  not_found: no ticket T9999
+   {"name": "lookup_ticket", "arguments": {"ticket_id": "2"}}     -> isError True  invalid_arguments: $.ticket_id: "2" does not match ^T[0-9]{4}$
+   {"name": "lookup_ticket", "arguments": {"id": "T0002"}}        -> isError True  invalid_arguments: $: missing required property 'ticket_id'; $: property 'id' is not allowed
+   {"name": "search_tickets", "arguments": {"query": "refund"}}   -> isError True  invalid_call: $.name: "search_tickets" is not one of ['lookup_ticket']
+   I will look up ticket T0002 for you.                           -> isError True  invalid_call: $: no JSON object found in the answer

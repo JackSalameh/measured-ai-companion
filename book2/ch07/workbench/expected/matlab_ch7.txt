@@ -1,0 +1,35 @@
+wb2_7_check  MATLAB 25.2.0.3123386 (R2025b) Update 3
+hand weights, no mask (rows = queries):
+  0.506 0.186 0.307
+  0.186 0.506 0.307
+  0.274 0.274 0.452
+hand weights, causal mask (rows = queries):
+  1.000 0.000 0.000
+  0.269 0.731 0.000
+  0.274 0.274 0.452
+hand outputs, no mask:
+  0.814 0.494 0.506 0.186
+  0.494 0.814 0.186 0.506
+  0.726 0.726 0.274 0.274
+hand outputs, causal mask:
+  1.000 0.000 1.000 0.000
+  0.269 0.731 0.269 0.731
+  0.726 0.726 0.274 0.274
+hand block output, causal = 0:
+  1.245 -0.792 0.701 -1.154
+  -0.792 1.245 -1.154 0.701
+  1.000 1.000 -1.000 -1.000
+hand block output, causal = 1:
+  1.000 -1.000 1.000 -1.000
+  -1.000 1.000 -1.000 1.000
+  1.000 1.000 -1.000 -1.000
+random block post=1 causal=0: largest difference from Python 8.9e-16; first token 0.456 -1.221 0.873 1.684
+random block post=1 causal=1: largest difference from Python 8.9e-16; first token 1.149 -1.552 1.681 0.317
+random block post=0 causal=0: largest difference from Python 1.3e-15; first token -0.310 -1.893 0.652 0.612
+random block post=0 causal=1: largest difference from Python 6.7e-16; first token 0.467 -3.190 2.589 1.250
+d_k    4: var(q.k)/d_k = 0.983, std of q.k/sqrt(d_k) = 0.992
+d_k   16: var(q.k)/d_k = 1.004, std of q.k/sqrt(d_k) = 1.002
+d_k   64: var(q.k)/d_k = 1.003, std of q.k/sqrt(d_k) = 1.001
+d_k  256: var(q.k)/d_k = 0.995, std of q.k/sqrt(d_k) = 0.998
+d_k 1024: var(q.k)/d_k = 0.997, std of q.k/sqrt(d_k) = 0.998
+counts: base 63082496, big 214245376, GPT-2 small 124439808, Mixtral total 46702792704, active 12879925248

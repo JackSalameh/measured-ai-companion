@@ -1,0 +1,25 @@
+Falke Hydraulik GmbH
+Ringstrasse 3, Altburg
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: FH-2710
+Invoice date: 21.04.2026
+Purchase order: PO-186
+Description
+Qty
+Unit price
+Amount
+Glass jars (case)
+22
+121,41
+2.671,02
+Hydraulic hose 1 m
+39
+50,16
+1.956,24
+Net
+4.627,26
+VAT 20%
+925,45
+Total EUR
+5.552,71
+

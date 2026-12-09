@@ -1,0 +1,18 @@
+Kestrel Metals GmbH                                                          Invoice no               Date                     PO
+Hafenstrasse 12, Nordhaven                                                   KM-2632                  2026-05-08               PO-835
+
+
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                          Qty             Unit price                  Amount
+Cotton fabric (m)                                                        8                    193.99                    1,551.92
+Seal kit                                                                 5                      99.04                     495.20
+Glass jars (case)                                                      37                     195.14                    7,220.18
+Valve block                                                              8                    287.65                    2,301.20
+
+
+                                                                                     Net                              11,568.50
+                                                                                     VAT 20%                            2,313.70
+                                                                                     Total EUR                        13,882.20

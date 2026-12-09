@@ -1,0 +1,1 @@
+make_docs10: 32 documents (12 articles with planted facts, 18 other articles, 2 traps), 2012 words; 36 questions {'lexical': 18, 'paraphrase': 15, 'identifier': 3}

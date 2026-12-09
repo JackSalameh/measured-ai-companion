@@ -1,0 +1,25 @@
+Brightwell Supplies Ltd
+Mill Lane 4, Westford
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: BW-2604
+Invoice date: 2026-02-11
+Purchase order: PO-256
+Description
+Qty
+Unit price
+Amount
+Pallet wrap
+1O
+96.04
+960.40
+Cable ties (pack)
+35
+115.87
+4,055.45
+Net
+5,015.85
+VAT 20%
+1,003.17
+Total EUR
+6,O19.02
+

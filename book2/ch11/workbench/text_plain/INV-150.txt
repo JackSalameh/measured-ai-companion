@@ -1,0 +1,25 @@
+Falke Hydraulik GmbH
+Ringstrasse 3, Altburg
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: FH-2691
+Invoice date: 10.04.2026
+Purchase order: PO-941
+Description
+Qty
+Unit price
+Amount
+Cable ties (pack)
+5
+306,72
+1.533,60
+Bolts M8 (box)
+27
+145,83
+3.937,41
+Net
+5.471,01
+VAT 20%
+1.094,20
+Total EUR
+6.565,21
+

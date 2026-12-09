@@ -1,0 +1,12 @@
+ex7_lab_answers  Which outputs change when one input token changes (8 tokens)
+   j   encoder (no mask)   decoder (causal mask)
+   0   8 positions          8 positions (0 to 7)
+   1   8 positions          7 positions (1 to 7)
+   2   8 positions          6 positions (2 to 7)
+   3   8 positions          5 positions (3 to 7)
+   4   8 positions          4 positions (4 to 7)
+   5   8 positions          3 positions (5 to 7)
+   6   8 positions          2 positions (6 to 7)
+   7   8 positions          1 position  (7 to 7)
+   cross-attention: output 3 x 8, weights per head 3 x 5
+   changing encoder token 4 changes decoder outputs [0, 1, 2]

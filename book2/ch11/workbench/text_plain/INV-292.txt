@@ -1,0 +1,32 @@
+Kestrel Metals GmbH
+Hafenstrasse 12, Nordhaven
+Bill to: A1der and Finch Trading, Quay Street 2, Harbourtown
+Invoice no
+KM-2702
+Date
+2026-03-02
+PO
+PO-278
+Description
+Qty
+Unit price
+Amount
+Seal kit
+18
+25.86
+465.48
+Hydraulic hose 1 m
+27
+69.73
+1,882.71
+Cable ties (pack)
+2
+22934
+458.68
+Net
+2,806.87
+VAT 20%
+561.37
+Total EUR
+3,368.24
+

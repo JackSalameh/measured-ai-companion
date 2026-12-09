@@ -1,0 +1,17 @@
+WB2.15-a  Contract tests of helpdesk-api 1.0 (book 2, chapter 15): 15 cases
+   pass  health                             expected 200, got 200: ok
+   pass  refund within the automatic limit  expected 200, got 200: auto
+   pass  second refund on the same ticket   expected 200, got 200: refuse
+   pass  refund above the limit             expected 200, got 200: refuse
+   pass  answer a recorded question         expected 200, got 200: Next-day shipping costs 7.50 euros.
+   pass  answer a question not recorded     expected 503, got 503: model unavailable: no recorded answer for this question and context (replay mode)
+   pass  body is not JSON                   expected 400, got 400: body is not JSON
+   pass  body is a list                     expected 400, got 400: body must be a JSON object
+   pass  missing field                      expected 422, got 422: request does not match the schema: missing field: amount
+   pass  wrong type                         expected 422, got 422: request does not match the schema: wrong type: ticket_id
+   pass  boolean is not an amount           expected 422, got 422: request does not match the schema: wrong type: amount
+   pass  unexpected field                   expected 422, got 422: request does not match the schema: unexpected field: debug
+   pass  empty question                     expected 422, got 422: request does not match the schema: question must have 1 to 500 characters
+   pass  unknown path                       expected 404, got 404: unknown path
+   pass  wrong method                       expected 405, got 405: use POST
+   15/15 cases pass; traces written 5

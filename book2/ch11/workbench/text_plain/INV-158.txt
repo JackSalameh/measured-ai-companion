@@ -1,0 +1,24 @@
+Mose1le Verre SARL
+Rue du Port 8, Vieilleville
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: MV-2722
+Invoice date: 20.05.2026
+Description
+Qty
+Unit price
+Amount
+Cotton fabric (m)
+41
+67,22
+2.756,02
+Valve block
+3
+201,47
+604,41
+Net
+3.360,43
+VAT 2O%
+672,09
+Total EUR
+4.032,52
+

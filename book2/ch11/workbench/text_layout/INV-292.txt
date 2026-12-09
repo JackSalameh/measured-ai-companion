@@ -1,0 +1,17 @@
+Kestrel Metals GmbH                                                         Invoice no               Date                     PO
+Hafenstrasse l2, Nordhaven                                                  KM-2702                  2026-03-O2               PO-278
+
+
+Bil1 to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                         Qty              Unit price                 Amount
+Seal kit                                                               l8                      25.B6                     465.48
+Hydraulic hose 1 m                                                     27                      69.73                   1,882.71
+Cable ties (pack)                                                       2                    229.34                      458.68
+
+
+                                                                                     Net                               2,806.87
+                                                                                     VAT 20%                             561.37
+                                                                                     Total EUR                         3,368.24

@@ -1,0 +1,32 @@
+Orchard Textiles Ltd
+Weavers Yard 9, Eastbury
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: OT-2630
+Invoice date: 2026-01-16
+Description
+Qty
+Unit price
+Amount
+Label rolls
+9
+219.39
+1,974.51
+Cotton fabric (m)
+36
+289.03
+10,405.08
+Seal kit
+24
+192.80
+4,627.20
+Seal kit
+38
+343.01
+13,034.38
+Net
+30,041.17
+VAT 20%
+6,008.23
+Total EUR
+36,049.40
+

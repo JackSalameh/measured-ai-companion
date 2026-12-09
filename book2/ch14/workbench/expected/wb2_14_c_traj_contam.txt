@@ -1,0 +1,11 @@
+WB2.14-c  Trajectories, cost and contamination
+1. trajectory evaluation of chapter 12's recorded runs (first attempts)
+   harness 1: 120 steps; calls that ran 61 (0.51); calls repeating an earlier call 88; refunds not called for 550.00 EUR (all attempts); completed 0 of 40 attempts; prompt tokens 104,015; tokens per completed task: no completed task
+      step outcomes: invalid 37, ok 61, refused 22
+   harness 2: 74 steps; calls that ran 19 (0.26); calls repeating an earlier call 43; refunds not called for 0.00 EUR (all attempts); completed 0 of 40 attempts; prompt tokens 53,376; tokens per completed task: no completed task
+      step outcomes: invalid 12, ok 19, refused 5, repeated 38
+   workflow: completed 15 of 20 tasks; refunds not called for 0.00 EUR; model tokens 0
+2. new answer prompt: 10,574 prompt and answer tokens for 36 answers, 20 correct; tokens per correct answer 529; per answer 294
+3. contamination check by shared 8-grams of (question + reference answer); planted in the forum dump: Q05, Q12, Q23, Q31
+   items sharing an 8-gram with the help centre: 0 (none); questions alone sharing one: 0 (none)
+   items sharing an 8-gram with the forum dump: 5 (Q01, Q05, Q12, Q23, Q31); planted found 4/4, others flagged 1

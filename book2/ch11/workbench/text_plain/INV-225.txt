@@ -1,0 +1,24 @@
+Moselle Verre SARL
+Rue du Port 8, Vieilleville
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: MV-2744
+Invoice date: 11.02.2026
+Description
+Qty
+Unit price
+Amount
+Cotton fabric (m)
+29
+2O6,11
+5.977,19
+Steel brackets
+39
+53,50
+2.086,50
+Net
+8.063,69
+VAT 20%
+1.612,74
+Tota1 EUR
+9.676,43
+

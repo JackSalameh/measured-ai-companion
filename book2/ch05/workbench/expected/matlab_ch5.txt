@@ -1,0 +1,6 @@
+% MATLAB 25.2.0.3123386 (R2025b) Update 3 (R2025b), 2026-12-02, wb2_5_check.m
+auc network matlab 0.5936361117 python 0.5936361117 difference 0.00e+00
+auc envelope matlab 0.8068094324 python 0.8068094324 difference 3.33e-16
+clopper-pearson 9/11 matlab 0.482244 0.977169 python 0.482244 0.977169 difference 1.11e-16
+clopper-pearson 6/11 matlab 0.233794 0.832512 python 0.233794 0.832512 difference 1.11e-16
+ece matlab 0.4757897012 python 0.4757897012 difference 0.00e+00

@@ -1,0 +1,25 @@
+WB2.9-b  Schema validation and retry: recorded run (expected/recorded/run9_validate.jsonl)
+   model qwen2.5-0.5b-instruct-q4_k_m; recorded 2026-12-06T16:46:18; settings {'max_tokens': 64, 'temperature': 0, 'seed': 9100}
+A  route and extract, 60 tickets
+   prompt, first answer        valid 60 of 60; of all 60 (invalid counts as wrong): queue right 20, reference right 25
+   prompt, after one retry     valid 60 of 60; of all 60 (invalid counts as wrong): queue right 20, reference right 25
+   constrained by the server   valid 60 of 60; of all 60 (invalid counts as wrong): queue right 20, reference right 24
+   paired, valid       prompt, first answer vs constrained by the server: right only in the first 0, only in the second 0; exact McNemar p = 1
+   paired, queue right prompt, first answer vs constrained by the server: right only in the first 0, only in the second 0; exact McNemar p = 1
+   paired, valid       prompt, first answer vs prompt, after one retry: right only in the first 0, only in the second 0; exact McNemar p = 1
+   paired, queue right prompt, first answer vs prompt, after one retry: right only in the first 0, only in the second 0; exact McNemar p = 1
+   constrained answers identical to the prompt's first answers: 59 of 60
+   prompt, first answers, references given for messages without a number: '1234' 33
+   first answers that open a JSON object and never close it (cut by max_tokens or malformed): 0
+   kinds of violation in the first answers: 
+   calls: 60 with the prompt (60 first, 0 retries), 60 constrained
+B  tool calls, 20 questions (16 existing tickets, 4 that do not exist)
+   valid calls on the first answer 20 of 20; naming the right ticket 20; valid calls the tool answered not_found 4 (the model does not see these results here); invalid calls made valid by one retry 0 of 0
+   second run: model qwen2.5-0.5b-instruct-q4_k_m; recorded 2026-12-08T20:05:18; settings {'max_tokens': 64, 'temperature': 0, 'seed': 9100}
+A2 the same 60 tickets with a prompt that describes the format in words (no example values)
+   prompt  valid 60 of 60 (0 retries); queue right 20; reference right 25; invented reference for 33 of 33 messages without a number; queues given billing 60
+   words   messages without a number (33): invalid first answers with an invented number 12; right in the end 13; still invalid after the retry 20
+   words   first answers valid 39 of 60; violations: reference not 4 digits 12; reference "null" written as a string 9; one retry made 1 of 21 valid
+   words   valid 40 of 60 (21 retries); queue right 15; reference right 39; invented reference for 0 of 33 messages without a number; queues given billing 40
+   paired, queue right     example prompt vs words prompt: right only in the first 5, only in the second 0; exact McNemar p = 0.0625
+   paired, reference right example prompt vs words prompt: right only in the first 1, only in the second 15; exact McNemar p = 0.000519

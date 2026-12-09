@@ -1,0 +1,35 @@
+WB2.11-a  Extraction evaluation at scale
+   300 invoices: layouts A 92, B 92, C 116; scanned 84; 7 fields each, 1912 non-empty field values
+   model answers: 600; values written as the text null, none or n/a (scored as empty): 54
+1. field-level precision and recall, 95% exact intervals
+   rules, plain text          precision 1812/1876 = 0.966 [0.957, 0.974]; recall 1812/1912 = 0.948 [0.937, 0.957]; invoices with every field right 238/300
+      errors by kind: missing 36; spurious 0; OCR confusion 53; format 11; wrong field 0; other 0;  by field: invoice_no 4, date 14, supplier 15, net 17, vat 22, total 24, po_number 4
+   rules, layout text         precision 1825/1876 = 0.973 [0.964, 0.980]; recall 1825/1912 = 0.954 [0.944, 0.963]; invoices with every field right 240/300
+      errors by kind: missing 36; spurious 0; OCR confusion 44; format 7; wrong field 0; other 0;  by field: invoice_no 9, date 16, supplier 10, net 15, vat 19, total 16, po_number 2
+   model, plain text          precision 1580/2006 = 0.788 [0.769, 0.805]; recall 1580/1912 = 0.826 [0.809, 0.843]; invoices with every field right 106/300
+      errors by kind: missing 34; spurious 128; OCR confusion 41; format 242; wrong field 2; other 13;  by field: invoice_no 4, date 13, supplier 15, net 102, vat 95, total 95, po_number 136
+   model, layout text         precision 1543/1815 = 0.850 [0.833, 0.866]; recall 1543/1912 = 0.807 [0.789, 0.824]; invoices with every field right 113/300
+      errors by kind: missing 156; spurious 59; OCR confusion 37; format 139; wrong field 6; other 31;  by field: invoice_no 9, date 14, supplier 13, net 97, vat 90, total 93, po_number 112
+   sensitivity: model, layout text, if the 36 null-as-text values counted as wrong values: precision 1543/1851 = 0.834
+2. clean against scanned invoices (rules): invoices with every field right
+   plain  clean    216/216 = 1.000 [0.983, 1.000]
+   plain  scanned  22/84 = 0.262 [0.172, 0.369]
+   layout clean    216/216 = 1.000 [0.983, 1.000]
+   layout scanned  24/84 = 0.286 [0.192, 0.395]
+3. table extraction (rules): invoices whose line items are all right, row by row
+   plain   text: tables fully right 232/300; rows right 939/1042
+   layout  text: tables fully right 235/300; rows right 937/1042
+3b. model: invoices with every field right, by layout (plain / layout text); paired test of the two texts
+   layout A: 29/92 from plain text, 38/92 from layout text; exploratory exact McNemar p = 0.15
+   layout B: 69/92 from plain text, 37/92 from layout text; exploratory exact McNemar p = 1.8e-06
+   layout C: 8/116 from plain text, 38/116 from layout text; exploratory exact McNemar p = 6.9e-08
+   right only from layout text 59, only from plain text 52; exact McNemar p = 0.569
+   model latency per invoice: plain text mean 4.68 s, layout text mean 4.85 s
+3c. model errors by layout and kind (plain text / layout text)
+   layout A: missing 29/78; spurious 43/17; OCR confusion 17/11; format 3/2; wrong field 2/0; other 8/15
+   layout B: missing 3/76; spurious 10/0; OCR confusion 9/11; format 6/1; wrong field 0/5; other 3/5
+   layout C: missing 2/2; spurious 75/42; OCR confusion 15/15; format 233/136; wrong field 0/1; other 2/11
+   plain text: purchase order filled where there is none 128, of which taken from the buyer's address 125
+   layout text: purchase order filled where there is none 59, of which taken from the buyer's address 59
+4. validation rules on the rules extractor's records (layout text): which records fail, and are they wrong?
+   records failing a rule 72; records with a wrong field 60; records with a wrong field or line item 78, of which caught by a rule 72; wrong but passing every rule 6; failing a rule but right 0

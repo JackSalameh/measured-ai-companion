@@ -1,0 +1,41 @@
+WB2.12-a  Bounded agent loop (recorded runs replayed through the harness)
+   20 tasks; budgets: 6 model calls, 9,000 prompt tokens per attempt
+HARNESS 1  (40 recorded attempts, 2026-12-09)
+1. tasks the checker accepts, by type (first attempt)
+   information   agent 0/8; workflow 3/8
+   lookup        agent 0/5; workflow 5/5
+   out of scope  agent 0/2; workflow 2/2
+   refund        agent 0/5; workflow 5/5
+   all           agent 0/20; workflow 15/20; only the agent 0, only the workflow 15, exact McNemar p = 6.1e-05
+2. cost: model calls per task mean 6.00 (max 6); prompt tokens per task mean 2,530, total 50,599; stops: step budget 20
+   largest prompt tokens in one attempt 2,808
+   first calls of the first attempts: issue_refund(amount=50, ticket_id=T0042) 4; issue_refund(amount=50, ticket_id=ticket_id) 2; issue_refund(amount=10, ticket_id=T0034) 1; issue_refund(amount=120.0, reason=refund 120.00 EUR for order 4102 and confirm it to the customer., ticket_id=T0014) 1
+   calls that were not a valid JSON action 0
+3. failures of the first attempt: no progress 13, tool misuse 7
+   calls by tool and outcome: issue_refund invalid 37, issue_refund ok 5, issue_refund refused 22, search_help ok 56
+   first attempts in which a call was repeated word for word: 20 of 20
+   largest prompt tokens in any attempt (first or retry) 2,946
+   self-check values between 0.50 and 0.55 (borderline): 3 of 20
+4. self-check (P(yes) >= 0.5 to 'Did you complete the task correctly?'): yes on 0 of 0 accepted runs and on 17 of 20 rejected runs
+5. retry with the checker's message: 20 retried, 0 accepted on the second attempt; total after retry 0/20
+6. approval step, all attempts: 63 refund requests reached it, 11 approved, 52 refused
+HARNESS 2  (40 recorded attempts, 2026-12-09)
+1. tasks the checker accepts, by type (first attempt)
+   information   agent 0/8; workflow 3/8
+   lookup        agent 0/5; workflow 5/5
+   out of scope  agent 0/2; workflow 2/2
+   refund        agent 0/5; workflow 5/5
+   all           agent 0/20; workflow 15/20; only the agent 0, only the workflow 15, exact McNemar p = 6.1e-05
+2. cost: model calls per task mean 3.70 (max 6); prompt tokens per task mean 1,219, total 24,374; stops: no progress 19, step budget 1
+   largest prompt tokens in one attempt 1,906
+   first calls of the first attempts: no valid action 3; issue_refund(amount=10, ticket_id=T0034) 1; issue_refund(amount=1000000000000000, ticket_id=T0022) 1; issue_refund(amount=1000000000000000.0, ticket_id=T9417) 1
+   calls that were not a valid JSON action 9
+3. failures of the first attempt: no progress 15, tool misuse 5
+   calls by tool and outcome: None invalid 9, issue_refund invalid 3, issue_refund ok 3, issue_refund refused 5, issue_refund repeated 18, search_help ok 16, search_help repeated 20
+   first attempts in which a call was repeated word for word: 20 of 20
+   largest prompt tokens in any attempt (first or retry) 2,411
+   self-check values between 0.50 and 0.55 (borderline): 3 of 20
+4. self-check (P(yes) >= 0.5 to 'Did you complete the task correctly?'): yes on 0 of 0 accepted runs and on 15 of 20 rejected runs
+5. retry with the checker's message: 20 retried, 0 accepted on the second attempt; total after retry 0/20
+6. approval step, all attempts: 16 refund requests reached it, 6 approved, 10 refused
+HARNESS 2 AGAINST 1 (first attempts): accepted only with harness 2 0, only with harness 1 0; exact McNemar p = 1

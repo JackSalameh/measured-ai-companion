@@ -1,0 +1,28 @@
+Kestrel Metals GmbH
+Hafenstrasse 12, Nordhaven
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no
+KM-2686
+Date
+2026-04-06
+PO
+PO-489
+Description
+Qty
+Unit price
+Amount
+Shipping cartons
+7
+116.31
+814.17
+Cable ties (pack)
+23
+10.35
+238.05
+Net
+1,052.22
+VAT 20%
+210.44
+Total EUR
+1,262.66
+

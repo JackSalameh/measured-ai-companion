@@ -1,0 +1,10 @@
+wb2_8_check  MATLAB 25.2.0.3123386 (R2025b) Update 3
+qwen params tied 494032768 untied 630167424
+kv 4096 tokens 50331648 bytes
+interval run8_q8_0_cache.jsonl 1.9748 1.9331 2.0165
+interval run8_q8_0_nocache.jsonl 2.5108 1.9743 3.0473
+interval run8_q4_k_m_cache.jsonl 1.0002 0.9704 1.0300
+interval run8_q4_k_m_nocache.jsonl 1.3684 1.3404 1.3965
+paired ppl mean 0.0091 lo 0.0026 hi 0.0155 worse 8 of 11
+bits per weight 8-bit 8.50, 4-bit 4.50
+half(pi) = 3.140625

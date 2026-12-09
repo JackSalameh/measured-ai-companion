@@ -1,0 +1,17 @@
+Brightwell Supplies Ltd                                                       Invoice no: BW-2671
+Mill Lane 4, Westford                                                         Invoice date: 2026-06-05
+                                                                              Purchase order: PO-651
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                           Qty              Unit price                  Amount
+Glass jars (case)                                                        44                       98.89                   4,351.16
+Cable ties (pack)                                                        37                     124.29                    4,598.73
+Pallet wrap                                                              28                     304.84                    8,535.52
+Hydraulic hose 1 m                                                       34                     236.69                    8,047.46
+
+
+                                                                                       Net                               25,532.87
+                                                                                       VAT 20%                            5,106.57
+                                                                                       Total EUR                         30,639.44

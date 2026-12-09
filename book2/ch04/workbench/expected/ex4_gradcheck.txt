@@ -1,0 +1,8 @@
+Gradient check: backpropagation against central differences (h = 1e-5), 3 entries per array
+  Conv1D W       512 values   largest relative error 6.7e-09
+  Conv1D b         8 values   largest relative error 3.4e-10
+  Conv1D W      1024 values   largest relative error 9.4e-10
+  Conv1D b        16 values   largest relative error 3.0e-09
+  Dense W         48 values   largest relative error 1.5e-10
+  Dense b          3 values   largest relative error 3.7e-11
+  largest over all arrays 6.7e-09

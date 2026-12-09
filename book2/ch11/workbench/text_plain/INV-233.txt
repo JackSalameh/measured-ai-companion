@@ -1,0 +1,36 @@
+Orchard Textiles Ltd
+Weavers Yard 9, Eastbury
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no: OT-2681
+Invoice date: 2026-06-18
+Description
+Qty
+Unit price
+Amount
+Cable ties (pack)
+49
+74.50
+3,650.50
+Cable ties (pack)
+19
+364.27
+6,921.13
+Steel brackets
+38
+134.28
+5,102.64
+Valve block
+10
+159.38
+1,593.80
+Label rolls
+39
+24.16
+942.24
+Net
+18,210.31
+VAT 20%
+3,642.06
+Total EUR
+21,852.37
+

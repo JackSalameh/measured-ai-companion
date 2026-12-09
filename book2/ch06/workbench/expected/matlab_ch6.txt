@@ -1,0 +1,5 @@
+% MATLAB 25.2.0.3123386 (R2025b) Update 3 (R2025b), 2026-12-02, wb2_6_check.m
+payments: chi-square 4.979759 p 0.759737
+ledger debits: chi-square 114.456385 p 4.61051e-21
+robust z: 7 values with |M| > 3.5, 7 planted
+MATLAB iforest: planted in top 50 8, in top 200 18; night items in top 200 5 of 15

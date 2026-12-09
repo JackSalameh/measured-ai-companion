@@ -1,0 +1,38 @@
+Larch Packaging Ltd
+Dock Road 21, Southport
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no
+LP-2660
+Date
+2026-02-10
+Description
+Qty
+Unit price
+Amount
+Cable ties (pack)
+48
+311.25
+14,940.00
+Hydraulic hose 1 m
+28
+370.92
+10,385.76
+Bolts M8 (box)
+4
+38.11
+152.44
+Bolts M8 (box)
+3
+6.32
+18.96
+Cotton fabric (m)
+50
+138.99
+6,949.50
+Net
+32,446.66
+VAT 20%
+6,489.33
+Total EUR
+38,935.99
+

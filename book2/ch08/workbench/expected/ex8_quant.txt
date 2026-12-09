@@ -1,0 +1,10 @@
+ex8_quant  4,096 weights from N(0, 0.02^2) (seed 8301); 200 input vectors (seed 8302)
+   format          bits/weight   weight error (relative RMS)   dot-product error (median relative, 200 inputs)
+   float32          32.00          2.51e-08                      3.12e-08
+   float16          16.00          2.08e-04                      2.22e-04
+   bfloat16         16.00          1.67e-03                      1.76e-03
+   8-bit blocks      8.50          5.30e-03                      6.35e-03
+   4-bit blocks      4.50          9.57e-02                      1.08e-01
+2  first 8-bit block: scale 3.664494e-04 (stored as float16); first eight integers [95, -102, 14, 42, -14, -54, -52, -31]
+   first weight 0.034797 -> 95 x 3.664494e-04 = 0.034813
+3  4-bit block, error of the other 31 weights: 0.098 without the outlier, 1.000 with one weight 20 times the largest

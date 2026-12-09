@@ -1,0 +1,28 @@
+Kestrel Metals GmbH
+Hafenstrasse 12, Nordhaven
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+Invoice no
+KM-2698
+Date
+2026-01-22
+PO
+PO-600
+Description
+Qty
+Unit price
+Amount
+Steel brackets
+25
+396.39
+9,909.75
+Cotton fabric (m)
+33
+350.11
+11,553.63
+Net
+21,463.38
+VAT 20%
+4,292.68
+Total EUR
+25,756.06
+

@@ -1,0 +1,24 @@
+Part 1. Drive-end bearing 6205-2RS JEM SKF: ball 0.3126 in, pitch 1.537 in, contact angle 0
+  ratio of listed BPFO to listed FTF: 9.0007  -> number of balls 9
+  frequency    formula    listed   (multiples of the shaft speed)
+  FTF           0.3983    0.3983
+  BPFO          3.5848    3.5848
+  BPFI          5.4152    5.4152
+  BSF           2.3567          
+  2 x BSF       4.7134    4.7135
+  at 1,797 rpm (shaft 29.95 Hz): BPFI 162.2 Hz, BPFO 107.4 Hz, 2 x BSF 141.2 Hz, FTF 11.93 Hz
+
+Part 2. Synthetic inner-race defect, BPFI 162.2 Hz, shaft 29.95 Hz, 2 s, noise seed 3301
+  band chosen by kurtosis: 2500 to 3500 Hz
+  raw spectrum at BPFI:   9.6 dB above the median level between 10 and 500 Hz
+  envelope spectrum at BPFI:  26.9 dB above the same median
+  four largest envelope peaks (local maxima) between 10 and 400 Hz: 30.0, 132.5, 162.0, 324.5 Hz  (BPFI - fr = 132.2, BPFI + fr = 192.1, 2 x BPFI = 324.4)
+
+Part 3. CWRU fault records: largest envelope peak (10-400 Hz) at the expected frequency?
+  match = within 2 Hz of the defect frequency or of twice it
+  location          7        14        21        28   (fault diameter, mils; matches out of 4 loads)
+  inner        4 of 4    3 of 4    4 of 4    0 of 4
+  ball         0 of 4    0 of 4    0 of 4    1 of 4
+  outer @6     4 of 4    0 of 4    0 of 4   no data
+  totals: IR 11 of 16, B 1 of 16, OR 4 of 12
+  matches lie 0.06 to 0.79 Hz from the target; the nearest non-match 20.82 Hz, so any tolerance from 0.8 to 20.8 Hz gives the same table

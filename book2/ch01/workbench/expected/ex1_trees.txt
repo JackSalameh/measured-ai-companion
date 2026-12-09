@@ -1,0 +1,34 @@
+Trees on the escalation tickets (2168 rows; balanced accuracy; mean ± SD over 5 folds)
+1. One tree: depth, training score, cross-validated score
+   depth  1   train 0.622   CV 0.598 ± 0.041
+   depth  2   train 0.686   CV 0.672 ± 0.048
+   depth  3   train 0.709   CV 0.676 ± 0.048
+   depth  4   train 0.725   CV 0.692 ± 0.029
+   depth  5   train 0.760   CV 0.674 ± 0.035
+   depth  6   train 0.785   CV 0.672 ± 0.056
+   depth  7   train 0.817   CV 0.659 ± 0.029
+   depth  8   train 0.849   CV 0.646 ± 0.034
+   depth  9   train 0.878   CV 0.638 ± 0.033
+   depth 10   train 0.906   CV 0.630 ± 0.027
+2. Random forest (depth up to 12, sqrt of the columns tried per node)
+     1 trees   CV 0.623 ± 0.037
+     5 trees   CV 0.672 ± 0.011
+    10 trees   CV 0.679 ± 0.040
+    25 trees   CV 0.729 ± 0.036
+    50 trees   CV 0.737 ± 0.032
+3. Gradient boosting (depth 3, learning rate 0.1)
+    10 rounds   CV 0.690 ± 0.030
+    25 rounds   CV 0.692 ± 0.030
+    50 rounds   CV 0.703 ± 0.035
+   100 rounds   CV 0.722 ± 0.041
+   200 rounds   CV 0.723 ± 0.044
+4. Search over 30 tree settings
+   best 4-fold CV score on all rows      0.722 (depth 6, min leaf 5)
+   nested CV estimate                     0.690 ± 0.020
+   settings chosen in the outer folds     (5, 20), (4, 20), (5, 5), (5, 20), (5, 5)
+5. The candidates on the same five folds
+   never flag             0.500 ± 0.000
+   logistic regression    0.717 ± 0.045
+   tree, depth 4          0.692 ± 0.029
+   forest, 50 trees       0.737 ± 0.032
+   boosting, 100 rounds   0.722 ± 0.041

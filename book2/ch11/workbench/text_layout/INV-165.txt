@@ -1,0 +1,18 @@
+Falke Hydraulik GmbH                                                           Invoice no: FH-2696
+Ringstrasse 3, Altburg                                                         Invoice date: 23.01.2026
+                                                                               Purchase order: PO-330
+Bill to: Alder and Finch Trading, Quay Street 2, Harbourtown
+
+
+
+Description                                                           Qty              Unit price                  Amount
+Cotton fabric (m)                                                        13                     103,B3                    1.349,79
+Valve block                                                              32                     293,51                    9.392,32
+Steel brackets                                                           41                     286,53                   11.747,73
+Bolts M8 (box)                                                            4                     290,89                    1.163,56
+Cotton fabric (m)                                                        38                     l11,80                    4.248,40
+
+
+                                                                                       Net                               27.901,B0
+                                                                                       VAT 20%                            5.580,36
+                                                                                       Total EUR                         33.482,16
