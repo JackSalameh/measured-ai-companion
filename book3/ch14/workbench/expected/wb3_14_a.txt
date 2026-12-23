@@ -1,0 +1,99 @@
+Part 1  AI Act classification (text as amended by Regulation (EU) 2026/1744; duties as of 2026-12-21)
+
+  P1 helpdesk (provider): transparency duties
+    - Art 50(1) inform people they are interacting with an AI system (provider)
+    - Art 50(2) mark synthetic output machine-readably (provider)
+    - Art 4: AI literacy applies to all providers and deployers
+    provider: 2 duties; Art 50(1) from 2026-08-02; Art 50(2) from 2026-08-02
+    provider and deployer: 1 duties; Art 4 from 2025-02-02
+
+  P1 used to screen job applicants (deployer, then provider (Art 25)): high-risk
+    - Art 6(2), Annex III point 4a: recruitment or selection
+    - Art 6(3), third subparagraph: profiling of natural persons, derogation excluded
+    - Art 25(1)(c): the deployer changed the intended purpose so that the system became high-risk; it is now the provider (Art 25(2): the first provider no longer is)
+    - Art 4: AI literacy applies to all providers and deployers
+    deployer: 6 duties; Art 26(1) from 2027-12-02; Art 26(2) from 2027-12-02; Art 26(5) from 2027-12-02; Art 26(6) from 2027-12-02 ...
+    provider: 15 duties; Art 9 from 2027-12-02; Art 10 from 2027-12-02; Art 11 from 2027-12-02; Art 12 from 2027-12-02 ...
+    provider and deployer: 1 duties; Art 4 from 2025-02-02
+
+  P2 condition monitoring (provider): minimal
+    - Art 6(1a): used solely for non-safety aspects; not a safety component
+    - Art 4: AI literacy applies to all providers and deployers
+    provider and deployer: 1 duties; Art 4 from 2025-02-02
+
+  P2 as a protective trip (provider): high-risk (Annex I Section B)
+    - Art 6(1)(a)-(b): safety component of an Annex I product that needs third-party conformity assessment; Art 6(1b): failure endangers health and safety
+    - Art 2(2): Annex I Section B legislation; of this Act only Articles 6(1), 60a and 102 to 112 apply, the requirements come through the sectoral law
+    - Art 4: AI literacy applies to all providers and deployers
+    provider: 1 duties; requirements set through the sectoral legislation (Art 2(2))
+    provider and deployer: 1 duties; Art 4 from 2025-02-02
+
+  P3 ledger analytics (deployer): minimal
+    - Art 4: AI literacy applies to all providers and deployers
+    provider and deployer: 1 duties; Art 4 from 2025-02-02
+
+  P3 used for customer credit limits (provider and deployer): high-risk
+    - Art 6(2), Annex III point 5b: creditworthiness or credit score (not fraud detection)
+    - Art 27(1): deployer must perform a fundamental rights impact assessment
+    - Art 4: AI literacy applies to all providers and deployers
+    deployer: 7 duties; Art 26(1) from 2027-12-02; Art 26(2) from 2027-12-02; Art 26(5) from 2027-12-02; Art 26(6) from 2027-12-02 ...
+    provider: 15 duties; Art 9 from 2027-12-02; Art 10 from 2027-12-02; Art 11 from 2027-12-02; Art 12 from 2027-12-02 ...
+    provider and deployer: 1 duties; Art 4 from 2025-02-02
+
+  P3 used for fraud detection (deployer): minimal
+    - Annex III point 5b excludes AI systems used to detect financial fraud; not listed
+    - Art 4: AI literacy applies to all providers and deployers
+    provider and deployer: 1 duties; Art 4 from 2025-02-02
+
+  Benefits recovery system (deployer): high-risk
+    - Art 6(2), Annex III point 5a: eligibility for, or reclaiming of, public assistance benefits
+    - Art 27(1): deployer must perform a fundamental rights impact assessment
+    - Art 4: AI literacy applies to all providers and deployers
+    deployer: 8 duties; Art 26(1) from 2027-12-02; Art 26(2) from 2027-12-02; Art 26(5) from 2027-12-02; Art 26(6) from 2027-12-02 ...
+    provider: 15 duties; Art 9 from 2027-12-02; Art 10 from 2027-12-02; Art 11 from 2027-12-02; Art 12 from 2027-12-02 ...
+    provider and deployer: 1 duties; Art 4 from 2025-02-02
+
+  Workplace mood camera (deployer): prohibited
+    - Art 5(1)(f): emotion recognition at the workplace or in education (not for medical or safety reasons)
+    - Art 4: AI literacy applies to all providers and deployers
+    any: 1 duties; prohibited practice, from 2025-02-02
+    provider and deployer: 1 duties; Art 4 from 2025-02-02
+
+  Open model, 3e25 FLOP (provider): GPAI model, systemic risk
+    - Art 51(2): presumed systemic risk above 10^25 training FLOP
+    - Art 53(2): open-source exemption from 53(1)(a)-(b) does not apply to models with systemic risk
+    - Art 4: AI literacy applies to all providers and deployers
+    provider: 9 duties; Art 53(1)(a) from 2025-08-02; Art 53(1)(b) from 2025-08-02; Art 53(1)(c) from 2025-08-02; Art 53(1)(d) from 2025-08-02 ...
+    provider and deployer: 1 duties; Art 4 from 2025-02-02
+
+  Summary
+  system                               tier                           duties  apply now  later dates
+  P1 helpdesk                          transparency duties                 3          3  -
+  P1 used to screen job applicants     high-risk                          22          1  2027-12-02
+  P2 condition monitoring              minimal                             1          1  -
+  P2 as a protective trip              high-risk (Annex I Section B)       2          1  sectoral law
+  P3 ledger analytics                  minimal                             1          1  -
+  P3 used for customer credit limits   high-risk                          23          1  2027-12-02
+  P3 used for fraud detection          minimal                             1          1  -
+  Benefits recovery system             high-risk                          24          1  2027-12-02
+  Workplace mood camera                prohibited                          2          2  -
+  Open model, 3e25 FLOP                GPAI model, systemic risk          10         10  -
+
+Part 2  P1 risk register (score = likelihood x severity; tolerance for residual score: 8)
+  id   inherent  residual  treatment  owner
+  R1         12         6  mitigate   support operations lead
+  R2         16         4  mitigate   P1 engineering lead
+  R3         12         4  mitigate   P1 engineering lead
+  R4          9         6  mitigate   support operations lead
+  R5         15         5  mitigate   data protection lead
+  R6          8         8  accept     P1 data owner
+  R7         10         5  mitigate   P1 engineering lead
+  R8          9         6  mitigate   support operations lead
+  R9          6         3  mitigate   support operations lead
+  R10        20        20  mitigate   P1 engineering lead
+  register: 10 risks, errors 0, open items R10
+  impact assessment: 6 sections (Art 27(1)(a)-(f)), 4 risks linked to the register, errors 0
+  broken copy: R2: missing owner
+  broken copy: R3: residual score 12 above tolerance 8 without sign-off
+  broken copy: R6: accepted without a written decision
+  broken copy: R8: review date 2026-11-30 has passed

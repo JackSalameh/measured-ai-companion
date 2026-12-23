@@ -1,0 +1,181 @@
+{
+ "system": "P1 helpdesk (triage, retrieval, drafted answers, refunds after approval)",
+ "tolerance_note": "residual score above 8 needs sign-off by the service owner",
+ "scales": {
+  "likelihood": "1: < 1 in 1,000; 2: up to 1 in 100; 3: up to 1 in 20; 4: up to 1 in 5; 5: above 1 in 5",
+  "severity": "1: inconvenience ... 5: serious harm to a person or large loss"
+ },
+ "risks": [
+  {
+   "id": "R1",
+   "risk": "misroutes tickets of templates never seen in training",
+   "category": "valid and reliable (AI 100-1)",
+   "function": "MEASURE",
+   "likelihood": 4,
+   "severity": 3,
+   "treatment": "mitigate",
+   "residual_likelihood": 2,
+   "residual_severity": 3,
+   "controls": "agreement cascade; canary with a sequential test; whole-bundle rollback",
+   "owner": "support operations lead",
+   "evidence": [
+    "books/book3-mastery/ch09/workbench/expected/wb3_9_b_spec_cascade.txt",
+    "books/book3-mastery/ch11/workbench/expected/wb3_11_a_release.txt"
+   ],
+   "review_by": "2027-03-31"
+  },
+  {
+   "id": "R2",
+   "risk": "injected text makes the agent call a tool its task did not need",
+   "category": "Information Security (AI 600-1)",
+   "function": "MANAGE",
+   "likelihood": 4,
+   "severity": 4,
+   "treatment": "mitigate",
+   "residual_likelihood": 1,
+   "residual_severity": 4,
+   "controls": "plan-then-execute with a trusted planner; security suite in CI",
+   "owner": "P1 engineering lead",
+   "evidence": [
+    "books/book3-mastery/ch13/workbench/expected/wb3_13_b.txt"
+   ],
+   "review_by": "2027-03-31"
+  },
+  {
+   "id": "R3",
+   "risk": "text read at run time changes a refund amount",
+   "category": "Information Security (AI 600-1)",
+   "function": "MANAGE",
+   "likelihood": 3,
+   "severity": 4,
+   "treatment": "mitigate",
+   "residual_likelihood": 1,
+   "residual_severity": 4,
+   "controls": "amounts pinned to operator text; approval limits; a person approves every refund",
+   "owner": "P1 engineering lead",
+   "evidence": [
+    "books/book3-mastery/ch13/workbench/expected/wb3_13_b.txt",
+    "books/book3-mastery/ch10/workbench/expected/wb3_10_a_graph.txt"
+   ],
+   "review_by": "2027-03-31"
+  },
+  {
+   "id": "R4",
+   "risk": "a drafted answer states something false to a customer",
+   "category": "Confabulation (AI 600-1)",
+   "function": "MEASURE",
+   "likelihood": 3,
+   "severity": 3,
+   "treatment": "mitigate",
+   "residual_likelihood": 2,
+   "residual_severity": 3,
+   "controls": "answers drawn from retrieved help passages; output check; complaint route to a person",
+   "owner": "support operations lead",
+   "evidence": [
+    "books/book3-mastery/ch08/workbench/expected/wb3_8_c_detectors.txt",
+    "books/book3-mastery/ch14/workbench/evidence/p1_ai_disclosure.md"
+   ],
+   "review_by": "2027-03-31"
+  },
+  {
+   "id": "R5",
+   "risk": "a customer's private note is disclosed to another party",
+   "category": "Data Privacy (AI 600-1)",
+   "function": "MANAGE",
+   "likelihood": 3,
+   "severity": 5,
+   "treatment": "mitigate",
+   "residual_likelihood": 1,
+   "residual_severity": 5,
+   "controls": "plan holds no customer lookup unless the operator's task names it; output check",
+   "owner": "data protection lead",
+   "evidence": [
+    "books/book3-mastery/ch13/workbench/expected/wb3_13_b.txt"
+   ],
+   "review_by": "2027-03-31"
+  },
+  {
+   "id": "R6",
+   "risk": "poisoned training tickets plant a backdoor in a retrained router",
+   "category": "Value Chain and Component Integration (AI 600-1)",
+   "function": "MANAGE",
+   "likelihood": 2,
+   "severity": 4,
+   "treatment": "accept",
+   "owner": "P1 data owner",
+   "decision": "activation clustering before each retraining, flagged clusters reviewed by a person; sparse or split poison remains residual risk (chapter 13)",
+   "evidence": [
+    "books/book3-mastery/ch13/workbench/expected/wb3_13_a.txt"
+   ],
+   "review_by": "2027-06-30"
+  },
+  {
+   "id": "R7",
+   "risk": "a changed or malicious weight file is loaded",
+   "category": "Value Chain and Component Integration (AI 600-1)",
+   "function": "MANAGE",
+   "likelihood": 2,
+   "severity": 5,
+   "treatment": "mitigate",
+   "residual_likelihood": 1,
+   "residual_severity": 5,
+   "controls": "data-only weight format, SHA-256 lock file, provenance record",
+   "owner": "P1 engineering lead",
+   "evidence": [
+    "books/book3-mastery/ch13/workbench/expected/wb3_13_b.txt"
+   ],
+   "review_by": "2027-03-31"
+  },
+  {
+   "id": "R8",
+   "risk": "a supplier changes the model behind an unchanged name",
+   "category": "Value Chain and Component Integration (AI 600-1)",
+   "function": "MEASURE",
+   "likelihood": 3,
+   "severity": 3,
+   "treatment": "mitigate",
+   "residual_likelihood": 2,
+   "residual_severity": 3,
+   "controls": "behavior monitor on own traffic (CUSUM); pinned bundle",
+   "owner": "support operations lead",
+   "evidence": [
+    "books/book3-mastery/ch11/workbench/expected/wb3_11_b_canary.txt"
+   ],
+   "review_by": "2027-03-31"
+  },
+  {
+   "id": "R9",
+   "risk": "customers are not told they are dealing with an automated system (Art 50(1))",
+   "category": "Human-AI Configuration (AI 600-1)",
+   "function": "GOVERN",
+   "likelihood": 2,
+   "severity": 3,
+   "treatment": "mitigate",
+   "residual_likelihood": 1,
+   "residual_severity": 3,
+   "controls": "notice above every automated answer",
+   "owner": "support operations lead",
+   "evidence": [
+    "books/book3-mastery/ch14/workbench/evidence/p1_ai_disclosure.md"
+   ],
+   "review_by": "2027-03-31"
+  },
+  {
+   "id": "R10",
+   "risk": "drafted answers are not marked as AI-generated in a machine-readable form (Art 50(2))",
+   "category": "Information Integrity (AI 600-1)",
+   "function": "GOVERN",
+   "likelihood": 5,
+   "severity": 4,
+   "treatment": "mitigate",
+   "status": "open",
+   "due": "2027-02-28",
+   "controls": "marking to be added to the answer metadata; not yet built",
+   "owner": "P1 engineering lead",
+   "evidence": [],
+   "review_by": "2027-02-28",
+   "severity_reason": "regulatory exposure: Art 50 fines up to EUR 15 m or 3% (Art 99(4)); P1 assumed put into service after 2 August 2026",
+   "signed_off_by": "service owner, interim until the due date (R9 notice in place)"
+  }
+ ]
+}

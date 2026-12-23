@@ -1,0 +1,9 @@
+{
+ "float64_ms": 0.053,
+ "float32_ms": 0.052,
+ "cpu": "Intel(R) Xeon(R) Processor",
+ "cores": 2,
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "segment_ms": 170.7
+}

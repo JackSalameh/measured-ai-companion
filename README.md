@@ -4,7 +4,7 @@ Workbench programs and data for the *Measured AI* book series by Jack Salameh:
 
 - Volume I, *Beginner's Journey Into AI*
 - Volume II, *Intermediate Mastery*
-- Volume III, *Professional Strategies* (forthcoming)
+- Volume III, *Professional Strategies*
 
 ## Download
 
@@ -20,7 +20,7 @@ instead, and `git pull` later to receive corrections.
 
 ```text
 measured-ai-companion/
-  requirements.txt     the library versions Volume II was tested with
+  requirements.txt     the library versions Volumes II and III were tested with
   book1/
     ch01/workbench/    one folder per chapter: the programs, their test file,
     ch02/workbench/    any input files, and expected/ (the exact output each
@@ -29,6 +29,10 @@ measured-ai-companion/
   book2/
     check_setup.py     Volume II software check (versions and one program per project)
     ch01/workbench/    ... ch17/workbench/, same layout as book1
+  book3/
+    check_setup.py     Volume III software check
+    series_paths.py    lets Volume III programs find files of Volumes I and II
+    ch01/workbench/    ... ch18/workbench/, same layout as book1
   workbench/
     data/              the series datasets shared by several chapters:
                        generators, DATA_CARD.md, and out/ (tickets, ledger,
@@ -70,6 +74,53 @@ Or run the capstone's portfolio runner, which runs every chapter's checks and pr
 cd book1/ch16/workbench
 python wb1_16_a_portfolio_runner.py
 ```
+
+## Volume III
+
+Install or update the libraries in the top folder (Volume III adds scikit-learn), then run its
+software check:
+
+```text
+python -m pip install -r requirements.txt        (python3 on macOS and Linux)
+python book3/check_setup.py
+```
+
+Every line must say *match*. Volume III reuses programs and data of Volumes I and II, so keep
+the three folders together. To run every check of all three volumes and print one table, run
+the portfolio runner of chapter 18 (about half an hour):
+
+```text
+cd book3/ch18/workbench
+python wb3_18_a_portfolio_runner.py
+```
+
+Chapters 7 and 8 have checks that use the CWRU bearing data of Volume II (see below); without
+it they are skipped. The language-model chapters replay recorded runs, so no network, server or
+key is needed. Some iterative fits print their last digit differently under other numerical
+library builds; the outputs were produced with one thread (`OPENBLAS_NUM_THREADS=1`).
+
+## Contents of Volume III
+
+| Folder | Chapter |
+|---|---|
+| `book3/ch01/workbench` | 1. Learning theory and scaling |
+| `book3/ch02/workbench` | 2. Architectures beyond the plain transformer |
+| `book3/ch03/workbench` | 3. Training pipelines |
+| `book3/ch04/workbench` | 4. Adaptation and fine-tuning |
+| `book3/ch05/workbench` | 5. Reasoning models and test-time compute |
+| `book3/ch06/workbench` | 6. Foundation models beyond text |
+| `book3/ch07/workbench` | 7. Industrial signal AI at scale |
+| `book3/ch08/workbench` | 8. Interpretability and hallucination |
+| `book3/ch09/workbench` | 9. Inference economics and serving |
+| `book3/ch10/workbench` | 10. Graph engineering: architecture of agentic systems |
+| `book3/ch11/workbench` | 11. LLMOps, observability and release |
+| `book3/ch12/workbench` | 12. Advanced evaluation and assurance |
+| `book3/ch13/workbench` | 13. Security and adversarial robustness |
+| `book3/ch14/workbench` | 14. Governance, risk and compliance |
+| `book3/ch15/workbench` | 15. Law, intellectual property and global regimes |
+| `book3/ch16/workbench` | 16. Evidence, records and accountability for AI work |
+| `book3/ch17/workbench` | 17. Economics, adoption and operating models |
+| `book3/ch18/workbench` | 18. Professional capstone and the road ahead |
 
 ## Volume II
 

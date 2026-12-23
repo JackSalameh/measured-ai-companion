@@ -1,0 +1,50 @@
+Recorded run: 60 problems, 8 samples each at temperature 0.8
+Part 1. One answer per problem
+greedy with written reasoning: 50/60 = 83.3% (72.0% to 90.7%); mean tokens 173
+direct answer, no reasoning:   6/60 = 10.0% (4.7% to 20.1%); mean tokens 13.1
+one sampled answer (all 480 samples): 234/480 = 48.8% (44.3% to 53.2%); mean tokens 170
+sampled accuracy by template: 0: 75.0%, 1: 50.8%, 2: 42.5%, 3: 26.7%
+right samples per problem (of 8), sorted: 0 0 1 1 1 1 1 2 2 2 2 2 2 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 4 4 4 4 4 4 5 5 5 5 5 5 5 5 5 5 5 5 5 6 6 6 6 6 7 7 7 7 7 7 8
+samples with no 'Answer:' line: 192 of 480 (they cast no vote), 42 of them cut off at the 256-token limit; right among the 288 samples that gave an answer: 234/288 = 81.2%
+of the 150 samples that finished without an 'Answer:' line, 105 end with the right number
+direct answers right if the first number in the reply is taken as the answer: 7/60
+greedy traces with no 'Answer:' line: 7 of 60
+problems with 3 or fewer right samples of 8: 29; distinct wrong answers per problem: mean 0.8; problems where the most common wrong answer occurs more often than the right one: 2
+
+Part 2. Majority vote over k samples (average over all subsets; ties broken at random, scored by expectation) and unbiased pass@k
+  k   majority vote   pass@k (unbiased)   mean tokens
+  1           0.487               0.487           170
+  2           0.660               0.708           339
+  3           0.752               0.820           509
+  4           0.808               0.883           679
+  5           0.848               0.920           848
+  6           0.880               0.942          1018
+  7           0.905               0.956          1188
+  8           0.926               0.967          1357
+
+Part 3. The step verifier, which never sees the true answer
+accepted: 213 of 234 right samples (91.0%), 30 of 246 wrong samples (12.2%)
+among the 54 wrong samples that gave an answer, accepted: 30 (55.6%)
+right samples rejected: 21: 9 a calculation with wrong arithmetic, 5 last result differs from the answer, 7 no calculation
+
+Part 4. Best-of-n with the verifier and a stop rule
+  n   accuracy   mean samples drawn   mean tokens   problems answered by the verifier
+  1      0.417                 1.00           172                                  31
+  2      0.633                 1.48           257                                  43
+  3      0.667                 1.77           310                                  48
+  4      0.725                 1.97           349                                  52
+  5      0.783                 2.10           371                                  55
+  6      0.800                 2.18           386                                  58
+  7      0.800                 2.22           392                                  58
+  8      0.817                 2.25           397                                  59
+
+Part 5. Does the answer follow the written calculation? (greedy traces cut after the first calculation)
+traces with at least two calculations: 48 of 60 (by template: 0: 15 of 15, 1: 15 of 15, 2: 15 of 15, 3: 3 of 15); with an original answer: 45
+continued as written: same final answer as the original trace in 44 of 45
+first result changed by +10: final answer moved by exactly +10 in 42, unchanged in 1, changed otherwise in 2, no final answer in 0 (of 45)
+
+Part 6. Uncertainty over problems (bootstrap over the 60 problems, 2,000 resamples, seed 5301)
+one sample             +0.487   95% interval +0.429 to +0.550
+loop(8) minus greedy   -0.017   95% interval -0.167 to +0.133
+vote(8) minus greedy   +0.093   95% interval -0.017 to +0.208
+loop(8) minus vote(3)  +0.065   95% interval -0.042 to +0.165

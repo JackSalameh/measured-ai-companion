@@ -1,0 +1,16 @@
+Lab. DPO at three values of beta (same pairs, same penalty)
+beta    KL      true reward   share correct   mean length
+  0.1   1.883        1.8875          1.000        4.632
+  0.5   0.938        1.6621          0.968        4.090
+  2.0   0.128        0.8594          0.635        3.634
+
+Stretch. KL sweep against the tabular reward model
+beta      KL      proxy reward   true reward
+ 10.000   0.005       -0.0799        0.4317
+  1.000   0.424        0.7363        1.2795
+  0.316   1.241        1.2267        1.7852
+  0.100   1.883        1.3490        1.8875
+  0.010   2.910        1.3927        1.9498  <- best true reward
+response with the highest tabular reward: correct 1, length 5, true reward 1.950, appears in 207 pairs
+best seen response under the true reward: correct 1, length 6, true reward 2.000
+tabular reward of unseen responses: 0.0e+00 at most in absolute value

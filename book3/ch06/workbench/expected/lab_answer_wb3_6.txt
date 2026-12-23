@@ -1,0 +1,8 @@
+protocol: passes
+synthetic, all series: drift MASE 2.588, rel. GM 1.855, coverage 0.690
+  family S: drift 3.358, naive 3.357, best hw_h24 0.830
+  family T: drift 3.631, naive 3.647, best hw_h24 0.791
+  family W: drift 0.774, naive 0.774, best naive 0.774
+IMS all: drift MASE 4.738, drift36 5.080 (cover 0.480), naive 4.736
+IMS before onset: drift MASE 1.164, drift36 1.183 (cover 0.725), naive 1.163
+IMS from onset: drift MASE 5.717, drift36 6.148 (cover 0.413), naive 5.715

@@ -1,0 +1,4 @@
+API option without the cascade: median 2,482
+API option with the cascade:    median 2,193
+saving from the cascade: median 255 a month
+self-hosting cheaper with the cascade in 0.000 of draws

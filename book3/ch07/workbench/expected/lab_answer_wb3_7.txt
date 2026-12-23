@@ -1,0 +1,7 @@
+Lab WB3.7: forest trained at 0 hp, used at 3 hp; recalibrated on m labeled 3 hp segments (pool of 110), 500 random draws, alpha 0.1
+     m  rank  mean coverage  5th pct  mean set size  draws with q = inf
+     5     6          1.000    1.000           3.00                 500
+    10    10          0.903    0.747           1.08                   0
+    20    19          0.900    0.773           1.05                   0
+    50    46          0.897    0.864           1.01                   0
+   110   100          0.900    0.900           1.02                   0

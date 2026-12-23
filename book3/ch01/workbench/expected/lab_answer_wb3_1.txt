@@ -1,0 +1,10 @@
+runs with D >= 2^22: 10 (2 data amounts)
+profile: beta fixed, the other four constants fitted
+beta    objective           E       alpha
+0.01    1.1477827595e-06  3.002   1.209
+0.1     1.1477827595e-06  3.087   1.209
+0.25    1.1477827595e-06  3.093   1.209
+0.5     1.1477827595e-06  3.095   1.209
+1.0     1.1477827595e-06  3.095   1.209
+2.0     1.1477827595e-06  3.096   1.209
+largest absolute residual of the full fit 0.0028 nats

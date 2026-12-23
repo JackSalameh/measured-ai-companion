@@ -1,0 +1,362 @@
+[
+{
+"pid": 0,
+"template": 0,
+"text": "A shop has 8 boxes with 25 pens in each box. It sells 72 pens. How many pens are left?",
+"answer": 128
+},
+{
+"pid": 1,
+"template": 1,
+"text": "Tom reads 9 pages a day for 6 days, then reads 43 more pages. How many pages does he read in total?",
+"answer": 97
+},
+{
+"pid": 2,
+"template": 2,
+"text": "A bus carries 56 people. At the first stop 42 people get off and 25 people get on. How many people are on the bus now?",
+"answer": 39
+},
+{
+"pid": 3,
+"template": 3,
+"text": "99 apples are shared equally among 9 children. Each child then eats 4 apples. How many apples does each child have left?",
+"answer": 7
+},
+{
+"pid": 4,
+"template": 0,
+"text": "A shop has 5 boxes with 12 pens in each box. It sells 56 pens. How many pens are left?",
+"answer": 4
+},
+{
+"pid": 5,
+"template": 1,
+"text": "Tom reads 34 pages a day for 6 days, then reads 50 more pages. How many pages does he read in total?",
+"answer": 254
+},
+{
+"pid": 6,
+"template": 2,
+"text": "A bus carries 57 people. At the first stop 55 people get off and 27 people get on. How many people are on the bus now?",
+"answer": 29
+},
+{
+"pid": 7,
+"template": 3,
+"text": "8 apples are shared equally among 2 children. Each child then eats 2 apples. How many apples does each child have left?",
+"answer": 2
+},
+{
+"pid": 8,
+"template": 0,
+"text": "A shop has 3 boxes with 16 pens in each box. It sells 41 pens. How many pens are left?",
+"answer": 7
+},
+{
+"pid": 9,
+"template": 1,
+"text": "Tom reads 20 pages a day for 2 days, then reads 21 more pages. How many pages does he read in total?",
+"answer": 61
+},
+{
+"pid": 10,
+"template": 2,
+"text": "A bus carries 38 people. At the first stop 12 people get off and 9 people get on. How many people are on the bus now?",
+"answer": 35
+},
+{
+"pid": 11,
+"template": 3,
+"text": "55 apples are shared equally among 5 children. Each child then eats 5 apples. How many apples does each child have left?",
+"answer": 6
+},
+{
+"pid": 12,
+"template": 0,
+"text": "A shop has 6 boxes with 24 pens in each box. It sells 67 pens. How many pens are left?",
+"answer": 77
+},
+{
+"pid": 13,
+"template": 1,
+"text": "Tom reads 27 pages a day for 2 days, then reads 34 more pages. How many pages does he read in total?",
+"answer": 88
+},
+{
+"pid": 14,
+"template": 2,
+"text": "A bus carries 51 people. At the first stop 44 people get off and 9 people get on. How many people are on the bus now?",
+"answer": 16
+},
+{
+"pid": 15,
+"template": 3,
+"text": "60 apples are shared equally among 5 children. Each child then eats 10 apples. How many apples does each child have left?",
+"answer": 2
+},
+{
+"pid": 16,
+"template": 0,
+"text": "A shop has 12 boxes with 25 pens in each box. It sells 224 pens. How many pens are left?",
+"answer": 76
+},
+{
+"pid": 17,
+"template": 1,
+"text": "Tom reads 10 pages a day for 3 days, then reads 19 more pages. How many pages does he read in total?",
+"answer": 49
+},
+{
+"pid": 18,
+"template": 2,
+"text": "A bus carries 43 people. At the first stop 42 people get off and 27 people get on. How many people are on the bus now?",
+"answer": 28
+},
+{
+"pid": 19,
+"template": 3,
+"text": "96 apples are shared equally among 8 children. Each child then eats 5 apples. How many apples does each child have left?",
+"answer": 7
+},
+{
+"pid": 20,
+"template": 0,
+"text": "A shop has 12 boxes with 23 pens in each box. It sells 241 pens. How many pens are left?",
+"answer": 35
+},
+{
+"pid": 21,
+"template": 1,
+"text": "Tom reads 10 pages a day for 9 days, then reads 40 more pages. How many pages does he read in total?",
+"answer": 130
+},
+{
+"pid": 22,
+"template": 2,
+"text": "A bus carries 45 people. At the first stop 38 people get off and 5 people get on. How many people are on the bus now?",
+"answer": 12
+},
+{
+"pid": 23,
+"template": 3,
+"text": "33 apples are shared equally among 3 children. Each child then eats 6 apples. How many apples does each child have left?",
+"answer": 5
+},
+{
+"pid": 24,
+"template": 0,
+"text": "A shop has 10 boxes with 25 pens in each box. It sells 72 pens. How many pens are left?",
+"answer": 178
+},
+{
+"pid": 25,
+"template": 1,
+"text": "Tom reads 24 pages a day for 9 days, then reads 37 more pages. How many pages does he read in total?",
+"answer": 253
+},
+{
+"pid": 26,
+"template": 2,
+"text": "A bus carries 48 people. At the first stop 35 people get off and 4 people get on. How many people are on the bus now?",
+"answer": 17
+},
+{
+"pid": 27,
+"template": 3,
+"text": "18 apples are shared equally among 2 children. Each child then eats 3 apples. How many apples does each child have left?",
+"answer": 6
+},
+{
+"pid": 28,
+"template": 0,
+"text": "A shop has 11 boxes with 13 pens in each box. It sells 136 pens. How many pens are left?",
+"answer": 7
+},
+{
+"pid": 29,
+"template": 1,
+"text": "Tom reads 18 pages a day for 5 days, then reads 9 more pages. How many pages does he read in total?",
+"answer": 99
+},
+{
+"pid": 30,
+"template": 2,
+"text": "A bus carries 34 people. At the first stop 16 people get off and 14 people get on. How many people are on the bus now?",
+"answer": 32
+},
+{
+"pid": 31,
+"template": 3,
+"text": "54 apples are shared equally among 9 children. Each child then eats 4 apples. How many apples does each child have left?",
+"answer": 2
+},
+{
+"pid": 32,
+"template": 0,
+"text": "A shop has 11 boxes with 19 pens in each box. It sells 182 pens. How many pens are left?",
+"answer": 27
+},
+{
+"pid": 33,
+"template": 1,
+"text": "Tom reads 30 pages a day for 7 days, then reads 13 more pages. How many pages does he read in total?",
+"answer": 223
+},
+{
+"pid": 34,
+"template": 2,
+"text": "A bus carries 33 people. At the first stop 18 people get off and 9 people get on. How many people are on the bus now?",
+"answer": 24
+},
+{
+"pid": 35,
+"template": 3,
+"text": "49 apples are shared equally among 7 children. Each child then eats 5 apples. How many apples does each child have left?",
+"answer": 2
+},
+{
+"pid": 36,
+"template": 0,
+"text": "A shop has 12 boxes with 14 pens in each box. It sells 112 pens. How many pens are left?",
+"answer": 56
+},
+{
+"pid": 37,
+"template": 1,
+"text": "Tom reads 23 pages a day for 3 days, then reads 9 more pages. How many pages does he read in total?",
+"answer": 78
+},
+{
+"pid": 38,
+"template": 2,
+"text": "A bus carries 26 people. At the first stop 2 people get off and 6 people get on. How many people are on the bus now?",
+"answer": 30
+},
+{
+"pid": 39,
+"template": 3,
+"text": "90 apples are shared equally among 9 children. Each child then eats 2 apples. How many apples does each child have left?",
+"answer": 8
+},
+{
+"pid": 40,
+"template": 0,
+"text": "A shop has 12 boxes with 25 pens in each box. It sells 47 pens. How many pens are left?",
+"answer": 253
+},
+{
+"pid": 41,
+"template": 1,
+"text": "Tom reads 21 pages a day for 10 days, then reads 18 more pages. How many pages does he read in total?",
+"answer": 228
+},
+{
+"pid": 42,
+"template": 2,
+"text": "A bus carries 50 people. At the first stop 35 people get off and 1 people get on. How many people are on the bus now?",
+"answer": 16
+},
+{
+"pid": 43,
+"template": 3,
+"text": "66 apples are shared equally among 6 children. Each child then eats 2 apples. How many apples does each child have left?",
+"answer": 9
+},
+{
+"pid": 44,
+"template": 0,
+"text": "A shop has 7 boxes with 14 pens in each box. It sells 50 pens. How many pens are left?",
+"answer": 48
+},
+{
+"pid": 45,
+"template": 1,
+"text": "Tom reads 22 pages a day for 6 days, then reads 18 more pages. How many pages does he read in total?",
+"answer": 150
+},
+{
+"pid": 46,
+"template": 2,
+"text": "A bus carries 40 people. At the first stop 24 people get off and 11 people get on. How many people are on the bus now?",
+"answer": 27
+},
+{
+"pid": 47,
+"template": 3,
+"text": "8 apples are shared equally among 2 children. Each child then eats 2 apples. How many apples does each child have left?",
+"answer": 2
+},
+{
+"pid": 48,
+"template": 0,
+"text": "A shop has 10 boxes with 21 pens in each box. It sells 112 pens. How many pens are left?",
+"answer": 98
+},
+{
+"pid": 49,
+"template": 1,
+"text": "Tom reads 33 pages a day for 6 days, then reads 40 more pages. How many pages does he read in total?",
+"answer": 238
+},
+{
+"pid": 50,
+"template": 2,
+"text": "A bus carries 50 people. At the first stop 9 people get off and 16 people get on. How many people are on the bus now?",
+"answer": 57
+},
+{
+"pid": 51,
+"template": 3,
+"text": "64 apples are shared equally among 8 children. Each child then eats 1 apples. How many apples does each child have left?",
+"answer": 7
+},
+{
+"pid": 52,
+"template": 0,
+"text": "A shop has 5 boxes with 6 pens in each box. It sells 21 pens. How many pens are left?",
+"answer": 9
+},
+{
+"pid": 53,
+"template": 1,
+"text": "Tom reads 18 pages a day for 4 days, then reads 41 more pages. How many pages does he read in total?",
+"answer": 113
+},
+{
+"pid": 54,
+"template": 2,
+"text": "A bus carries 48 people. At the first stop 25 people get off and 2 people get on. How many people are on the bus now?",
+"answer": 25
+},
+{
+"pid": 55,
+"template": 3,
+"text": "35 apples are shared equally among 7 children. Each child then eats 2 apples. How many apples does each child have left?",
+"answer": 3
+},
+{
+"pid": 56,
+"template": 0,
+"text": "A shop has 3 boxes with 11 pens in each box. It sells 4 pens. How many pens are left?",
+"answer": 29
+},
+{
+"pid": 57,
+"template": 1,
+"text": "Tom reads 22 pages a day for 2 days, then reads 5 more pages. How many pages does he read in total?",
+"answer": 49
+},
+{
+"pid": 58,
+"template": 2,
+"text": "A bus carries 31 people. At the first stop 19 people get off and 9 people get on. How many people are on the bus now?",
+"answer": 21
+},
+{
+"pid": 59,
+"template": 3,
+"text": "24 apples are shared equally among 8 children. Each child then eats 1 apples. How many apples does each child have left?",
+"answer": 2
+}
+]

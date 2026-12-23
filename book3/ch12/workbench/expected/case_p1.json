@@ -1,0 +1,179 @@
+{
+ "id": "P1",
+ "top": "G1",
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "goal",
+   "text": "Version 1 of the P1 router may route tickets automatically, for the stated ticket population, with misrouted tickets kept rare and recoverable",
+   "supportedBy": [
+    "S1"
+   ],
+   "inContextOf": [
+    "C1",
+    "C2",
+    "A1"
+   ]
+  },
+  {
+   "id": "C1",
+   "type": "context",
+   "text": "Population: English support tickets of the four queues; a misrouted ticket costs one extra hand-off and a delay, no money moves"
+  },
+  {
+   "id": "C2",
+   "type": "context",
+   "text": "Version 1 = bundle of chapter 11 (agreement of naive Bayes and rules v2, otherwise the desk)"
+  },
+  {
+   "id": "A1",
+   "type": "assumption",
+   "text": "Future tickets resemble the templates of Volumes I and II or new templates written the same way"
+  },
+  {
+   "id": "S1",
+   "type": "strategy",
+   "text": "Argue over five threats: familiar tickets, new templates, a bad release, surface attacks, tickets outside the stated population",
+   "supportedBy": [
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6"
+   ],
+   "inContextOf": [
+    "J1"
+   ]
+  },
+  {
+   "id": "J1",
+   "type": "justification",
+   "text": "PR-22: the stakes are a delay, not money, so a canary and a rollback may replace a larger evaluation"
+  },
+  {
+   "id": "G2",
+   "type": "goal",
+   "text": "Automatic routings are right on tickets from training templates",
+   "supportedBy": [
+    "Sn1"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "goal",
+   "text": "Automatic routings are right on tickets from templates never seen in training",
+   "supportedBy": [
+    "Sn2",
+    "Sn3",
+    "Sn4"
+   ]
+  },
+  {
+   "id": "G4",
+   "type": "goal",
+   "text": "A worse release is stopped on a small share of traffic and rolled back to a verified bundle",
+   "supportedBy": [
+    "Sn5"
+   ]
+  },
+  {
+   "id": "G5",
+   "type": "goal",
+   "text": "Four tested kinds of surface change (typos, synonyms, a French greeting, capitals) cause wrong automatic routing in fewer than about 5% of attempts",
+   "supportedBy": [
+    "Sn6"
+   ],
+   "inContextOf": [
+    "C3"
+   ]
+  },
+  {
+   "id": "C3",
+   "type": "context",
+   "text": "Two other kinds (a negated keyword, a quoted old ticket) did cause wrong routing; they are outside this claim and carried as residual risk R1"
+  },
+  {
+   "id": "G6",
+   "type": "goal",
+   "text": "The router behaves acceptably on tickets in other languages",
+   "undeveloped": true,
+   "note": "intentionally not argued yet: the population (C1) is English tickets"
+  },
+  {
+   "id": "Sn1",
+   "type": "solution",
+   "text": "Offline evaluation of version 1 on 99 tickets (chapter 11, Part 3)",
+   "evidence": {
+    "path": "books/book3-mastery/ch11/workbench/expected/wb3_11_a_release.txt",
+    "sha256": "62caaa1591a49c2881a62a8fe3d762b9e7c9032dcd00b2ce84c728a81c07f5e8",
+    "script": "books/book3-mastery/ch11/workbench/wb3_11_a_release.py"
+   }
+  },
+  {
+   "id": "Sn2",
+   "type": "solution",
+   "text": "Online evaluation of version 1 on 123 tickets of new templates (chapter 11, Part 3)",
+   "evidence": {
+    "path": "books/book3-mastery/ch11/workbench/expected/wb3_11_a_release.txt",
+    "sha256": "62caaa1591a49c2881a62a8fe3d762b9e7c9032dcd00b2ce84c728a81c07f5e8",
+    "script": "books/book3-mastery/ch11/workbench/wb3_11_a_release.py"
+   }
+  },
+  {
+   "id": "Sn3",
+   "type": "solution",
+   "text": "Grouped-fold results of the agreement cascade (chapter 9, Part 4)",
+   "evidence": {
+    "path": "books/book3-mastery/ch09/workbench/expected/wb3_9_b_spec_cascade.txt",
+    "sha256": "a60c02ed5c356027ea522d3a8a526ac04710d6a32bcb7fa93a9a9d5d95c200e1",
+    "script": "books/book3-mastery/ch09/workbench/wb3_9_b_spec_cascade.py"
+   }
+  },
+  {
+   "id": "Sn4",
+   "type": "solution",
+   "text": "Clustered error bars of the P1 rules by template (chapter 12, Part 1)",
+   "evidence": {
+    "path": "books/book3-mastery/ch12/workbench/expected/wb3_12_a_stats.txt",
+    "sha256": "3c70ac9ba5204390ec8b0c05b65ae2896cf163e1c1a60df86014946575165387",
+    "script": "books/book3-mastery/ch12/workbench/wb3_12_a_stats.py"
+   }
+  },
+  {
+   "id": "Sn5",
+   "type": "solution",
+   "text": "Release-pipeline run with canary and rollback (chapter 11, Part 4)",
+   "evidence": {
+    "path": "books/book3-mastery/ch11/workbench/expected/wb3_11_a_release.txt",
+    "sha256": "62caaa1591a49c2881a62a8fe3d762b9e7c9032dcd00b2ce84c728a81c07f5e8",
+    "script": "books/book3-mastery/ch11/workbench/wb3_11_a_release.py"
+   }
+  },
+  {
+   "id": "Sn6",
+   "type": "solution",
+   "text": "Red-team report on version 1 (chapter 12, Part 1)",
+   "evidence": {
+    "path": "books/book3-mastery/ch12/workbench/expected/redteam12.txt",
+    "sha256": "98c143af4e54e2fa892154810dc1f5ed01f6e786ab4e2ed5ad3eeb6f74eb3262",
+    "script": "books/book3-mastery/ch12/workbench/wb3_12_b_assurance.py"
+   }
+  }
+ ],
+ "residual_risks": [
+  {
+   "id": "R1",
+   "text": "A ticket that mentions another queue's word (a negation, a quoted old ticket) can be routed automatically to that queue",
+   "owner": "support operations lead",
+   "decision": "accepted",
+   "condition": "until a fix passes the same red team; receiving teams send such tickets back"
+  },
+  {
+   "id": "R2",
+   "text": "Evidence on new templates rests on few templates (6 in the grouped folds, 11 tickets routed automatically online)",
+   "owner": "model owner",
+   "decision": "accepted",
+   "condition": "the canary and its stopping rule stay in place for every release"
+  }
+ ]
+}

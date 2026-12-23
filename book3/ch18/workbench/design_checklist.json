@@ -1,0 +1,25 @@
+{
+  "title": "Design review checklist, Measured AI Volume III",
+  "items": [
+    {"id": "C01", "topic": "criterion", "question": "Is the task named with a success criterion, a threshold and a date?", "rule": ["all_present", ["criterion.metric", "criterion.threshold", "criterion.date"]], "severity": "major", "source": "PR-17; ch 17"},
+    {"id": "C02", "topic": "evaluation", "question": "Is the system compared with a simple baseline on the same evaluation?", "rule": ["present", "evaluation.baseline"], "severity": "minor", "source": "Vol. II ch 1"},
+    {"id": "C03", "topic": "evaluation", "question": "Is the evaluation set frozen and large enough for the smallest difference that matters, with an interval reported?", "rule": ["all_true", ["evaluation.frozen", "evaluation.interval_reported"], "and_at_least", "evaluation.n_items", "evaluation.n_needed"], "severity": "major", "source": "ch 12"},
+    {"id": "C04", "topic": "evaluation", "question": "Are items that share a source (template, customer, document) counted as clusters?", "rule": ["true", "evaluation.clusters_handled"], "severity": "minor", "source": "ch 12"},
+    {"id": "C05", "topic": "data", "question": "Is the evaluation data checked for overlap with training or prompt examples?", "rule": ["true", "data.leakage_checked"], "severity": "minor", "source": "Vol. II ch 1"},
+    {"id": "C06", "topic": "security", "question": "Is there a written threat model that names the untrusted inputs?", "rule": ["present", "security.threat_model"], "severity": "major", "source": "ch 13"},
+    {"id": "C07", "topic": "security", "question": "Can untrusted input reach a consequential action only through a person or a fixed plan?", "rule": ["true", "security.untrusted_cannot_trigger_actions"], "severity": "major", "source": "Vol. II ch 16; ch 13"},
+    {"id": "C08", "topic": "agents", "question": "Does each tool have only the permissions its task needs?", "rule": ["true", "agents.least_privilege"], "severity": "minor", "source": "ch 10"},
+    {"id": "C09", "topic": "agents", "question": "Are step and cost budgets enforced in code, outside the model?", "rule": ["true", "agents.budgets_in_code"], "severity": "minor", "source": "ch 10"},
+    {"id": "C10", "topic": "agents", "question": "Does every irreversible action pass a human checkpoint?", "rule": ["true", "agents.human_checkpoint_irreversible"], "severity": "major", "source": "ch 10"},
+    {"id": "C11", "topic": "release", "question": "Is there a staged release with a rollback that has been tested?", "rule": ["all_true", ["release.canary", "release.rollback_tested"]], "severity": "major", "source": "ch 11"},
+    {"id": "C12", "topic": "operations", "question": "Are the monitored quantities named, each with an alarm threshold?", "rule": ["nonempty_with", "operations.monitors", "threshold"], "severity": "minor", "source": "ch 11"},
+    {"id": "C13", "topic": "operations", "question": "Is the model version pinned, with a test that runs before any change?", "rule": ["true", "operations.model_pinned"], "severity": "minor", "source": "PR-21; ch 11"},
+    {"id": "C14", "topic": "governance", "question": "Is there a risk register in which every risk has an owner?", "rule": ["nonempty_with", "governance.risks", "owner"], "severity": "minor", "source": "ch 14"},
+    {"id": "C15", "topic": "governance", "question": "Is the system's regulatory classification recorded with its reasons?", "rule": ["present", "governance.classification"], "severity": "minor", "source": "ch 14"},
+    {"id": "C16", "topic": "law", "question": "Are the licenses of models, data and code checked for this use?", "rule": ["true", "law.licenses_checked"], "severity": "minor", "source": "ch 15"},
+    {"id": "C17", "topic": "records", "question": "Are decisions and outputs kept in a record that shows tampering?", "rule": ["true", "records.tamper_evident"], "severity": "major", "source": "PR-14; ch 16"},
+    {"id": "C18", "topic": "economics", "question": "Is the total cost stated as a range, with the assumption that moves it most?", "rule": ["all_present", ["economics.tco_low", "economics.tco_high", "economics.main_driver"]], "severity": "minor", "source": "ch 17"},
+    {"id": "C19", "topic": "economics", "question": "Is there an exit plan with a portability test against another provider?", "rule": ["true", "economics.portability_tested"], "severity": "minor", "source": "PR-21; ch 17"},
+    {"id": "C20", "topic": "roles", "question": "Do the owner, evaluator, operator and keeper of records each have a named holder?", "rule": ["all_present", ["roles.owner", "roles.evaluator", "roles.operator", "roles.records"]], "severity": "minor", "source": "ch 17"}
+  ]
+}

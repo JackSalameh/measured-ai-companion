@@ -1,0 +1,136 @@
+{
+ "note": "Dated regime table for chapter 15. Each row is one instrument, read on 'checked' from the source named by its ledger row. Not legal advice.",
+ "max_age_days": 30,
+ "rows": [
+  {
+   "region": "EU",
+   "instrument": "AI Act, Regulation (EU) 2024/1689 as amended by Regulation (EU) 2026/1744",
+   "kind": "binding law",
+   "approach": "risk tiers by intended use; duties by role",
+   "status": "in force; staged application to 2 August 2028",
+   "key_date": "2024-08-01",
+   "ledger": "L-692, L-693",
+   "checked": "2026-12-21"
+  },
+  {
+   "region": "EU",
+   "instrument": "EDPB Opinion 28/2024 on AI models and personal data",
+   "kind": "regulator opinion",
+   "approach": "GDPR applied case by case: anonymity of models, legitimate interest, unlawful development",
+   "status": "adopted",
+   "key_date": "2024-12-17",
+   "ledger": "L-116",
+   "checked": "2026-12-21"
+  },
+  {
+   "region": "Council of Europe",
+   "instrument": "Framework Convention on AI (CETS No. 225)",
+   "kind": "treaty",
+   "approach": "human rights, democracy and rule of law across the AI lifecycle",
+   "status": "not in force; EU ratified 15 May 2026; needs five ratifications incl. three member states",
+   "key_date": "2024-09-05",
+   "ledger": "L-112",
+   "checked": "2026-12-21"
+  },
+  {
+   "region": "UK",
+   "instrument": "no AI statute; Hope for Britain plan (policy)",
+   "kind": "policy",
+   "approach": "existing regulators apply existing law",
+   "status": "plan creates no legal obligations; no government AI bill introduced as of the check",
+   "key_date": "2026-12-17",
+   "ledger": "L-114",
+   "checked": "2026-12-21"
+  },
+  {
+   "region": "US (federal)",
+   "instrument": "Executive Order 14365, Ensuring a National Policy Framework for AI",
+   "kind": "executive order",
+   "approach": "challenge state AI laws; ask Congress for preemption",
+   "status": "in effect; no federal preemption statute",
+   "key_date": "2025-12-11",
+   "ledger": "L-115",
+   "checked": "2026-12-21"
+  },
+  {
+   "region": "US (California)",
+   "instrument": "SB 53, Transparency in Frontier AI Act",
+   "kind": "binding law",
+   "approach": "frontier developers publish transparency reports (the largest also safety frameworks) and report critical incidents",
+   "status": "in force",
+   "key_date": "2026-01-01",
+   "ledger": "L-115",
+   "checked": "2026-12-21"
+  },
+  {
+   "region": "US (Colorado)",
+   "instrument": "SB 26-189, automated decision-making technology",
+   "kind": "binding law",
+   "approach": "notice and consumer rights for consequential decisions",
+   "status": "signed 14 May 2026; replaces SB 24-205; applies from 1 January 2027",
+   "key_date": "2027-01-01",
+   "ledger": "L-115",
+   "checked": "2026-12-21"
+  },
+  {
+   "region": "US (Texas)",
+   "instrument": "HB 149, Texas Responsible AI Governance Act",
+   "kind": "binding law",
+   "approach": "prohibited uses; government disclosure",
+   "status": "in force",
+   "key_date": "2026-01-01",
+   "ledger": "L-115",
+   "checked": "2026-12-21"
+  },
+  {
+   "region": "China",
+   "instrument": "Interim Measures for Generative AI Services",
+   "kind": "binding regulation",
+   "approach": "service rules: content, training data, labeling",
+   "status": "in force",
+   "key_date": "2023-08-15",
+   "ledger": "L-113",
+   "checked": "2026-12-21"
+  },
+  {
+   "region": "China",
+   "instrument": "Measures for Labeling AI-Generated Content",
+   "kind": "binding regulation",
+   "approach": "explicit and implicit labels",
+   "status": "in force",
+   "key_date": "2025-09-01",
+   "ledger": "L-113",
+   "checked": "2026-12-21"
+  },
+  {
+   "region": "China",
+   "instrument": "Cybersecurity Law as amended (AI clause)",
+   "kind": "binding law",
+   "approach": "statutory basis for AI governance",
+   "status": "in force",
+   "key_date": "2026-01-01",
+   "ledger": "L-113",
+   "checked": "2026-12-21"
+  },
+  {
+   "region": "China",
+   "instrument": "Interim Measures for Anthropomorphic AI Interactive Services",
+   "kind": "binding regulation",
+   "approach": "rules for services that simulate human personality",
+   "status": "in force",
+   "key_date": "2026-07-15",
+   "ledger": "L-113",
+   "checked": "2026-12-21"
+  },
+  {
+   "region": "China",
+   "instrument": "comprehensive AI law",
+   "kind": "planned law",
+   "approach": "on the State Council's 2026 legislative plan",
+   "status": "on the State Council 2026 plan (reported 12 May 2026); no official draft published",
+   "key_date": "2026-05-12",
+   "ledger": "L-113",
+   "checked": "2026-12-21"
+  }
+ ]
+}

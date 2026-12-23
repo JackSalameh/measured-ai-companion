@@ -1,0 +1,31 @@
+Part 1. Task A accuracy while tuning on task B (300 sequences, 1,500 steps)
+Fisher information: 1280 entries, mean 3.43e-05
+method                         task A after   task A lowest   task B after
+plain fine-tuning                     60.2%           60.2%          99.9%
+replay                                99.1%           79.2%          98.1%
+EWC, lambda 1e4                       66.6%           64.6%          96.0%
+EWC, lambda 3e4                       71.5%           70.0%          92.8%
+EWC, lambda 1e5                      100.0%           97.6%          59.4%
+EWC, lambda 1e6                      100.0%          100.0%          57.6%
+adapter r=4, removed for A           100.0%          100.0%          99.7%
+after plain fine-tuning the task-A head agrees with the task-B head on 99.8% of test sequences and gives the first marker on 99.8%; the true answers of A and B coincide on 60.1%
+one seed per method (seed 4302)
+task A accuracy every 100 steps, plain fine-tuning: 1.00 0.63 0.62 0.61 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60
+task A accuracy every 100 steps, replay: 1.00 0.95 0.86 0.79 0.80 0.86 0.92 0.91 0.94 0.97 0.97 0.97 0.97 0.97 0.99 0.99
+task A accuracy every 100 steps, EWC 1e5: 1.000 0.991 1.000 1.000 1.000 0.977 0.997 0.999 1.000 1.000 1.000 0.976 0.985 1.000 1.000 1.000
+
+Part 2. Distilling the task-B teacher into a smaller student (5 seeds)
+teacher: width 16, 1956 parameters, trained on the 4,000 labelled training sequences, task B 2000/2000 = 100.0%
+student: width 8, 492 parameters (25% of the teacher)
+student trained on                    mean     per seed
+hard labels, 200                      96.9%   96.4% 99.2% 94.6% 97.0% 97.5%
+soft targets, same 200                97.7%   98.5% 98.6% 95.2% 98.6% 97.9%
+soft targets, 4,000 new unlabelled   100.0%   100.0% 100.0% 100.0% 100.0% 100.0%
+hard labels, 4,000                   100.0%   100.0% 100.0% 100.0% 100.0% 100.0%
+soft minus hard on the same 200, paired by seed: mean 0.83 points, SD 1.05, 95% interval -0.47 to 2.13 points
+
+Part 3. Memory to fine-tune a 65-billion-parameter model (weights, gradients and optimizer states only)
+full 16-bit fine-tuning with Adam (2 + 2 + 8 bytes per parameter): 780 GB; a 32-bit master copy of the weights would add 260 GB
+LoRA on 16-bit weights, adapters 0.2% of the weights: 130 GB of weights + 1.6 GB for adapters, their gradients and Adam moments = 131.6 GB
+4-bit weights: 32.5 GB; one 32-bit constant per block of 64: +4.06 GB (0.5 bits per parameter); with double quantization: +1.03 GB (0.127 bits per parameter), a saving of 3.03 GB
+QLoRA: 32.5 + 1.03 + 1.6 = 35.1 GB, before activations, against 48 GB on one GPU

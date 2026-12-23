@@ -1,0 +1,10 @@
+L1 Apache-2.0: ok
+L2 AGPL-3.0-or-later: obligation
+  - modified or combined and offered over a network: offer the source to remote users (who counts as a user is a question to review)
+L3 GPL-3.0-or-later: ok
+L4 CUSTOM: review
+  - custom terms: read them against the use
+L5 CC-BY-NC-4.0: conflict
+  - noncommercial license under a commercial use
+L6 CC-BY-4.0: ok
+summary: ok 3, obligation 1, review 1, conflict 1

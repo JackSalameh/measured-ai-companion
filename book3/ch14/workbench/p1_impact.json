@@ -1,0 +1,15 @@
+{
+ "system": "P1 helpdesk",
+ "basis": "voluntary: P1 is not high-risk under the AI Act, so Art 27 does not require this; the sections follow Art 27(1)(a)-(f) and ISO/IEC 42005's purpose (impacts on individuals, groups and society)",
+ "process": "customer tickets are routed to a queue, answered from the help center, and refunds up to the policy limit are proposed and approved by a person",
+ "period_and_frequency": "continuous during support hours; about 600 tickets a month in the book's data",
+ "affected_persons": ["customers writing tickets", "support staff who review and approve", "customers named in tickets they did not write"],
+ "specific_risks": [
+  {"text": "a customer receives a wrong answer and acts on it", "register_id": "R4"},
+  {"text": "a customer's private data reaches another person", "register_id": "R5"},
+  {"text": "a refund is paid to the wrong ticket or at the wrong amount", "register_id": "R3"},
+  {"text": "a ticket waits in the wrong queue", "register_id": "R1"}
+ ],
+ "human_oversight": "every refund approved by a person; answers can be escalated by replying 'person'; the support operations lead reviews the monitor weekly",
+ "measures_and_complaints": "complaints go to the support operations lead; an incident triggers the chapter 11 post-incident review and, if needed, a whole-bundle rollback"
+}

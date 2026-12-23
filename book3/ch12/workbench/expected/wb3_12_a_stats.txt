@@ -1,0 +1,46 @@
+Part 1  Clustered standard errors (cluster bootstrap: 20,000 resamples of clusters)
+  data                              questions  clusters   mean    naive SE  clustered SE  bootstrap SE  ratio  effective n
+  P1 rules, tickets by template           618        32  0.8528  0.0143    0.0679        0.0676      4.76  27.3
+  chapter 5 samples, by problem           480        60  0.4875  0.0228    0.0309        0.0307      1.35  262.4
+
+Part 2  Power (chapter 5: vote of 8 minus greedy, 60 problems, paired)
+  mean difference 0.0931; correlation of scores 0.0836; omega^2 = variance of the differences 0.1776
+  paired SE 0.0544; unpaired SE 0.0566; paired SE clustered on the 4 templates 0.0448 (4 clusters: indicative only)
+  accuracy by template, vote of 8 / greedy: 0: 1.000 / 1.000; 1: 0.967 / 0.933; 2: 0.967 / 0.733; 3: 0.772 / 0.667
+  minimum detectable effect at n = 60 (alpha 0.05, power 0.80): 0.1524
+  problems needed for a 5-point difference: 557.5; for a 3-point difference: 1548.6
+  simulation (4,000 evaluations each): the systems disagree on 2r + delta of the questions, r = 0.10
+    delta 0.05: omega^2 0.2475, formula n 778, simulated power 0.8055
+    delta 0.10: omega^2 0.2900, formula n 228, simulated power 0.7973
+
+Part 3  Five systems on the same 60 problems (paired sign-flip test, 200,000 flips)
+  greedy             0.8333 (SE 0.0481)
+  one sample         0.4167 (SE 0.0636)
+  vote of 3          0.7517 (SE 0.0333)
+  vote of 8          0.9264 (SE 0.0297)
+  verifier, up to 8  0.8167 (SE 0.0500)
+  comparison                              difference  paired SE  p-value   raw  Holm  BH    BY    SE clustered on templates
+  greedy vs one sample                    +0.4167     0.0756     0.000010  yes   yes   yes   yes   0.0493
+  greedy vs vote of 3                     +0.0816     0.0519     0.125044  no    no    no    no    0.0250
+  greedy vs vote of 8                     -0.0931     0.0544     0.095805  no    no    no    no    0.0448
+  greedy vs verifier, up to 8             +0.0167     0.0726     1.000000  no    no    no    no    0.0493
+  one sample vs vote of 3                 -0.3350     0.0587     0.000005  yes   yes   yes   yes   0.0419
+  one sample vs vote of 8                 -0.5097     0.0658     0.000005  yes   yes   yes   yes   0.0347
+  one sample vs verifier, up to 8         -0.4000     0.0632     0.000005  yes   yes   yes   yes   0.0236
+  vote of 3 vs vote of 8                  -0.1747     0.0230     0.000005  yes   yes   yes   yes   0.0518
+  vote of 3 vs verifier, up to 8          -0.0650     0.0505     0.205989  no    no    no    no    0.0532
+  vote of 8 vs verifier, up to 8          +0.1097     0.0455     0.017520  yes   no    yes   no    0.0180
+  rejections: raw 6, Holm 5, BH 6, BY 5 of 10
+  smallest p-value the test can give: 1/200,001 = 0.000005
+
+Part 4  Simulated evaluations, 200 questions, ten pairwise tests at 0.05, 4,000 runs
+  five equal systems (accuracy 0.70):
+    raw   chance of at least one false difference 0.2990
+    holm  chance of at least one false difference 0.0372
+    bh    chance of at least one false difference 0.0430
+    by    chance of at least one false difference 0.0163
+  two systems better (0.70, 0.70, 0.70, 0.78, 0.78; 6 true differences):
+    raw   at least one false 0.1772; false discovery rate 0.0411; power 0.7632
+    holm  at least one false 0.0293; false discovery rate 0.0076; power 0.4761
+    bh    at least one false 0.0848; false discovery rate 0.0207; power 0.6217
+    by    at least one false 0.0257; false discovery rate 0.0064; power 0.4435

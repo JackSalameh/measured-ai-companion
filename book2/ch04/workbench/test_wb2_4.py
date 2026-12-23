@@ -12,6 +12,20 @@ import cnn
 import nn
 
 HERE = pathlib.Path(__file__).parent
+
+
+def _have_data():
+    if (HERE / "out" / "segments.npz").exists():
+        return True
+    try:
+        nn.cwru.folder()
+        return True
+    except FileNotFoundError:
+        return False
+
+
+# Programs that read the CWRU segments are skipped, not failed, when the data has not been downloaded.
+needs_data = pytest.mark.skipif(not _have_data(), reason="needs the CWRU bearing data: run ch03's get_cwru.py and set MEASUREDAI_CWRU")
 TIME = re.compile(r"\s+\d+(\.\d+)?s\b")
 
 
@@ -41,7 +55,9 @@ def test_matlab_agrees():
     assert vals and max(vals) < 1e-12
 
 
-@pytest.mark.parametrize("name", ["wb2_4_a_training_loop", "wb2_4_b_network_vs_baseline", "ex4_lab_answers", "ex4_gradcheck"])
+@pytest.mark.parametrize("name", [pytest.param("wb2_4_a_training_loop", marks=needs_data),
+                                  pytest.param("wb2_4_b_network_vs_baseline", marks=needs_data),
+                                  pytest.param("ex4_lab_answers", marks=needs_data), "ex4_gradcheck"])
 def test_outputs_match_expected(name):
     got, exp = strip(run(name + ".py")), strip((HERE / "expected" / (name + ".txt")).read_text(encoding="utf-8"))
     if name == "ex4_gradcheck":

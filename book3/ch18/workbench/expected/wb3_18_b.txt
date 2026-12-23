@@ -1,0 +1,18 @@
+WB3.18-b  Design review against a 20-item checklist
+Sample design: Claims-intake assistant for a mid-size insurer (sample design for review)
+  C01 missing  major  Is the task named with a success criterion, a threshold and a date?  [PR-17; ch 17]
+  C02 fail     minor  Is the system compared with a simple baseline on the same evaluation?  [Vol. II ch 1]
+  C03 fail     major  Is the evaluation set frozen and large enough for the smallest difference that matters, with an interval reported?  [ch 12]
+  C04 missing  minor  Are items that share a source (template, customer, document) counted as clusters?  [ch 12]
+  C06 fail     major  Is there a written threat model that names the untrusted inputs?  [ch 13]
+  C07 fail     major  Can untrusted input reach a consequential action only through a person or a fixed plan?  [Vol. II ch 16; ch 13]
+  C08 fail     minor  Does each tool have only the permissions its task needs?  [ch 10]
+  C10 fail     major  Does every irreversible action pass a human checkpoint?  [ch 10]
+  C11 fail     major  Is there a staged release with a rollback that has been tested?  [ch 11]
+  C12 fail     minor  Are the monitored quantities named, each with an alarm threshold?  [ch 11]
+  C14 fail     minor  Is there a risk register in which every risk has an owner?  [ch 14]
+  C15 missing  minor  Is the system's regulatory classification recorded with its reasons?  [ch 14]
+  C17 fail     major  Are decisions and outputs kept in a record that shows tampering?  [PR-14; ch 16]
+  C19 missing  minor  Is there an exit plan with a portability test against another provider?  [PR-21; ch 17]
+  C20 missing  minor  Do the owner, evaluator, operator and keeper of records each have a named holder?  [ch 17]
+  passed 5 of 20; open major items 7 (C01, C03, C06, C07, C10, C11, C17); verdict: do not approve yet

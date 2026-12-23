@@ -1,0 +1,16 @@
+Part 1. Selective recurrence: sequential loop against parallel scan
+length 256, channels 4, state 16 per channel
+sequential steps 256; parallel rounds 8 (ceil(log2 256) = 8)
+largest |y_seq - y_par| = 6.66e-16; largest |y| = 2.700
+
+Part 2. Zero-order hold against the first-order (Euler) step
+Delta ranges from 0.096 to 1.622; |Delta * A| up to 5.86
+steps with |Delta * A| > 2, where the Euler factor 1 + Delta * A has magnitude above 1: 1077 of 16384
+largest |y| with zero-order hold 2.700; with Euler 1.84e+91 (diverged)
+
+Part 3. Time-invariant case: recurrence equals a convolution; the selective case does not
+time-invariant: largest |y_recurrence - y_convolution| = 4.44e-16
+selective: A_bar, B_bar and C change with t, so no single kernel K exists; only the scan applies
+
+Part 4. Memory during generation, one layer of this size
+recurrent state 64 numbers at every step; an attention layer with 4 channels would cache 8 numbers per past token: 2048 after 256 tokens

@@ -1,0 +1,16 @@
+{
+  "name": "Claims-intake assistant for a mid-size insurer (sample design for review)",
+  "description": "Reads claim emails and attachments, drafts a claim record and a reply, and can approve payouts below EUR 500 through a payments tool.",
+  "criterion": {"metric": "share of claim records with every field correct", "threshold": 0.95},
+  "evaluation": {"baseline": "", "frozen": true, "interval_reported": false, "n_items": 120, "n_needed": 400},
+  "data": {"leakage_checked": true},
+  "security": {"threat_model": "", "untrusted_cannot_trigger_actions": false},
+  "agents": {"least_privilege": false, "budgets_in_code": true, "human_checkpoint_irreversible": false},
+  "release": {"canary": true, "rollback_tested": false},
+  "operations": {"monitors": [{"name": "field accuracy on a weekly sample", "threshold": 0.93}, {"name": "latency p95"}], "model_pinned": true},
+  "governance": {"risks": [{"risk": "wrong payout", "owner": "claims lead"}, {"risk": "personal data in prompts", "owner": ""}]},
+  "law": {"licenses_checked": true},
+  "records": {"tamper_evident": false},
+  "economics": {"tco_low": 3000, "tco_high": 9000, "main_driver": "review hours"},
+  "roles": {"owner": "head of claims", "evaluator": "data team", "operator": "IT operations"}
+}

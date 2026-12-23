@@ -1,0 +1,36 @@
+P1 tickets: 396 train, 99 offline evaluation (same templates), 123 online (new templates; grouped fold 0, seed 2103)
+
+Part 1  Bundles and manifests
+  model.json   v1 1bb741df0f16  v2 1bb741df0f16  same
+  prompt.txt   v1 47095d6f2222  v2 9333905a4d37  changed
+  index.json   v1 ca57913a6d65  v2 ca57913a6d65  same
+  route.py     v1 15f596334ce6  v2 15f596334ce6  same
+  config.json  v1 c3605a0d4348  v2 6caf6d36128c  changed
+  bundle id v1 6755363423ee  v2 714f1ed512f4
+  blobs stored: 7 for 10 parts
+
+Part 2  Deploy, release, roll back
+  v1                 auto 11/123 = 0.089, wrong auto 0, auto accuracy 1.0000, behavior digest e4947862f11c
+  v2                 auto 102/123 = 0.829, wrong auto 67, auto accuracy 0.3431, behavior digest 6521ec0c1fa3
+  v1 after rollback  auto 11/123 = 0.089, wrong auto 0, auto accuracy 1.0000, behavior digest e4947862f11c
+  rollback: mismatched files 0; behavior equal to v1: True
+  partial rollback (model only): mismatched files 2 ['config.json', 'prompt.txt']; behavior equal to v1: False; equal to v2: True; wrong auto 67
+
+Offline evaluation (same templates) against online tickets (new templates)
+  v1 offline: auto 89/99 = 0.899, wrong auto 0, auto accuracy 1.0000
+  v2 offline: auto 99/99 = 1.000, wrong auto 0, auto accuracy 1.0000
+
+Part 3  Rebuild from the recipe
+  rebuilt v1 id 6755363423ee; identical: True
+  word counts as JSON, three processes (PYTHONHASHSEED 1, 2, 3):
+    seed 1: unsorted 4c27b94f644b  sorted b6fc0cc568a9
+    seed 2: unsorted 067c58e94f58  sorted b6fc0cc568a9
+    seed 3: unsorted 14bee20eeb58  sorted b6fc0cc568a9
+  distinct unsorted digests 3; distinct sorted digests 1
+
+Part 4  P1 release pipeline: offline gate, canary, automatic rollback
+  offline gate for the candidate: wrong automatic routings 0 -> pass True
+  day 1: base 0/1900 sent back, canary 50/100 sent back, mixture likelihood ratio 6.71
+  day 2: base 0/3800 sent back, canary 104/200 sent back, mixture likelihood ratio 2.98e+03
+  stop on day 2; rollback verified against the base manifest: True
+  same day-1 counts with mixing standard deviation 0.1: likelihood ratio 1.05e+17

@@ -1,0 +1,24 @@
+rows 13, errors 0
+kinds: binding law 5, binding regulation 3, executive order 1, planned law 1, policy 1, regulator opinion 1, treaty 1
+binding: 8
+check on 2026-12-21: stale rows 0
+check on 2027-01-20: stale rows 0
+check on 2027-01-21: stale rows 13
+check on 2027-03-01: stale rows 13
+broken copy: row 3: checked is not an ISO date; row 5: missing ledger
+
+| Region | Instrument | Kind | Status | Key date |
+|:---|:---|:---|:---|:---|
+| China | Interim Measures for Generative AI Services | binding regulation | in force | 2023-08-15 |
+| China | Measures for Labeling AI-Generated Content | binding regulation | in force | 2025-09-01 |
+| China | Cybersecurity Law as amended (AI clause) | binding law | in force | 2026-01-01 |
+| China | comprehensive AI law | planned law | on the State Council 2026 plan (reported 12 May 2026); no official draft published | 2026-05-12 |
+| China | Interim Measures for Anthropomorphic AI Interactive Services | binding regulation | in force | 2026-07-15 |
+| Council of Europe | Framework Convention on AI (CETS No. 225) | treaty | not in force; EU ratified 15 May 2026; needs five ratifications incl. three member states | 2024-09-05 |
+| EU | AI Act, Regulation (EU) 2024/1689 as amended by Regulation (EU) 2026/1744 | binding law | in force; staged application to 2 August 2028 | 2024-08-01 |
+| EU | EDPB Opinion 28/2024 on AI models and personal data | regulator opinion | adopted | 2024-12-17 |
+| UK | no AI statute; Hope for Britain plan (policy) | policy | plan creates no legal obligations; no government AI bill introduced as of the check | 2026-12-17 |
+| US (California) | SB 53, Transparency in Frontier AI Act | binding law | in force | 2026-01-01 |
+| US (Colorado) | SB 26-189, automated decision-making technology | binding law | signed 14 May 2026; replaces SB 24-205; applies from 1 January 2027 | 2027-01-01 |
+| US (Texas) | HB 149, Texas Responsible AI Governance Act | binding law | in force | 2026-01-01 |
+| US (federal) | Executive Order 14365, Ensuring a National Policy Framework for AI | executive order | in effect; no federal preemption statute | 2025-12-11 |

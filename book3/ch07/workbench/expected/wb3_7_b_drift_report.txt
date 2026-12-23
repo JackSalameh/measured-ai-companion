@@ -1,0 +1,55 @@
+IMS test 2: 982 records, 2004.02.12.10.32.39 to 2004.02.19.06.02.39; reference (0, 150), check (150, 300), monitoring from 300
+  bearing 1 RMS: reference mean 0.07742 g, SD 0.00118 g; lag-1 autocorrelation of the standardized reference 0.339
+
+Part 1: one-sided CUSUM, k = 0.5
+  in-control ARL, independent normal values (simulation, 2,000 runs): h 4: 338.9; h 5: 938.5   (NIST table: 336 and 930)
+  in-control ARL, moving-block bootstrap of records 0-149 (blocks of 12, 2,000 runs, cap 20,000):
+   h 4: 62; h 5: 88; h 8: 198; h 10: 368; h 12: 585; h 13: 715; h 14: 920; h 15: 1195; h 16: 1536
+  smallest h on the grid with ARL >= one week (1008 records): h = 15
+  indicator    h  alarms 150-299  first alarm from 300   time
+  rms_b1       5               0                   512   23:52 on 15 February 2004
+  rms_b1      15               0                   533   03:22 on 16 February 2004
+  rms_b2       5               0                   704   07:52 on 17 February 2004
+  rms_b2      15               0                   709   08:42 on 17 February 2004
+  rms_b3       5               0                   870   11:32 on 18 February 2004
+  rms_b3      15               0                   879   13:02 on 18 February 2004
+  rms_b4       5               0                   538   04:12 on 16 February 2004
+  rms_b4      15               0                   561   08:02 on 16 February 2004
+  kurt_b1      5               0                   617   17:22 on 16 February 2004
+  kurt_b1     15               0                   631   19:42 on 16 February 2004
+  standardized bearing-1 RMS, records 150-299: mean -0.27, SD 0.80 (reference: 0 and 1)
+  standardized bearing-1 RMS, records 300-449: mean -0.29, SD 0.85 (reference: 0 and 1)
+  chapter 6 onset rule (6-record mean above mean + 6 SD of records 0-299): record 539, 04:22 on 16 February 2004
+
+Part 2: two-sample Kolmogorov-Smirnov, windows of 36 records (6 hours) against records 0-149, bearing 1 RMS
+  windows starting at records 150-294 (healthy): p-values 0.140, 0.102, 0.091, 0.689, 0.649
+  smallest p-value before record 500: 0.0014 at record 402
+  first window with p < 0.001: records 510 to 545 (05:22 on 16 February 2004 at its end)
+  windows tested: 23
+  statistic D of the healthy windows: 0.208, 0.220, 0.224, 0.127, 0.131; at record 402: 0.344; at record 510: 0.494
+  same windows, asymptotic p-value with Stephens' correction (MATLAB kstest2): 0.143, 0.104, 0.092, 0.711, 0.670
+
+Part 3: split conformal intervals (alpha 0.2) for the forecasts of chapter 6, against its type-7 empirical intervals
+  method     conformal  type 7  width ratio   (12 series x 10 origins x 24 steps = 2,880 values)
+  snaive         0.797   0.678        1.255
+  hw_h24         0.810   0.693        1.235
+  ar24           0.802   0.664        1.276
+  conformal ranks: n = 10 errors -> rank 9; n = 19 -> rank 16
+  bearing 1, naive forecast one hour ahead: coverage before the onset 0.775 (120 values), after 0.454 (438 values); mean width 0.0036 g before, 0.0054 g after
+
+Part 4: facts for the report (expected/facts7.json)
+  machine: IMS test rig, bearing 1 (Rexnord ZA-2115, 2,000 rpm, 6,000 lb radial load)
+  test_start: 10:32 on 12 February 2004
+  last_record: 06:02 on 19 February 2004
+  indicator: RMS of the bearing-1 accelerometer, one value every 10 minutes
+  reference_rms_g: 0.0774
+  alarm_time: 03:22 on 16 February 2004
+  alarm_rms_g: 0.0843
+  false_alarm_design: about one false alarm per 8.3 days
+  lead_time_hours: 74.7
+  max_rms_g: 0.7250
+  max_rms_time: 05:42 on 19 February 2004
+  other_bearings_alarm: bearing 2 at 08:42 on 17 February 2004, bearing 3 at 13:02 on 18 February 2004, bearing 4 at 08:02 on 16 February 2004
+  interval_coverage_before: 0.78
+  interval_coverage_after: 0.45
+  finding: outer race failure of bearing 1 at the end of the test (data set readme)

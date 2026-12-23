@@ -1,0 +1,30 @@
+Use: sell P2 as a monitoring product to customers (commercial=True, distribute=True, modify=True)
+  C1   code   Apache-2.0        obligation
+         - keep the license and attribution notices
+  C2   code   GPL-3.0-or-later  conflict
+         - keep the license and attribution notices
+         - a closed product cannot ship copyleft code: the combined work would have to be released under this license
+  C3   code   GPL-2.0-only      conflict
+         - keep the license and attribution notices
+         - a closed product cannot ship copyleft code: the combined work would have to be released under this license
+         - GPL-2.0-only cannot be combined with Apache-2.0 (C1)
+  C4   model  OpenRAIL-M        obligation
+         - keep the license and attribution notices
+         - the use restrictions bind this use and pass to every downstream user
+  C5   model  CUSTOM            review
+         - custom terms: read them against the use
+  C6   data   NONE              review
+         - no license stated: find the owner's terms or ask before relying on it
+  C7   data   CC-BY-NC-4.0      conflict
+         - noncommercial license under a commercial use
+  C8   data   CC-BY-SA-4.0      obligation
+         - keep the license and attribution notices
+         - adaptations shared under the same or a compatible license
+  C9   data   CC-BY-4.0         obligation
+         - keep the license and attribution notices
+  C10  code   MIT               obligation
+         - keep the license and attribution notices
+summary: ok 0, obligation 5, review 2, conflict 3
+non-commercial research: ok 7, obligation 1, review 2, conflict 0
+research aimed at the product: ok 6, obligation 1, review 3, conflict 0
+after fixes: ok 0, obligation 7, review 2, conflict 0

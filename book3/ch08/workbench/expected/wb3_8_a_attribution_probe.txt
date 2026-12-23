@@ -1,0 +1,41 @@
+WB3.8-a: network trained at 0 hp (seed 711); 60 test segments at 0 hp, 20 per fault location; target = the logit of the true class
+  the network classifies 59 of 60 of them correctly
+
+Part 1: completeness of integrated gradients (zero baseline = the mean of a standardized segment)
+  baseline logits (inner race, ball, outer race): 0.010, -0.018, 0.006
+  m =  16 steps: relative error |sum of attributions - (F(x) - F(0))| / |F(x) - F(0)|: median 0.0136, largest 0.0282
+  m =  64 steps: relative error |sum of attributions - (F(x) - F(0))| / |F(x) - F(0)|: median 0.0020, largest 0.0122
+  m = 256 steps: relative error |sum of attributions - (F(x) - F(0))| / |F(x) - F(0)|: median 0.0003, largest 0.0019
+
+Part 2: cascading randomization (Adebayo et al. 2018); mean Spearman correlation over the 60 segments
+  network                           method                 vs trained map     SD  vs |input|  signed vs trained
+  trained (acc 0.98)                integrated gradients            1.000  0.000       0.659              1.000
+  trained (acc 0.98)                gradient x input                1.000  0.000       0.657              1.000
+  trained (acc 0.98)                gradient                        1.000  0.000      -0.034              1.000
+  dense layer random (acc 0.33)     integrated gradients            0.700  0.115       0.671             -0.009
+  dense layer random (acc 0.33)     gradient x input                0.698  0.114       0.670             -0.013
+  dense layer random (acc 0.33)     gradient                        0.478  0.222      -0.016             -0.001
+  dense + conv 2 random (acc 0.33)  integrated gradients            0.574  0.045       0.677              0.185
+  dense + conv 2 random (acc 0.33)  gradient x input                0.572  0.043       0.676              0.178
+  dense + conv 2 random (acc 0.33)  gradient                        0.181  0.043      -0.001              0.203
+  all layers random (acc 0.33)      integrated gradients            0.554  0.045       0.684             -0.012
+  all layers random (acc 0.33)      gradient x input                0.553  0.044       0.684             -0.012
+  all layers random (acc 0.33)      gradient                        0.135  0.029       0.012             -0.025
+
+Part 3: deletion test. Set the q% most-attributed samples to 0 (the baseline) and re-score
+  target logit before deletion: mean 3.253
+     q       by |IG|     by |grad|        by |x|        random   accuracy after (IG, grad, |x|, random)
+    2%         0.914         0.269         0.506         0.074   0.83, 0.95, 0.93, 0.98
+    5%         1.531         0.604         1.052         0.189   0.75, 0.88, 0.82, 0.98
+   10%         1.978         1.086         1.643         0.308   0.62, 0.80, 0.70, 0.98
+   20%         2.470         1.732         2.285         0.726   0.55, 0.73, 0.47, 0.92
+
+Part 4: linear probes on the 16 pooled features; train on the fit pool, test on the test pool (all loads)
+  task                                     majority  trained net  random net   (test accuracy; train accuracy in brackets)
+  fault location (3 classes)                  0.363    0.932 [0.955]   0.816 [0.849]
+  load (4 classes)                            0.250    0.338 [0.356]   0.360 [0.404]
+  control: random class per record (4)        0.317    0.498 [0.510]   0.502 [0.513]
+  selectivity for load, trained network (load accuracy minus control accuracy): -0.160
+  selectivity for load, random network (load accuracy minus control accuracy): -0.142
+  ten control draws (seeds 8103-8112), trained network:
+    control accuracy 0.432 to 0.539 (mean 0.494); selectivity for load -0.200 to -0.093

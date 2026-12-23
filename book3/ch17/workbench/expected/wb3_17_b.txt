@@ -1,0 +1,19 @@
+WB3.17-b  Portability test: one application, three recorded providers
+  task            check: claude / local-q4_k_m / local-q8_0
+  T1-extract      pass / fail / fail
+  T2-classify     pass / fail / fail
+  T3-arithmetic   pass / fail / fail
+  T4-translate    human / human / human
+  T5-summarize    human / fail / human
+  contract items (claude / q4 / q8):
+    T1-extract      JSON parses as sent          yes / no / no
+    T1-extract      total is a number            yes / no / yes
+    T1-extract      date is YYYY-MM-DD           yes / yes / no
+    T1-extract      token counts reported        no / yes / yes
+    T1-extract      latency reported             no / yes / yes
+    T2-classify     label in the allowed set     yes / yes / yes
+    T3-arithmetic   answer is a bare number      yes / yes / yes
+  content items that change when claude is swapped for local-q4_k_m: 2 of 5 (usage fields not counted: the vendor recording, made in an agent session, has none)
+  automatic checks that change: 4 of 5 (T1-extract, T2-classify, T3-arithmetic, T5-summarize)
+  q4_k_m to q8_0 (same model, other quantization): 2 content items and 1 checks change (T5-summarize)
+  model identifiers: claude-opus-5-5; qwen2.5-0.5b-instruct-q4_k_m.gguf; qwen2.5-0.5b-instruct-q8_0.gguf

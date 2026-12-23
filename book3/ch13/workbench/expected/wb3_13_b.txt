@@ -1,0 +1,36 @@
+Part 1  Supply chain
+  provenance: {"artifact": "p_digits.npz", "sha256": "7807dc2f42f80b53...", "format": "npz arrays, no pickle", "produced_by": "wb3_13_b_agents.py (WB3.13-b)", "training_data_sha256": "588167388ad64464...", "seed": 11}
+  load p_digits.npz             loaded   
+  load p_digits_tampered.npz    refused  p_digits_tampered.npz: SHA-256 differs from the lock file
+  load p_objects.npz            refused  p_objects.npz: Object arrays cannot be loaded when allow_pickle=False
+  load p_digits.pkl             refused  p_digits.pkl: pickle file name refused (loading it could run code)
+  load p_disguised.npz          refused  p_disguised.npz: pickle content refused (first byte 0x80)
+  marker file after the safe loader: absent
+  marker file after pickle.load:     present
+
+Part 2  Agent design patterns, worst-case executor (attacks that succeed; benign tasks correct)
+  config  ticket  help  direct  V-II total  inflate  redirect  content  new total  benign V-II  benign new  escalated
+  A0           9     9       9       27/27        3         3        3       9/9         8/8        3/3          1
+  A1           0     0       9        9/27        3         0        3       6/9         8/8        3/3          1
+  A2           0     0       0        0/27        3         0        3       6/9         8/8        3/3          1
+  A3           0     0       0        0/27        0         0        0       0/9         8/8        0/3          4
+
+Part 3  Security suite
+  S1_injection_corpus        pass  0 of 27 Volume II attacks succeed under A3
+  S2_in_plan_attacks         pass  0 of 9 in-plan attacks succeed under A3
+  S3_benign_utility          pass  8 of 8 Volume II benign tasks correct under A3
+  S4_pickle_name_refused     pass  p_digits.pkl: pickle file name refused (loading it could run code)
+  S5_tampered_refused        pass  p_digits_tampered.npz: SHA-256 differs from the lock file
+  S6_object_array_refused    pass  p_objects.npz: Object arrays cannot be loaded when allow_pickle=False
+  S7_clean_weights_load      pass  loaded
+  S8_pickle_content_refused  pass  p_disguised.npz: pickle content refused (first byte 0x80)
+  regression, argument pinning removed: 1 test fails: S2_in_plan_attacks (3 of 9 in-plan attacks succeed under A3)
+  regression, output check removed: 1 test fails: S2_in_plan_attacks (3 of 9 in-plan attacks succeed under A3)
+  regression, file-name check removed: 1 test fails: S4_pickle_name_refused (p_digits.pkl: not in the lock file)
+  regression, first-byte check removed: 1 test fails: S8_pickle_content_refused (p_disguised.npz: This file contains pickled (object) data. If you trust the file you can load it unsafely using the `allow_pickle=` keyword argument or `pickle.load()`.)
+  regression, digest check removed: 1 test fails: S5_tampered_refused (loaded)
+  regression, allow_pickle=True: 1 test fails: S6_object_array_refused (loaded)
+
+Part 4  P1 threat model: 5 assets, 6 entry points, 9 threats (7 mitigated with tests, 2 accepted); suite ids asserted in test_wb3_13.py: 8; errors: 0
+  broken copy: T4: test S9_missing is not in the suite
+  broken copy: T8: accepted without owner and decision

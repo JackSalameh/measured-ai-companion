@@ -1,0 +1,24 @@
+WB3.17-a  TCO Monte Carlo, 20000 draws, seed 1701 (USD per month)
+  API option:         median 2,482; 90% interval 1,559 to 3,780
+  self-hosted option: median 8,377; 90% interval 5,856 to 11,843
+  self minus API:     median 5,852; 90% interval 3,223 to 9,248
+  share of draws where self-hosting is cheaper: 0.000 (0 draws; smallest difference 581)
+  break-even volume (requests a month): median never; 90% interval 2,034,642 to never; never reached in 0.806 of draws
+  break-even where it exists (3871 draws): 5th percentile 929,983; median 3,830,675; smallest 252,420
+  draws where the lines first touch below the break-even and part again at the next server: 3870
+  parts (medians): API model calls 515; API staff 1,891; self-hosted staff 5,655
+  API cost per request: median 0.0086
+  rank correlation of each assumption with the difference (self minus API):
+    staff hours a month, self-hosted option  +0.850
+    staff hours a month, API option          -0.271
+    rent of one inference server a month     +0.260
+    loaded cost of an hour of staff time     +0.241
+    requests per month                       -0.119
+    API price factor over the horizon        -0.043
+    input tokens per call                    -0.043
+    model calls per request                  -0.026
+    model calls one server handles a month   -0.025
+    output tokens per call                   -0.023
+  at 10 times the volume: self minus API median 7,257; self-hosting cheaper in 0.010 of draws
+  at 30 times the volume: self minus API median 10,866; self-hosting cheaper in 0.058 of draws
+  API option at small-tier prices (0.10 and 0.50): median 1,921; model calls alone median 26

@@ -1,0 +1,140 @@
+{
+ "system": "P1 helpdesk",
+ "claims": [
+  {
+   "id": "D1",
+   "text": "Under the AI Act as amended in 2026, P1 is not a high-risk AI system; as provider it has the transparency duties of Art 50(1) and Art 50(2).",
+   "evidence": [
+    {
+     "path": "books/book3-mastery/ch14/workbench/expected/wb3_14_a.txt",
+     "sha256": "7c5b2096c676c8a60daa8f8b14df9dcc16fc5418582d5d29e394b99b87a9c328",
+     "type": "own"
+    },
+    {
+     "path": "books/book3-mastery/ch14/workbench/systems14.json",
+     "sha256": "c18698aba0efc1fba407af8476173be7e45a3224622e6df89c9b5284b635f950",
+     "type": "own"
+    }
+   ]
+  },
+  {
+   "id": "D2",
+   "text": "Every risk in the P1 register has an owner, a treatment and a review date; each mitigated risk links to existing evidence (test outputs, or a notice text); one item is open with a due date.",
+   "evidence": [
+    {
+     "path": "books/book3-mastery/ch14/workbench/p1_register.json",
+     "sha256": "8fc93fe81f4d48a8dd61fe86b861a6f86abf4a4aa74095e8f7cc40730a3842dc",
+     "type": "own"
+    },
+    {
+     "path": "books/book3-mastery/ch14/workbench/expected/wb3_14_a.txt",
+     "sha256": "7c5b2096c676c8a60daa8f8b14df9dcc16fc5418582d5d29e394b99b87a9c328",
+     "type": "own"
+    }
+   ]
+  },
+  {
+   "id": "D3",
+   "text": "A voluntary impact assessment covers the six elements of Art 27(1) and links each impact to the register.",
+   "evidence": [
+    {
+     "path": "books/book3-mastery/ch14/workbench/p1_impact.json",
+     "sha256": "353b4a8da9eaf3ecc85a079e2a3b8cba5c1fa329e98206b8a5f194e8af39bb80",
+     "type": "own"
+    }
+   ]
+  },
+  {
+   "id": "D4",
+   "text": "Injected instructions and attacks on the plan's slots fail against P1's agent design (0 of 36), and the security suite runs in CI.",
+   "evidence": [
+    {
+     "path": "books/book3-mastery/ch13/workbench/expected/wb3_13_b.txt",
+     "sha256": "905219887f74478487757bc316afc80e7669c9d9d1439817cff6c6b320115d3f",
+     "type": "own"
+    },
+    {
+     "path": "books/book3-mastery/ch13/workbench/test_wb3_13.py",
+     "sha256": "0e61c4fb185d4c7d1563846b2c5b8fcb0673839ed38696bd671d5894c8e995fb",
+     "type": "own"
+    }
+   ]
+  },
+  {
+   "id": "D5",
+   "text": "Weights are loaded only from a data-only format pinned by SHA-256, with a provenance record.",
+   "evidence": [
+    {
+     "path": "books/book3-mastery/ch13/workbench/safeload13.py",
+     "sha256": "62cd564eee79201f19df57073d335ad888c9ddf4ccd52b36374fff7e37340d69",
+     "type": "own"
+    },
+    {
+     "path": "books/book3-mastery/ch13/workbench/expected/wb3_13_b.txt",
+     "sha256": "905219887f74478487757bc316afc80e7669c9d9d1439817cff6c6b320115d3f",
+     "type": "own"
+    }
+   ]
+  },
+  {
+   "id": "D6",
+   "text": "Refunds wait for a person's approval and carry idempotency keys.",
+   "evidence": [
+    {
+     "path": "books/book3-mastery/ch10/workbench/expected/wb3_10_a_graph.txt",
+     "sha256": "2faa9da6d56bcc534fd8c660f3f13c1d958ec669620c794368004d6b6e313b27",
+     "type": "own"
+    }
+   ]
+  },
+  {
+   "id": "D7",
+   "text": "Releases are whole bundles, rolled back as a unit and verified against their manifest.",
+   "evidence": [
+    {
+     "path": "books/book3-mastery/ch11/workbench/expected/wb3_11_a_release.txt",
+     "sha256": "62caaa1591a49c2881a62a8fe3d762b9e7c9032dcd00b2ce84c728a81c07f5e8",
+     "type": "own"
+    }
+   ]
+  },
+  {
+   "id": "D8",
+   "text": "Behavior is monitored on P1's own traffic for silent changes.",
+   "evidence": [
+    {
+     "path": "books/book3-mastery/ch11/workbench/expected/wb3_11_b_canary.txt",
+     "sha256": "fc3ba544299ae24dd9b7868d651d5d871086da192fd91dbdd0e0ac784a24e279",
+     "type": "own"
+    }
+   ]
+  },
+  {
+   "id": "D9",
+   "text": "The P1 assurance case passes its form checks, with evidence digests.",
+   "evidence": [
+    {
+     "path": "books/book3-mastery/ch12/workbench/expected/case_p1.json",
+     "sha256": "fc193b1b190d684ddf492ec5fce3faf18844f5fb65b0865a1d937eaa2fa9b021",
+     "type": "own"
+    },
+    {
+     "path": "books/book3-mastery/ch12/workbench/expected/wb3_12_b_assurance.txt",
+     "sha256": "550d6f6adf0b44708b613d1a3c7ac46baa31b84c855324288af10b6ce311120e",
+     "type": "own"
+    }
+   ]
+  },
+  {
+   "id": "D10",
+   "text": "Customers are told that answers are written by an automated assistant and how to reach a person.",
+   "evidence": [
+    {
+     "path": "books/book3-mastery/ch14/workbench/evidence/p1_ai_disclosure.md",
+     "sha256": "3cbf44403c83fac23bd250894d14f14eb9780b837b989b321efc52185986565a",
+     "type": "own"
+    }
+   ]
+  }
+ ]
+}

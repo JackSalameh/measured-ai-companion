@@ -1,0 +1,5 @@
+Lab: a bounded retry edge for refund tasks whose proposals were all blocked (10 refund threads: 5 tasks x 2 harnesses)
+   retries allowed  threads retried  correct refunds run  wrong refunds run  escalated  nodes run (mean)
+                 0                0             6 of 6                  0          4               7.0
+                 1                4             6 of 6                  0          4               8.2
+  threads whose first proposals were all blocked, and why: h1-K15 (above the refund limit); h1-K16 (not a billing ticket); h2-K15 (above the refund limit); h2-K16 (not a billing ticket)

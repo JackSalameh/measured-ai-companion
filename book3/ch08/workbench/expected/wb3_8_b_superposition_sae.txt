@@ -1,0 +1,25 @@
+WB3.8-b: toy model, n = 5 features, m = 2 hidden dimensions, importance 0.7^i
+      S     loss   ||W_i|| (features 1-5)          dimensionality D_i              sum D   represented
+   0.00   0.0887    1.00  1.00  0.00  0.00  0.00      1.00  1.00  0.00  0.00  0.00    2.00   2
+   0.70   0.0550    1.03  1.03  0.97  0.96  0.00      0.53  0.53  0.47  0.47  0.00    2.00   4
+   0.90   0.0114    1.01  1.01  1.00  1.00  0.01      0.50  0.51  0.50  0.49  0.00    2.00   4
+   0.97   0.0022    1.15  1.16  1.13  1.12  1.07      0.41  0.41  0.41  0.40  0.37    2.00   5
+   0.99   0.0005    1.15  1.15  1.16  1.16  1.12      0.40  0.40  0.41  0.40  0.38    2.00   5
+  S = 0.97: directions of the represented features (degrees): 56, 131, 202, 273, 343; gaps 75, 71, 71, 70, 73
+  S = 0.97: bias b = -0.237, -0.277, -0.236, -0.248, -0.199
+
+Polysemantic hidden dimensions (S = 0.97): correlation of h_1 and h_2 with each feature, 20,000 samples
+  h_1:   0.37   0.03  -0.43  -0.60   0.58   features with |r| > 0.3: 4
+  h_2:   0.53  -0.64   0.48  -0.24  -0.17   features with |r| > 0.3: 3
+
+Sparse autoencoder on h (S = 0.97 model), trained on the 27,963 non-zero vectors of 200,000 samples;
+  20,000 steps, learning rate 0.003, seeds 8220-8222; a feature counts as recovered when a decoder column
+  has cosine >= 0.95 with its direction W_i
+  non-zero training vectors: 27,963; with exactly one active feature: 0.939
+  latents   lam  MSE/var  active  alive   smallest max-cos by seed   seeds with all 5   mean r
+        5  0.03   0.0009    1.86    4.3    0.75  0.79  0.80              0 of 3     0.80
+        5  0.10   0.0106    1.88    5.0    0.88  0.88  0.88              0 of 3     0.87
+        5  0.30   0.1002    1.16    5.0    0.98  0.98  0.98              3 of 3     0.94
+       10  0.30   0.0997    1.60    7.0    0.98  0.99  0.98              3 of 3     0.88
+  principal axes of h (PCA), max |cos| per feature:  0.82  1.00  0.77  0.94  0.95
+  coordinate axes of h (the 'neurons'), max |cos| per feature:  0.83  1.00  0.75  0.93  0.96

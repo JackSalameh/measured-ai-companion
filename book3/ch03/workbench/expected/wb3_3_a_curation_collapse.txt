@@ -1,0 +1,42 @@
+Part 1. Curating the helpdesk tickets
+tickets 618; distinct texts 294; distinct templates after masking numbers 50
+exact deduplication removes 324 tickets; masking numbers and case merges 244 more texts
+most repeated template: 'the discount code did not apply to order #' (33 tickets)
+pairs of distinct templates with word overlap (Jaccard) >= 0.8: 0
+evaluation tickets whose exact text occurs in training: 117 (34 distinct texts)
+training period 406 tickets, evaluation period 212 tickets
+evaluation tickets whose template occurs in training: 206 (97.2%)
+evaluation tickets left after exact-template decontamination: 6
+  of those, near duplicates of a training template at word overlap >= 0.8: 0
+  of those, near duplicates of a training template at word overlap >= 0.7: 6
+templates of the remaining tickets: can i get a receipt for may; how long does delivery to norway take; i cannot sign in since june; i cannot sign in since may; why was i billed in may
+template families at word overlap >= 0.7: 32
+curated split (exact duplicates removed, whole families held out): training 225 texts, evaluation 69 texts in 4 families; largest word overlap across the split 0.33
+queues of the held-out texts: billing 63, shipping 6
+stratified by queue: training 215 texts, evaluation 79 texts in 13 families; largest word overlap across the split 0.33
+queues of the held-out texts: billing 30, login 11, other 14, shipping 24
+held-out share of each queue: billing 30/128 (23%), login 11/33 (33%), other 14/19 (74%), shipping 24/114 (21%); overall 79/294 (26.9%)
+queues in the evaluation period: billing 65, login 46, other 32, shipping 69
+check against the Volume II evaluation set (36 questions): templates with word overlap >= 0.5: 0; largest overlap 0.45
+
+Part 2. Collapse of a Gaussian refitted on its own samples (Shumailov et al. 2024)
+100 runs, 100 samples per generation, unbiased mean and variance refitted each generation
+theory: E[log of the variance ratio per generation] = psi(99/2) + log(2/99) = -0.010135
+generation   own samples: mean var   median var   geometric mean   theory exp(n*drift)   10% real data: median var
+         0                  1.0000       1.0000           1.0000                1.0000                      1.0000
+        10                  1.0248       0.9109           0.9276                0.9036                      0.9686
+        50                  1.0167       0.4792           0.5718                0.6024                      0.9746
+       100                  0.9098       0.3967           0.3721                0.3629                      0.9794
+       200                  0.6445       0.1301           0.1414                0.1317                      0.9953
+       500                  0.3373       0.0068           0.0066                0.0063                      1.0014
+runs whose variance fell below 0.1 by generation 500: 80 of 100
+
+Part 3. Loss of the tails in a discrete distribution refitted on its own samples
+1000 values, Zipf frequencies; each generation draws 2000 samples and refits the frequencies
+generation   values with nonzero probability   true mass of those values   original mass of the 900 rarest kept
+         0                              1000                       1.000                                  0.307
+         1                               514                       0.871                                  0.179
+         2                               393                       0.814                                  0.134
+         5                               254                       0.734                                  0.088
+        10                               170                       0.669                                  0.055
+        20                                99                       0.598                                  0.026

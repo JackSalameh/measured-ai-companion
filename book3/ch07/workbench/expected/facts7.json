@@ -1,0 +1,17 @@
+{
+ "machine": "IMS test rig, bearing 1 (Rexnord ZA-2115, 2,000 rpm, 6,000 lb radial load)",
+ "test_start": "10:32 on 12 February 2004",
+ "last_record": "06:02 on 19 February 2004",
+ "indicator": "RMS of the bearing-1 accelerometer, one value every 10 minutes",
+ "reference_rms_g": "0.0774",
+ "alarm_time": "03:22 on 16 February 2004",
+ "alarm_rms_g": "0.0843",
+ "false_alarm_design": "about one false alarm per 8.3 days",
+ "lead_time_hours": "74.7",
+ "max_rms_g": "0.7250",
+ "max_rms_time": "05:42 on 19 February 2004",
+ "other_bearings_alarm": "bearing 2 at 08:42 on 17 February 2004, bearing 3 at 13:02 on 18 February 2004, bearing 4 at 08:02 on 16 February 2004",
+ "interval_coverage_before": "0.78",
+ "interval_coverage_after": "0.45",
+ "finding": "outer race failure of bearing 1 at the end of the test (data set readme)"
+}

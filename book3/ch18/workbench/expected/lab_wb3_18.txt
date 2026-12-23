@@ -1,0 +1,7 @@
+(risks read from chapter 14's register: 10)
+Own-portfolio review: P1 Helpdesk Assistant as built in Volumes I to III
+  C03 fail     major  Is the evaluation set frozen and large enough for the smallest difference that matters, with an interval reported?  [ch 12]
+  C04 missing  minor  Are items that share a source (template, customer, document) counted as clusters?  [ch 12]
+  C17 fail     major  Are decisions and outputs kept in a record that shows tampering?  [PR-14; ch 16]
+  C20 missing  minor  Do the owner, evaluator, operator and keeper of records each have a named holder?  [ch 17]
+  passed 16 of 20; open major items 2 (C03, C17); verdict: do not approve yet

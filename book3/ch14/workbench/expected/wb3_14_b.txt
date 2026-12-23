@@ -1,0 +1,18 @@
+Part 1  P1 governance dossier: 10 claims, 13 evidence files, errors 0
+  D1   2 file(s)  Under the AI Act as amended in 2026, P1 is not a high-risk AI system; as provider it has
+  D2   2 file(s)  Every risk in the P1 register has an owner, a treatment and a review date; each mitigate
+  D3   1 file(s)  A voluntary impact assessment covers the six elements of Art 27(1) and links each impact
+  D4   2 file(s)  Injected instructions and attacks on the plan's slots fail against P1's agent design (0 
+  D5   2 file(s)  Weights are loaded only from a data-only format pinned by SHA-256, with a provenance rec
+  D6   1 file(s)  Refunds wait for a person's approval and carry idempotency keys.
+  D7   1 file(s)  Releases are whole bundles, rolled back as a unit and verified against their manifest.
+  D8   1 file(s)  Behavior is monitored on P1's own traffic for silent changes.
+  D9   2 file(s)  The P1 assurance case passes its form checks, with evidence digests.
+  D10  1 file(s)  Customers are told that answers are written by an automated assistant and how to reach a
+
+Part 2  A broken copy
+  D10: evidence books/book3-mastery/ch14/workbench/evidence/p1_notice_v2.md does not exist
+  D11: compliance claim without an outside attestation: 'P1 complies with ISO/IEC 42001.'
+  D12: evidence books/book3-mastery/ch14/workbench/out/note_for_dossier.md changed since the dossier was assembled
+  D13: claim has no evidence
+  with a file marked as an outside attestation, D11 passes the checker: errors 0 (the checker sees the label, not whether a certification body issued it)

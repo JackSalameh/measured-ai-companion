@@ -1,0 +1,30 @@
+Part 1. Reward models fitted on 2,000 preference pairs
+reference policy: mean length 3.405, share correct 0.400, expected true reward 0.3231
+distinct responses seen in the pairs: 19 of 40; labels that agree with the true ranking: 75.0%
+answers in the pairs: 94.8% of length 6 or less, longest 10
+linear reward model: weight on correctness 2.0579, weight on length 0.1959
+pairwise accuracy on the training pairs: linear 75.3%, tabular 75.2%
+
+Part 2. DPO trained on the pairs against the KL-penalized optimum of the tabular reward
+beta = 0.5; largest difference in probability between the two policies: 5.65e-09
+DPO policy: KL to reference 0.9380, true reward 1.6621, share correct 0.968, mean length 4.090
+
+Part 3. Optimizing against the linear proxy: proxy and true reward against KL
+beta      KL      proxy reward   true reward   mean length
+ 10.000   0.006        1.6044        0.4355        3.460
+  3.162   0.058        1.8564        0.6826        3.583
+  1.000   0.470        2.5101        1.3161        3.997
+  0.316   1.585        3.1330        1.7924        5.512
+  0.100   8.481        4.1804        0.6310       10.835
+  0.032  37.576        5.9491       -7.6187       19.865
+  0.010  38.544        5.9756       -7.8000       20.000
+  0.251   2.033        3.2585        1.8024        6.134  <- best true reward
+best response under the true reward: correct, length 6, reward 2.000
+
+Part 4. A verifier that checks only correctness (reward = c)
+beta      KL      share correct   true reward   mean length
+ 10.000   0.001          0.424        0.3716        3.405
+  1.000   0.121          0.644        0.8120        3.405
+  0.300   0.695          0.949        1.4216        3.405
+  0.100   0.916          1.000        1.5230        3.405
+  0.030   0.916          1.000        1.5231        3.405

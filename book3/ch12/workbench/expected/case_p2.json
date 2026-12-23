@@ -1,0 +1,74 @@
+{
+ "id": "P2",
+ "top": "G1",
+ "nodes": [
+  {
+   "id": "G1",
+   "type": "goal",
+   "text": "The bearing-1 RMS monitor warns at least a day before failure with no more than about one false alarm a week",
+   "supportedBy": [
+    "G2",
+    "G3"
+   ],
+   "inContextOf": [
+    "C1",
+    "A1"
+   ]
+  },
+  {
+   "id": "C1",
+   "type": "context",
+   "text": "IMS test 2 rig, bearing 1, one RMS value every 10 minutes; CUSUM with h = 15 on standardized RMS"
+  },
+  {
+   "id": "A1",
+   "type": "assumption",
+   "text": "Records 0 to 149 represent normal running of this machine"
+  },
+  {
+   "id": "G2",
+   "type": "goal",
+   "text": "The false-alarm rate is about one per week or less",
+   "supportedBy": [
+    "Sn1"
+   ]
+  },
+  {
+   "id": "G3",
+   "type": "goal",
+   "text": "The alarm comes at least a day before failure",
+   "supportedBy": [
+    "Sn2"
+   ]
+  },
+  {
+   "id": "Sn1",
+   "type": "solution",
+   "text": "Moving-block bootstrap run lengths of the CUSUM (chapter 7, Part 1)",
+   "evidence": {
+    "path": "books/book3-mastery/ch07/workbench/expected/wb3_7_b_drift_report.txt",
+    "sha256": "c7c37dbc90a9dae0b28547fafd7c83236fcf4b525aa6fe483270105ff0321874",
+    "script": "books/book3-mastery/ch07/workbench/wb3_7_b_drift_report.py"
+   }
+  },
+  {
+   "id": "Sn2",
+   "type": "solution",
+   "text": "Alarm time and lead time on IMS test 2 (chapter 7, Part 4)",
+   "evidence": {
+    "path": "books/book3-mastery/ch07/workbench/expected/wb3_7_b_drift_report.txt",
+    "sha256": "c7c37dbc90a9dae0b28547fafd7c83236fcf4b525aa6fe483270105ff0321874",
+    "script": "books/book3-mastery/ch07/workbench/wb3_7_b_drift_report.py"
+   }
+  }
+ ],
+ "residual_risks": [
+  {
+   "id": "R1",
+   "text": "One run to failure: the lead time is one observation, not a rate",
+   "owner": "maintenance manager",
+   "decision": "accepted",
+   "condition": "monthly manual inspection continues until three more failures are recorded"
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+method          trainable   task B (95% CI)              task A merged
+LoRA r=2              804   97.2% (96.8% to 97.6%)           63.5%
+full                 1956   99.2% (98.9% to 99.4%)           60.9%

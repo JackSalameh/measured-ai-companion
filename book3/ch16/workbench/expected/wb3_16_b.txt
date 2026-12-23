@@ -1,0 +1,10 @@
+Part 1. P3 month-end package
+  files in manifest: 2 inputs, 2 code, 2 outputs; command: python p3_month_end.py
+  difference report: 21 rows
+  clean runs: 6, problems: 0
+Part 2. Unstable variant (open entries written in set order)
+  clean runs: 6, runs that differ from the manifest: 5 (PYTHONHASHSEED 1, 2, 3, 4, 5)
+  differing file: ['outputs/summary.txt differs']
+Part 3. Input edited after the manifest (B0010: -274.55 -> -274.51)
+  problems: ['input inputs/bank_statement.csv differs from the manifest']
+  manifest digests: ledger 30623cb1ad1f, report 942d353c21b3

@@ -1,0 +1,96 @@
+{
+ "company": "the book's fictional company",
+ "use": {
+  "name": "sell P2 as a monitoring product to customers",
+  "commercial": true,
+  "distribute": true,
+  "modify": true,
+  "proprietary": true
+ },
+ "components": [
+  {
+   "id": "C1",
+   "name": "P2 feature and alarm code (own)",
+   "type": "code",
+   "license": "Apache-2.0",
+   "combined_with": [
+    "C2",
+    "C3"
+   ],
+   "shipped": true
+  },
+  {
+   "id": "C2",
+   "name": "signal-processing library",
+   "type": "code",
+   "license": "GPL-3.0-or-later",
+   "combined_with": [
+    "C1"
+   ],
+   "shipped": true
+  },
+  {
+   "id": "C3",
+   "name": "plotting helper",
+   "type": "code",
+   "license": "GPL-2.0-only",
+   "combined_with": [
+    "C1"
+   ],
+   "shipped": true
+  },
+  {
+   "id": "C4",
+   "name": "small open-weight language model",
+   "type": "model",
+   "license": "OpenRAIL-M",
+   "shipped": true
+  },
+  {
+   "id": "C5",
+   "name": "second open-weight model",
+   "type": "model",
+   "license": "CUSTOM",
+   "shipped": true
+  },
+  {
+   "id": "C6",
+   "name": "CWRU bearing records",
+   "type": "data",
+   "license": "NONE",
+   "shipped": false
+  },
+  {
+   "id": "C7",
+   "name": "Paderborn bearing records",
+   "type": "data",
+   "license": "CC-BY-NC-4.0",
+   "shipped": false
+  },
+  {
+   "id": "C8",
+   "name": "public fault glossary (adapted for the manual)",
+   "type": "data",
+   "license": "CC-BY-SA-4.0",
+   "shipped": true,
+   "shown_to_users": true
+  },
+  {
+   "id": "C9",
+   "name": "units-conversion table",
+   "type": "data",
+   "license": "CC-BY-4.0",
+   "shipped": true
+  },
+  {
+   "id": "C10",
+   "name": "logging utility",
+   "type": "code",
+   "license": "MIT",
+   "combined_with": [
+    "C1"
+   ],
+   "shipped": true
+  }
+ ]
+}

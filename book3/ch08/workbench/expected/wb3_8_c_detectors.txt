@@ -1,0 +1,13 @@
+WB3.8-c: 480 recorded samples of 60 problems; 288 state a final answer (192 do not); 2 are the only answered sample of their problem and are left out; 53 of the remaining 286 answers are wrong
+  items come from 58 problems
+
+  detector                wrong answers caught      Wilson 95%      by problem     right answers flagged      Wilson 95%      by problem
+  consistency < 0.5           53 of 53 (1.000)     0.932-1.000     1.000-1.000         19 of 233 (0.082)     0.053-0.124     0.035-0.144
+  step check fails            23 of 53 (0.434)     0.310-0.567     0.315-0.547         21 of 233 (0.090)     0.060-0.134     0.054-0.131
+  either flags                53 of 53 (1.000)     0.932-1.000     1.000-1.000         39 of 233 (0.167)     0.125-0.221     0.108-0.239
+  both flag                   23 of 53 (0.434)     0.310-0.567     0.312-0.541          1 of 233 (0.004)     0.001-0.024     0.000-0.014
+
+  consistency as a score (1 - agreement), area under the ROC curve: 0.990
+  wrong answers that agree with at least half of the other samples: 0
+  problems where most answered samples are wrong: 5 of 58
+  right answers flagged by consistency: 19, from 10 problems; their mean agreement 0.275

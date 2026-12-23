@@ -1,0 +1,76 @@
+{
+ "model_dir": "D:\\Documents\\Amazon KDP\\Book3\\ts-model\\chronos-bolt-small",
+ "torch": "2.15.0+cpu",
+ "transformers": "5.27.1",
+ "chronos-forecasting": "3.0.0",
+ "python": "3.15.2",
+ "cpu": "Intel64 Family 6 Model 158 Stepping 9, GenuineIntel",
+ "threads": 4,
+ "timing_s": [
+  {
+   "series": "S1",
+   "forecasts": 20,
+   "seconds": 1.73
+  },
+  {
+   "series": "S2",
+   "forecasts": 20,
+   "seconds": 0.332
+  },
+  {
+   "series": "S3",
+   "forecasts": 20,
+   "seconds": 0.347
+  },
+  {
+   "series": "S4",
+   "forecasts": 20,
+   "seconds": 0.403
+  },
+  {
+   "series": "T1",
+   "forecasts": 20,
+   "seconds": 0.377
+  },
+  {
+   "series": "T2",
+   "forecasts": 20,
+   "seconds": 0.367
+  },
+  {
+   "series": "T3",
+   "forecasts": 20,
+   "seconds": 0.384
+  },
+  {
+   "series": "T4",
+   "forecasts": 20,
+   "seconds": 0.338
+  },
+  {
+   "series": "W1",
+   "forecasts": 20,
+   "seconds": 0.364
+  },
+  {
+   "series": "W2",
+   "forecasts": 20,
+   "seconds": 0.356
+  },
+  {
+   "series": "W3",
+   "forecasts": 20,
+   "seconds": 0.363
+  },
+  {
+   "series": "W4",
+   "forecasts": 20,
+   "seconds": 0.35
+  },
+  {
+   "series": "b1",
+   "forecasts": 113,
+   "seconds": 2.332
+  }
+ ]
+}

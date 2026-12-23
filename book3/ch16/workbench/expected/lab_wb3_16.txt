@@ -1,0 +1,2 @@
+characters in the line: 461
+caught by the parser: 71; caught by the chain: 390; missed: 0

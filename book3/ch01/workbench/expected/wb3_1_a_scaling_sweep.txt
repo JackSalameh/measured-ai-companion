@@ -1,0 +1,32 @@
+Part 1. The toy world
+contexts 1024, vocabulary 64, Zipf exponent 1.1
+true irreducible loss (entropy floor) 3.1013 nats; uniform guessing 4.1589 nats
+
+Part 2. Loss of each model (nats, exact expected loss against the source)
+params N  D=   65,536D=  262,144D=1,048,576D=4,194,304D=16,777,216
+   2,240       3.2975     3.2793     3.2759     3.2751     3.2749
+   4,416       3.2272     3.1847     3.1778     3.1762     3.1758
+   8,768       3.2345     3.1491     3.1344     3.1312     3.1304
+  17,472       3.2507     3.1522     3.1169     3.1099     3.1083
+  34,880       3.2686     3.1598     3.1188     3.1065     3.1031
+contexts seen in training: 1,024, 1,024, 1,024, 1,024, 1,024 of 1,024
+
+Part 3. Fitted law on all 25 points
+E 3.1048  A 5797.31  B 64380.2  alpha 1.3552  beta 1.2029
+largest absolute residual 0.0778 nats; fitted E minus true floor +0.004 nats
+residuals, observed minus fitted (nats):
+   2,240      -0.0778    -0.0121    +0.0004    +0.0025    +0.0029
+   4,416      -0.0477    -0.0062    +0.0028    +0.0041    +0.0043
+   8,768      -0.0001    -0.0015    -0.0003    -0.0006    -0.0008
+  17,472      +0.0321    +0.0175    -0.0019    -0.0059    -0.0070
+  34,880      +0.0563    +0.0314    +0.0062    -0.0031    -0.0059
+refit on the 19 points with at least 20 examples per parameter: E 3.096  alpha 1.217  beta 0.530; largest absolute residual 0.0105 nats
+
+Part 4. Bootstrap over the 25 points (200 resamples, 2.5th and 97.5th percentiles)
+E      3.085 to 3.128
+alpha  0.940 to 12.821
+beta   0.384 to 1.853
+
+Part 5. Extrapolation: fit on the smaller 16 points, predict the 9 largest
+fit on 16 points: E 3.108  alpha 1.343  beta 1.432
+held-out 9 points: mean error -0.0085, largest absolute error 0.0592 nats

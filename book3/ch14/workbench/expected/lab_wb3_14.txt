@@ -1,0 +1,20 @@
+University admission ranking: high-risk
+  - Art 6(2), Annex III point 3: education and vocational training
+  - Art 27(1): deployer must perform a fundamental rights impact assessment
+  - Art 4: AI literacy applies to all providers and deployers
+  duties: 24; first applies 2025-02-02, last 2027-12-02
+CV format converter for a recruiter: not high-risk (Art 6(3))
+  - Art 6(2), Annex III point 4a: recruitment or selection
+  - Art 6(3)(a): derogation; provider documents the assessment (Art 6(4)) and registers (Art 49(2))
+  - Art 4: AI literacy applies to all providers and deployers
+  duties: 2; first applies 2025-02-02, last 2027-12-02
+Marketing video generator: transparency duties
+  - Art 50(2) mark synthetic output machine-readably (provider)
+  - Art 50(4) disclose a deep fake (image, audio or video) (deployer)
+  - Art 4: AI literacy applies to all providers and deployers
+  duties: 3; first applies 2025-02-02, last 2026-08-02
+Life-insurance pricing model: high-risk
+  - Art 6(2), Annex III point 5c: life and health insurance pricing
+  - Art 27(1): deployer must perform a fundamental rights impact assessment
+  - Art 4: AI literacy applies to all providers and deployers
+  duties: 23; first applies 2025-02-02, last 2027-12-02

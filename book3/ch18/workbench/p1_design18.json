@@ -1,0 +1,73 @@
+{
+  "name": "P1 Helpdesk Assistant as built in Volumes I to III",
+  "notes": "Each field records what the book's chapters built; the chapter is given in the 'from' map.",
+  "from": {
+    "criterion": "ch 17 value case",
+    "evaluation": "Volume II ch 14 frozen answer set (36 questions, 18 held out); size needed from ch 12's formula",
+    "data": "Vol. II ch 1",
+    "security": "ch 13",
+    "agents": "ch 10 (budgets, checkpoint); Volume II ch 12 (permissions table with least privilege)",
+    "release": "ch 11",
+    "operations": "ch 11 (desk-override CUSUM; bundle pinning)",
+    "governance": "ch 14: risks read from p1_register.json at review time",
+    "law": "ch 15",
+    "records": "ch 14 dossier digests; no hash-chained log for P1 (ch 16 built it for P3)",
+    "economics": "ch 17",
+    "roles": "not named: the portfolio's holders are the reader's to name"
+  },
+  "criterion": {
+    "metric": "share of correct answers on the frozen set, lower bound of the 95% interval",
+    "threshold": 0.85,
+    "date": "three months after release"
+  },
+  "evaluation": {
+    "baseline": "Volume I keyword rules",
+    "frozen": true,
+    "interval_reported": true,
+    "n_items": 18,
+    "n_needed": 196,
+    "unit": "held-out questions; needed: z^2 p(1-p)/0.05^2 at p = 0.85 (chapter 12), independent questions"
+  },
+  "data": {
+    "leakage_checked": true
+  },
+  "security": {
+    "threat_model": "nine threats, chapter 13",
+    "untrusted_cannot_trigger_actions": true
+  },
+  "agents": {
+    "budgets_in_code": true,
+    "human_checkpoint_irreversible": true,
+    "least_privilege": true
+  },
+  "release": {
+    "canary": true,
+    "rollback_tested": true
+  },
+  "operations": {
+    "monitors": [
+      {
+        "name": "desk-override rate",
+        "threshold": "CUSUM limit h = 4.288, about one false alarm a year"
+      }
+    ],
+    "model_pinned": true
+  },
+  "governance": {
+    "risks": "from ch14/workbench/p1_register.json",
+    "classification": "not high-risk; Article 50 transparency duties (chapter 14)"
+  },
+  "law": {
+    "licenses_checked": true
+  },
+  "records": {
+    "tamper_evident": false
+  },
+  "economics": {
+    "tco_low": 1559,
+    "tco_high": 3780,
+    "main_driver": "staff hours",
+    "portability_tested": true
+  },
+  "roles": {}
+}

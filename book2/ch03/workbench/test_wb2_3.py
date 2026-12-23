@@ -15,10 +15,23 @@ import wb2_3_b_split_audit as wb
 HERE = pathlib.Path(__file__).parent
 
 
+def _have_data():
+    try:
+        cwru.folder()
+        return True
+    except FileNotFoundError:
+        return False
+
+
+# Checks that read the CWRU files are skipped, not failed, when the data has not been downloaded.
+needs_data = pytest.mark.skipif(not _have_data(), reason="needs the CWRU bearing data: run get_cwru.py and set MEASUREDAI_CWRU")
+
+
 def run(script):
     return subprocess.run([sys.executable, str(HERE / script)], capture_output=True, text=True, check=True, cwd=HERE).stdout
 
 
+@needs_data
 def test_files_match_manifest():
     for line in (HERE / "cwru_manifest.txt").read_text().splitlines():
         name, size, sha = line.split()
@@ -27,7 +40,9 @@ def test_files_match_manifest():
         assert hashlib.sha256(p.read_bytes()).hexdigest() == sha
 
 
-@pytest.mark.parametrize("name", ["wb2_3_a_envelope", "wb2_3_b_split_audit", "ex3_mcsa", "ex3_lab_answers"])
+@pytest.mark.parametrize("name", [pytest.param("wb2_3_a_envelope", marks=needs_data),
+                                  pytest.param("wb2_3_b_split_audit", marks=needs_data), "ex3_mcsa",
+                                  pytest.param("ex3_lab_answers", marks=needs_data)])
 def test_outputs_match_expected(name):
     assert run(name + ".py") == (HERE / "expected" / (name + ".txt")).read_text(encoding="utf-8")
 
@@ -38,6 +53,7 @@ def test_defect_formulas_reproduce_listed_multiples():
     assert abs(f["ftf"] - cwru.MULT["FTF"]) < 1e-4 and abs(2 * f["bsf"] - cwru.MULT["B"]) < 2e-4
 
 
+@needs_data
 def test_normal_records_are_48k():
     """At 48 kHz the largest low-frequency line of record 100 is twice its shaft speed (1,725 rpm)."""
     import scipy.io as sio
@@ -48,6 +64,7 @@ def test_normal_records_are_48k():
     assert abs(f[s][np.argmax(a[s])] - 2 * 1725 / 60) < 0.2
 
 
+@needs_data
 def test_record_99_reads_its_own_variable():
     import scipy.io as sio
     m = sio.loadmat(cwru.folder() / "99.mat")

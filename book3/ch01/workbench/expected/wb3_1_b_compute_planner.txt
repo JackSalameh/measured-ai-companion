@@ -1,0 +1,43 @@
+Part 1. Training compute from the shape of a transformer
+d_model   768, layers 12, context  1024: N = 8.493e+07 (12 n_layer d^2 = 8.493e+07); forward 1.887e+08 FLOPs/token = 2.222 N; attention share 10.0%
+d_model   768, layers 12, context  8192: N = 8.493e+07 (12 n_layer d^2 = 8.493e+07); forward 3.209e+08 FLOPs/token = 3.778 N; attention share 47.1%
+d_model  4096, layers 32, context  8192: N = 6.442e+09 (12 n_layer d^2 = 6.442e+09); forward 1.503e+10 FLOPs/token = 2.333 N; attention share 14.3%
+training = forward + backward (about twice the forward) = about 6N FLOPs per token when attention is small
+
+Part 2. Compute-optimal size and data, C = 6 N D
+Hoffmann et al. 2022: N* grows as C^0.452, D* as C^0.548
+  C 1.00e+20: N 6.449e+08, D 2.585e+10, tokens per parameter   40.1, loss 2.600  (grid search N 6.449e+08, rel. diff 8.7e-06)
+  C 1.00e+22: N 5.160e+09, D 3.230e+11, tokens per parameter   62.6, loss 2.139  (grid search N 5.160e+09, rel. diff 2.2e-05)
+  C 5.76e+23: N 3.219e+10, D 2.982e+12, tokens per parameter   92.6, loss 1.931  (grid search N 3.219e+10, rel. diff 2.1e-06)
+  C 1.00e+25: N 1.168e+11, D 1.427e+13, tokens per parameter  122.1, loss 1.845  (grid search N 1.168e+11, rel. diff 1.9e-05)
+Besiroglu et al. 2024: N* grows as C^0.513, D* as C^0.487
+  C 1.00e+20: N 8.535e+08, D 1.953e+10, tokens per parameter   22.9, loss 2.553  (grid search N 8.535e+08, rel. diff 1.9e-05)
+  C 1.00e+22: N 9.045e+09, D 1.843e+11, tokens per parameter   20.4, loss 2.141  (grid search N 9.045e+09, rel. diff 8.8e-06)
+  C 5.76e+23: N 7.225e+10, D 1.329e+12, tokens per parameter   18.4, loss 1.974  (grid search N 7.225e+10, rel. diff 2.3e-05)
+  C 1.00e+25: N 3.121e+11, D 5.341e+12, tokens per parameter   17.1, loss 1.912  (grid search N 3.121e+11, rel. diff 1.7e-05)
+Chinchilla as trained: 70e9 parameters, 1.4e12 tokens = 20.0 tokens per parameter
+6ND for Chinchilla 5.88e+23 and Gopher 5.04e+23 FLOPs (the paper gives 5.76e23 for both)
+
+Part 3. Sensitivity at Gopher's budget (Hoffmann et al. constants, one at a time)
+A     x 0.95: optimal N 2.963e+10 (-8%), tokens per parameter   109.3
+A     x 1.05: optimal N 3.483e+10 (+8%), tokens per parameter    79.2
+B     x 0.95: optimal N 3.497e+10 (+9%), tokens per parameter    78.5
+B     x 1.05: optimal N 2.975e+10 (-8%), tokens per parameter   108.4
+alpha x 0.95: optimal N 5.848e+10 (+82%), tokens per parameter    28.1
+alpha x 1.05: optimal N 1.822e+10 (-43%), tokens per parameter   289.2
+beta  x 0.95: optimal N 1.804e+10 (-44%), tokens per parameter   294.9
+beta  x 1.05: optimal N 5.620e+10 (+75%), tokens per parameter    30.4
+
+Part 4. Ten times more compute: how much larger should the model be?
+Kaplan et al. 2020 (a = 0.73): model x 5.37, data x 1.86
+Hoffmann et al. 2022 (a = 0.50): model x 3.16, data x 3.16
+
+Part 5. One model, two metrics: per-token accuracy p against exact match of a 10-token answer
+p      per-token loss -ln p   exact match p^10
+0.50   0.6931                0.0010
+0.60   0.5108                0.0060
+0.70   0.3567                0.0282
+0.80   0.2231                0.1074
+0.90   0.1054                0.3487
+0.95   0.0513                0.5987
+0.99   0.0101                0.9044

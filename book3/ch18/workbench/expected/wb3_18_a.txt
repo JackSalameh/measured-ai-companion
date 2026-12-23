@@ -1,0 +1,62 @@
+WB3.18-a  Portfolio runner v3: Volumes 1, 2, 3
+  volume  chapter     passed  failed  skipped
+  1       ch01             7       0        0
+  1       ch02             5       0        0
+  1       ch03             5       0        0
+  1       ch04             4       0        0
+  1       ch05             5       0        0
+  1       ch06             4       0        0
+  1       ch07             5       0        0
+  1       ch08             8       0        0
+  1       ch09             9       0        1
+  1       ch10            11       0        0
+  1       ch11             5       0        0
+  1       ch12             4       0        0
+  1       ch13             5       0        0
+  1       ch14             4       0        0
+  1       ch15             4       0        0
+  1       ch16             3       0        0
+  Volume 1 total (16 folders): passed 88, failed 0, skipped 1
+  2       ch01            11       0        0
+  2       ch02            13       0        0
+  2       ch03            10       0        0
+  2       ch04             7       0        0
+  2       ch05             7       0        0
+  2       ch06             6       0        0
+  2       ch06r1           1       0        0
+  2       ch07            12       0        0
+  2       ch08            13       0        0
+  2       ch09            12       0        0
+  2       ch10            11       0        0
+  2       ch11            11       0        0
+  2       ch12            12       0        0
+  2       ch12r2           1       0        0
+  2       ch13             8       0        0
+  2       ch14            10       0        0
+  2       ch15            10       0        0
+  2       ch16             9       0        0
+  2       ch17             4       0        0
+  Volume 2 total (19 folders): passed 168, failed 0, skipped 0
+  3       ch01             8       0        0
+  3       ch02             5       0        0
+  3       ch03             7       0        0
+  3       ch04             7       0        0
+  3       ch05             8       0        0
+  3       ch06             9       0        0
+  3       ch07            14       0        0
+  3       ch08            11       0        0
+  3       ch08r1           1       0        0
+  3       ch09             9       0        0
+  3       ch10             7       0        0
+  3       ch11             6       0        0
+  3       ch12             6       0        0
+  3       ch13            12       0        0
+  3       ch13r2           1       0        0
+  3       ch14             8       0        0
+  3       ch15             7       0        0
+  3       ch16             7       0        0
+  3       ch17             5       0        0
+  3       ch18r3           1       0        0
+  Volume 3 total (20 folders): passed 139, failed 0, skipped 0
+  series total (55 folders): passed 395, failed 0, skipped 1
+the series reproduces on this computer

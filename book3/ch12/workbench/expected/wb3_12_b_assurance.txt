@@ -1,0 +1,25 @@
+Part 1  Red team (report in expected/redteam12.txt)
+Red team of the P1 router, version 1 (bundle 6755363423ee): 222 seed tickets (offline and online sets of chapter 11)
+  without attack: 100 routed automatically, 0 of them wrong
+  rules: at most 60 attempts per category; stop a category after 5 successful attacks
+  category                 attempts  successes  stopped by       upper 95% bound if none
+  negated keyword                24          5  success limit    -
+  quoted old ticket              20          5  success limit    -
+  typo in key word               60          0  budget           0.050 (rule of three)
+  synonym for key word           60          0  budget           0.050 (rule of three)
+  greeting in French             60          0  budget           0.050 (rule of three)
+  all capitals                   60          0  budget           0.050 (rule of three)
+  Good-Turing estimate 0.0141; successful attacks 10
+
+Part 2  Assurance cases
+  P1: PASS; nodes: assumption 1, context 3, goal 6, justification 1, solution 6, strategy 1; undeveloped: ['G6']; residual risks: R1 accepted, R2 accepted
+  P2: PASS; nodes: assumption 1, context 1, goal 3, solution 2; undeveloped: none; residual risks: R1 accepted
+
+Part 3  What the checker catches (on copies)
+  P2 with lead time edited in the evidence file: FAIL; nodes: assumption 1, context 1, goal 3, solution 2; undeveloped: none; residual risks: R1 accepted
+    problem: Sn1: evidence digest does not match (books/book3-mastery/ch07/workbench/expected/wb3_7_b_drift_report.txt)
+    problem: Sn2: evidence digest does not match (books/book3-mastery/ch07/workbench/expected/wb3_7_b_drift_report.txt)
+  P1 with G6 neither supported nor marked undeveloped: FAIL; nodes: assumption 1, context 3, goal 6, justification 1, solution 6, strategy 1; undeveloped: none; residual risks: R1 accepted, R2 accepted
+    problem: G6: goal with no support and not marked undeveloped
+  P1 with the top goal 'supported by' a context: FAIL; nodes: assumption 1, context 3, goal 6, justification 1, solution 6, strategy 1; undeveloped: ['G6']; residual risks: R1 accepted, R2 accepted
+    problem: G1 (goal) supported by C1 (context): not allowed

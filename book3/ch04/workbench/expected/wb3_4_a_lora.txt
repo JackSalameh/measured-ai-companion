@@ -1,0 +1,26 @@
+Part 1. Trainable parameters
+tiny model: width 16, encoder 1280 parameters, head 676
+  adapters of rank 1 on Wq and Wv: 2 x 1 x (16 + 16) = 64
+  adapters of rank 2 on Wq and Wv: 2 x 2 x (16 + 16) = 128
+  adapters of rank 4 on Wq and Wv: 2 x 4 x (16 + 16) = 256
+  adapters of rank 8 on Wq and Wv: 2 x 8 x (16 + 16) = 512
+GPT-3 175B (96 layers, width 12,288), rank 4 on query and value: 96 x 2 x 4 x (12,288 + 12,288) = 18,874,368 parameters, 37.7 MB at 2 bytes each (36.0 MiB); share of 175 billion: 0.010785%
+
+Part 2. Base model trained on task A
+training sequences 4000, test sequences 2000; test sequences where A and B agree: 60.1%
+base model on task A: 2000/2000 = 100.0%; on task B with a head trained on B only: see Part 3
+
+Part 3. Adapting to task B with 300 labelled sequences (3 seeds pooled)
+method                 trainable*  task B accuracy (95% CI)       task A, merged   task A, adapter removed
+new head only                676    56.9% (55.6% to 58.1%)           100.0%                         -   [3413/6000]   seeds 57.8% 57.5% 55.4%
+LoRA r=1, Wq Wv              740    99.1% (98.8% to 99.3%)            62.1%                    100.0%   [5943/6000]   seeds 98.9% 99.3% 99.0%
+LoRA r=2, Wq Wv              804    99.5% (99.3% to 99.6%)            62.6%                    100.0%   [5969/6000]   seeds 99.6% 99.5% 99.4%
+LoRA r=4, Wq Wv              932    99.7% (99.5% to 99.8%)            62.0%                    100.0%   [5980/6000]   seeds 99.7% 99.6% 99.8%
+LoRA r=8, Wq Wv             1188    99.8% (99.6% to 99.8%)            61.0%                    100.0%   [5985/6000]   seeds 99.8% 99.8% 99.8%
+LoRA r=4, all four          1188    99.4% (99.2% to 99.6%)            60.2%                    100.0%   [5964/6000]   seeds 99.5% 99.6% 99.2%
+full fine-tuning            1956    99.9% (99.8% to 99.9%)            60.2%                         -   [5993/6000]   seeds 99.9% 99.9% 99.9%
+* trainable parameters including the new head (676)
+
+Part 4. Merging an adapter
+largest difference, separate low-rank path versus merged matrix, in the projections: Wq 7.11e-15, Wv 2.66e-15
+parameters after merging: encoder 1280, adapters 0: the merged model has the base model's size

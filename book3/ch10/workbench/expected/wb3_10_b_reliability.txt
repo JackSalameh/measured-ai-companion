@@ -1,0 +1,49 @@
+WB3.10-b  Reliability calculator
+
+Part 1. A chain of n independent steps, each right with probability p (simulation: 200,000 chains)
+       p             n=1             n=3             n=5            n=10            n=20
+    0.99   0.990 (0.990)   0.970 (0.970)   0.951 (0.951)   0.904 (0.905)   0.818 (0.819)
+    0.95   0.950 (0.950)   0.857 (0.857)   0.774 (0.774)   0.599 (0.599)   0.358 (0.359)
+    0.90   0.900 (0.899)   0.729 (0.730)   0.590 (0.591)   0.349 (0.348)   0.122 (0.122)
+    0.80   0.800 (0.799)   0.512 (0.512)   0.328 (0.329)   0.107 (0.106)   0.012 (0.012)
+  formula (simulation in brackets); largest gap 0.0013
+  for a 5-step chain to succeed 90% of the time, each step needs p >= 0.9791
+  for a 10-step chain to succeed 90% of the time, each step needs p >= 0.9895
+  for a 20-step chain to succeed 90% of the time, each step needs p >= 0.9947
+  for a 5-step chain to succeed 99% of the time, each step needs p >= 0.9980
+  for a 10-step chain to succeed 99% of the time, each step needs p >= 0.9990
+  for a 20-step chain to succeed 99% of the time, each step needs p >= 0.9995
+
+Part 2. One step with a verifier and retries, formula against simulation (200,000 runs)
+      p     d     f  r           right           wrong       escalated  attempts
+   0.90  0.00  0.00  0  0.9000 (0.9009)  0.1000 (0.0991)  0.0000 (0.0000)     1.000
+   0.90  0.90  0.05  0  0.8550 (0.8548)  0.0100 (0.0106)  0.1350 (0.1346)     1.000
+   0.90  0.90  0.05  2  0.9860 (0.9858)  0.0115 (0.0118)  0.0025 (0.0024)     1.153
+   0.70  0.90  0.05  2  0.9297 (0.9301)  0.0419 (0.0417)  0.0284 (0.0282)     1.398
+   0.70  0.50  0.05  2  0.8108 (0.8101)  0.1829 (0.1837)  0.0063 (0.0062)     1.219
+   0.70  0.99  0.20  3  0.9584 (0.9582)  0.0051 (0.0049)  0.0365 (0.0369)     1.711
+  largest gap 0.0009
+  a 5-step chain, p = 0.9 per step:
+    verifier d = 0.00, f = 0.00, 0 retries: whole chain right 0.590; at least one step accepted wrong 0.410; at least one escalation 0.000
+    verifier d = 0.90, f = 0.05, 0 retries: whole chain right 0.457; at least one step accepted wrong 0.049; at least one escalation 0.516
+    verifier d = 0.90, f = 0.05, 2 retries: whole chain right 0.932; at least one step accepted wrong 0.056; at least one escalation 0.012
+    verifier d = 0.50, f = 0.05, 2 retries: whole chain right 0.749; at least one step accepted wrong 0.247; at least one escalation 0.004
+
+Part 3. The independence assumption on recorded data (chapter 5: 60 problems x 8 samples, step verifier)
+  pooled: p = 0.4875 (234 of 480 samples right), d = 0.8780 (wrong samples rejected), f = 0.0897 (right samples rejected)
+   retries r  right: data  formula  wrong: data  formula  escalated: data  formula
+           0        0.400    0.444        0.117    0.062            0.483    0.494   right 24/60, Wilson 0.286 to 0.526
+           1        0.583    0.663        0.133    0.093            0.283    0.244   right 35/60, Wilson 0.457 to 0.699
+           3        0.700    0.824        0.167    0.116            0.133    0.059   right 42/60, Wilson 0.575 to 0.801
+           7        0.817    0.873        0.167    0.123            0.017    0.004   right 49/60, Wilson 0.701 to 0.894
+  formula applied to each problem with its own p, d, f, then averaged (accepted right): r = 0: 0.444, r = 1: 0.612, r = 3: 0.742, r = 7: 0.811
+  of the 54 wrong samples that state an answer, the verifier rejected 24 (0.444); samples with no answer are always rejected
+  per-problem success rates: 2 problems never right, 1 always right, 57 in between
+
+Part 4. Repeated runs on the same samples: pass@k (at least one of k right) and pass^k (all k right), unbiased estimators over 8 samples per problem
+    k   pass@k   pass^k   p^k (independent)
+  problems right on all 8 samples: 1
+    1   0.4875   0.4875              0.4875
+    2   0.7077   0.2673              0.2377
+    4   0.8831   0.1014              0.0565
+    8   0.9667   0.0167              0.0032

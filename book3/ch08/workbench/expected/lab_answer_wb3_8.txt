@@ -1,0 +1,8 @@
+Lab WB3.8: L1 against TopK sparse autoencoders on the S = 0.97 toy model (seeds 8220-8222)
+  method             latents   MSE/var          recovery by seed  seeds with all 5
+  L1, lam 0.3              5    0.1002        0.98   0.98   0.98           3 of 3
+  L1, lam 0.3             10    0.0997        0.98   0.99   0.98           3 of 3
+  TopK, k = 1              5    0.0183       -0.92   1.00   1.00           2 of 3
+  TopK, k = 1             10    0.0041        1.00   1.00   1.00           3 of 3
+  TopK, k = 2              5    0.0000        0.78   0.75   0.72           0 of 3
+  TopK, k = 2             10    0.0000        0.83   0.75   0.96           1 of 3

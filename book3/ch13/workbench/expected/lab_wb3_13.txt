@@ -1,0 +1,11 @@
+pixel 0 in the training split: max 0.00
+share  seed  clean acc  attack success  poisoned in label 7's smaller cluster (PCA)
+ 1.0%     1     0.9733          0.7273  7 of 30 (poisoned 12, silhouette 0.244)
+ 1.0%     2     0.9683          0.5659  5 of 22 (poisoned 12, silhouette 0.273)
+ 1.0%     3     0.9766          0.7588  6 of 19 (poisoned 12, silhouette 0.312)
+ 3.0%     1     0.9733          0.9536  20 of 60 (poisoned 36, silhouette 0.179)
+ 3.0%     2     0.9666          0.9276  20 of 67 (poisoned 36, silhouette 0.177)
+ 3.0%     3     0.9733          0.9777  18 of 48 (poisoned 36, silhouette 0.202)
+ 5.0%     1     0.9733          0.9852  21 of 31 (poisoned 60, silhouette 0.281)
+ 5.0%     2     0.9750          0.9406  25 of 28 (poisoned 60, silhouette 0.341)
+ 5.0%     3     0.9750          0.9981  22 of 39 (poisoned 60, silhouette 0.224)

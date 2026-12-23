@@ -1,0 +1,12 @@
+Part 1. P3 month-end evidence log
+  entries: 5; artifacts logged: 9; head 64a27ebd2dbf7cce
+  verify (chain, head, files): 0 problems
+Part 2. Tampering
+  edit a field (entry 4)                   detected     entry 4: content does not match its hash
+  edit and recompute that entry's hash     detected     entry 5: previous-hash link broken
+  delete an entry (entry 3)                detected     entry 3: sequence number 4
+  swap entries 2 and 3                     detected     entry 2: sequence number 3
+  cut the last entry, chain only           NOT detected not detected
+  cut the last entry, head checked         detected     head mismatch: log ends at 24e201ab5a47, recorded head 64a27ebd2dbf
+  rewrite entries 4-5 with a new chain     detected     head mismatch: log ends at c267f7a8bb68, recorded head 64a27ebd2dbf
+  change a logged output file              detected     entry 2: artifact outputs/summary.txt changed since it was logged

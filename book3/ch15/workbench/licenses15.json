@@ -1,0 +1,98 @@
+{
+ "as_of": "2026-12-21",
+ "note": "Attributes summarise the license texts read for chapter 15 (ledger L-702). Not legal advice.",
+ "licenses": {
+  "MIT": {
+   "kind": "permissive",
+   "commercial": true,
+   "notice": true,
+   "copyleft": "none",
+   "share_alike": false,
+   "use_restrictions": false,
+   "gpl2": true,
+   "gpl3": true
+  },
+  "Apache-2.0": {
+   "kind": "permissive",
+   "commercial": true,
+   "notice": true,
+   "copyleft": "none",
+   "share_alike": false,
+   "use_restrictions": false,
+   "gpl2": false,
+   "gpl3": true,
+   "patent_grant": true
+  },
+  "GPL-2.0-only": {
+   "kind": "copyleft",
+   "commercial": true,
+   "notice": true,
+   "copyleft": "strong",
+   "share_alike": false,
+   "use_restrictions": false,
+   "gpl2": true,
+   "gpl3": false
+  },
+  "GPL-3.0-or-later": {
+   "kind": "copyleft",
+   "commercial": true,
+   "notice": true,
+   "copyleft": "strong",
+   "share_alike": false,
+   "use_restrictions": false,
+   "gpl2": false,
+   "gpl3": true
+  },
+  "AGPL-3.0-or-later": {
+   "kind": "network copyleft",
+   "commercial": true,
+   "notice": true,
+   "copyleft": "strong",
+   "network": true,
+   "share_alike": false,
+   "use_restrictions": false,
+   "gpl2": false,
+   "gpl3": true
+  },
+  "CC-BY-4.0": {
+   "kind": "attribution",
+   "commercial": true,
+   "notice": true,
+   "copyleft": "none",
+   "share_alike": false,
+   "use_restrictions": false
+  },
+  "CC-BY-SA-4.0": {
+   "kind": "share-alike",
+   "commercial": true,
+   "notice": true,
+   "copyleft": "none",
+   "share_alike": true,
+   "use_restrictions": false
+  },
+  "CC-BY-NC-4.0": {
+   "kind": "noncommercial",
+   "commercial": false,
+   "notice": true,
+   "copyleft": "none",
+   "share_alike": false,
+   "use_restrictions": false
+  },
+  "OpenRAIL-M": {
+   "kind": "use-restricted",
+   "commercial": true,
+   "notice": true,
+   "copyleft": "none",
+   "share_alike": false,
+   "use_restrictions": true
+  },
+  "CUSTOM": {
+   "kind": "custom terms",
+   "review": true
+  },
+  "NONE": {
+   "kind": "no license stated",
+   "no_grant": true
+  }
+ }
+}

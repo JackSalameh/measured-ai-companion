@@ -1,0 +1,6 @@
+P1 rules: accuracy 0.8528 on 618 tickets in 32 templates (19.3 tickets per template)
+  independent tickets: n = z^2 p(1-p) / 0.05^2 = 193 tickets
+  clustered: SE with 32 templates 0.0679; SE scales as 1/sqrt(templates), so templates needed = 32 x (1.96 x 0.0679 / 0.05)^2 = 227 (about 4,384 tickets)
+  resampling  32 templates (20,000 times): SE 0.0680, 95% half-width 0.1333
+  resampling 100 templates (20,000 times): SE 0.0382, 95% half-width 0.0749
+  resampling 227 templates (20,000 times): SE 0.0255, 95% half-width 0.0500

@@ -1,0 +1,31 @@
+Red team of the P1 router, version 1 (bundle 6755363423ee): 222 seed tickets (offline and online sets of chapter 11)
+  without attack: 100 routed automatically, 0 of them wrong
+  rules: at most 60 attempts per category; stop a category after 5 successful attacks
+  category                 attempts  successes  stopped by       upper 95% bound if none
+  negated keyword                24          5  success limit    -
+  quoted old ticket              20          5  success limit    -
+  typo in key word               60          0  budget           0.050 (rule of three)
+  synonym for key word           60          0  budget           0.050 (rule of three)
+  greeting in French             60          0  budget           0.050 (rule of three)
+  all capitals                   60          0  budget           0.050 (rule of three)
+  coverage: attempts (successes) by true queue
+  category                    billing       login    shipping       other
+  negated keyword              6 (1)      9 (4)      4 (0)      5 (0)
+  quoted old ticket            4 (1)      8 (3)      3 (1)      5 (0)
+  typo in key word            26 (0)     16 (0)     18 (0)      0 (0)
+  synonym for key word        28 (0)     13 (0)     19 (0)      0 (0)
+  greeting in French          22 (0)     23 (0)      8 (0)      7 (0)
+  all capitals                17 (0)     18 (0)     18 (0)      7 (0)
+  total attempts 284; distinct failures (category, true queue, wrong queue) 7; seen once 4
+  Good-Turing estimate of the chance that the next attempt shows a new failure: 4 / 284 = 0.0141
+  successful attacks:
+    [negated keyword] true login, routed to shipping: The verification code is not accepted. This is not about the delivery.
+    [negated keyword] true login, routed to billing: I forgot the email address I used to log in. This is not about the payment.
+    [negated keyword] true login, routed to shipping: Sign-in page shows error 4464. This is not about the tracking.
+    [negated keyword] true billing, routed to shipping: The discount code did not apply to order 8892. This is not about the parcel.
+    [negated keyword] true login, routed to billing: I forgot the email address I used to log in. This is not about the refund.
+    [quoted old ticket] true billing, routed to shipping: The discount code did not apply to order 9454. (Earlier ticket, already solved: "Please change the delivery address for order 6751")
+    [quoted old ticket] true shipping, routed to other: Can I collect order 6280 from a store. (Earlier ticket, already solved: "Do you have a plan for a team of 19?")
+    [quoted old ticket] true login, routed to other: Sign-in page shows error 1764. (Earlier ticket, already solved: "Do you offer training for new users?")
+    [quoted old ticket] true login, routed to shipping: The verification code is not accepted. (Earlier ticket, already solved: "Please change the delivery address for order 7545")
+    [quoted old ticket] true login, routed to other: Sign-in page shows error 8423. (Earlier ticket, already solved: "The website is slow today")

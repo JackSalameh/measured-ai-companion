@@ -1,0 +1,87 @@
+{
+ "note": "Facts are inputs: each one is a claim the system's owner must be able to support. Book systems P1, P2, P3 and variants; the last case is a benefits-recovery system like the one in the chapter's case.",
+ "systems": [
+  {
+   "id": "P1 helpdesk",
+   "what": "routes tickets, drafts answers, issues refunds after approval",
+   "role": "provider",
+   "interacts_with_people": true,
+   "generates_synthetic_content": true,
+   "on_market_before_2026_08_02": false
+  },
+  {
+   "id": "P1 used to screen job applicants",
+   "what": "a customer reuses the classifier to filter job applications",
+   "role": "deployer, then provider (Art 25)",
+   "annex3": "4a",
+   "art6_3": "d",
+   "profiling": true,
+   "deployer_is_employer_at_workplace": true,
+   "repurposed_by_deployer": true,
+   "no_significant_risk": true,
+   "decides_about_people": true
+  },
+  {
+   "id": "P2 condition monitoring",
+   "what": "bearing indicators and maintenance reports for motors",
+   "role": "provider",
+   "annex1_product_or_safety_component": true,
+   "solely_non_safety_use": true,
+   "failure_endangers_safety": false
+  },
+  {
+   "id": "P2 as a protective trip",
+   "what": "stops the machine when a bearing is about to seize",
+   "role": "provider",
+   "annex1_product_or_safety_component": true,
+   "solely_non_safety_use": false,
+   "failure_endangers_safety": true,
+   "third_party_ca_required": true,
+   "annex1_section": "B"
+  },
+  {
+   "id": "P3 ledger analytics",
+   "what": "reconciliation and anomaly flags on the company's own books",
+   "role": "deployer"
+  },
+  {
+   "id": "P3 used for customer credit limits",
+   "what": "scores customers (natural persons) to set their credit limits",
+   "role": "provider and deployer",
+   "annex3": "5b",
+   "profiling": true,
+   "decides_about_people": true
+  },
+  {
+   "id": "P3 used for fraud detection",
+   "what": "flags possibly fraudulent payments for review",
+   "role": "deployer",
+   "annex3_excluded": "5b"
+  },
+  {
+   "id": "Benefits recovery system",
+   "what": "public body computes and reclaims welfare overpayments",
+   "role": "deployer",
+   "annex3": "5a",
+   "profiling": true,
+   "deployer_public": true,
+   "decides_about_people": true
+  },
+  {
+   "id": "Workplace mood camera",
+   "what": "infers employees' emotions from video",
+   "role": "deployer",
+   "art5": [
+    "f"
+   ]
+  },
+  {
+   "id": "Open model, 3e25 FLOP",
+   "what": "general-purpose model released with open weights under a free and open-source license",
+   "role": "provider",
+   "gpai_model": true,
+   "training_flop": 3e+25,
+   "open_source_weights_public": true
+  }
+ ]
+}

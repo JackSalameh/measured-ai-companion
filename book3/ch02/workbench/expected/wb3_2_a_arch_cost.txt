@@ -1,0 +1,38 @@
+Part 1. Mixture of experts: total and active parameters (Mixtral configuration)
+8 experts, top 2: total 46,702,792,704, active per token 12,879,925,248 (27.6%)
+same model with one feed-forward block per layer (dense): 7,241,732,096
+ 8 experts, top 1: total 46,702,792,704, active 7,242,780,672 (15.5%)
+16 experts, top 2: total 91,800,997,888, active 12,880,973,824 (14.0%)
+64 experts, top 2: total 362,390,228,992, active 12,887,265,280 (3.6%)
+training and inference arithmetic per token scale with the active count (about 2 x active FLOPs forward); memory for the weights scales with the total
+
+Part 2. Router: capacity and the Switch load-balancing loss (alpha omitted)
+capacity factor 1.0: each expert takes at most 512 of 4,096 tokens
+capacity factor 1.25: each expert takes at most 640 of 4,096 tokens
+capacity factor 2.0: each expert takes at most 1,024 of 4,096 tokens
+uniform routing: N * sum f_i P_i = 1.000
+skewed routing (f = P = [0.3, 0.2, 0.15, 0.1, 0.1, 0.05, 0.05, 0.05]): 1.440
+collapsed routing (all tokens to one expert): 8.000
+
+Part 3. Key-value cache per sequence, 16-bit numbers
+tokens     MHA (32 kv heads)   GQA (8)      MQA (1)      GQA 8 + window 4,096   SSM state (E=2, N=16)
+  4,096       2.000 GiB       0.500 GiB       0.062 GiB       0.500 GiB      0.0078 GiB
+ 32,768      16.000 GiB       4.000 GiB       0.500 GiB       0.500 GiB      0.0078 GiB
+131,072      64.000 GiB      16.000 GiB       2.000 GiB       0.500 GiB      0.0078 GiB
+GQA saving against MHA: 4x; MQA: 32x
+
+Part 4. Attention-score arithmetic per layer for a whole sequence (multiply-adds, q.k and weights.v)
+n   4,096: full causal 6.874e+10, window 4,096 6.874e+10 (100.0%)
+n  32,768: full causal 4.398e+12, window 4,096 1.031e+12 (23.4%)
+n 131,072: full causal 7.037e+13, window 4,096 4.329e+12 (6.2%)
+
+Part 5. Position interpolation (Chen et al. 2023): rotary angles stay in the trained range
+trained on 2,048, extended to 32,768: positions scaled by 0.0625
+pair  0 (angle per position 1.000e+00 rad): largest angle trained 2,047.000, extrapolated 32,767.000, interpolated 2,047.938; trained angles cover a full turn: True
+pair 63 (angle per position 1.155e-04 rad): largest angle trained 0.236, extrapolated 3.784, interpolated 0.236; trained angles cover a full turn: False
+
+Part 6. Time per layer for a whole sequence (multiply-adds): attention scores against a state-space scan
+n   4,096: attention 6.874e+10, scan 1.074e+09, ratio 64
+n  32,768: attention 4.398e+12, scan 8.590e+09, ratio 512
+n 131,072: attention 7.037e+13, scan 3.436e+10, ratio 2,048
+attention grows with n^2, the scan with n; projections and feed-forward layers, linear in n, come on top of both

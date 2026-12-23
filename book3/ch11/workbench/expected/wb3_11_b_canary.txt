@@ -1,0 +1,22 @@
+Part 1  A/A test, p = 0.05 in both arms, 200 tickets per arm per look, 50 looks, 20000 runs
+  fixed horizon, one look at the end     false rejection rate 0.0505
+  z test at every look                   false rejection rate 0.3174
+  mSPRT at every look (two-sided)        false rejection rate 0.0168
+  z test at every look, by number of looks: 1: 0.0493, 2: 0.0798, 5: 0.1410, 10: 0.1900, 25: 0.2611, 50: 0.3180
+
+Part 2  Canary: wrong routing 0.02 -> 0.03, 2000 tickets a day, 14 daily looks, mSPRT one-sided (stop when the candidate is worse), tau 0.01
+  share  canary/day  caught  median day  fixed-horizon power  extra wrong routings  A/A false stop
+   0.01          20  0.0000       never               0.2485                  2.80          0.0000
+   0.05         100  0.1492        12.0               0.6935                 13.63          0.0003
+   0.10         200  0.5128        10.0               0.9085                 23.72          0.0010
+   0.25         500  0.9477         7.0               0.9962                 36.43          0.0027
+   0.50        1000  0.9918         5.0               0.9998                 51.89          0.0047
+
+Part 3  Silent change: desk overrides 0.04 per ticket, 2000 tickets a day
+  p-chart 3 sigma: limit 0.05315 (alarm above 106 of 2000); in-control mean run length 535 days
+  p-chart at a one-year budget: alarm above 105; in-control mean run length 386 days
+  CUSUM designed for 0.05: h = 4.288; in-control mean run length 373 days (censored share 0.0000)
+  new rate   p-chart 3 sigma   p-chart one-year   CUSUM   (mean days to alarm)
+     0.045              24.8               20.0     9.4
+     0.050               4.0                3.5     2.5
+     0.060               1.1                1.1     1.1
